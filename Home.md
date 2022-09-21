@@ -14,8 +14,8 @@
 
 ## C. Lien divers
  
-## Résumé des activités
-## Lien vers l'application
-## Gestionnaire de sources : [Repo Github](https://github.com/TommyRiquet/ProjetIntegration)
-## Gestionnaire de tâches : [Github Project](https://github.com/users/TommyRiquet/projects/6/views/1)
-## Lien vers le gestionnaire de temps
+#### Résumé des activités
+#### Lien vers l'application
+#### Gestionnaire de sources : [Repo Github](https://github.com/TommyRiquet/ProjetIntegration)
+#### Gestionnaire de tâches : [Github Project](https://github.com/users/TommyRiquet/projects/6/views/1)
+#### Lien vers le gestionnaire de temps
