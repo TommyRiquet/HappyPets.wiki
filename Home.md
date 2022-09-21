@@ -3,13 +3,19 @@
 # Infos de base et Liens
 
 ## A. Membres du groupe
+- [Marina Quadu](https://github.com/mquadu) : Product Owner
+- [Tommy Riquet](https://github.com/TommyRiquet) : Scrum Master
+- [Raphaël Marto](https://github.com/RaphaelMarto)
+- [Kevin Keurvels](https://github.com/KeviinKeurvels)
+- [Quentin Roeland](https://github.com/quentinrld)
+- [Nathan Sancke-Squelin](https://github.com/Lopidurs)
 
 ## B. Description du projet
 
 ## C. Lien divers
  
-### a. Lien vers le résumé des activités
-### b. Lien vers l'application
-### c. Lien vers le gestionnaire de sources
-### d. Lien vers le gestionnaire de tâches
-### e. Lien vers le gestionnaire de temps
+## Résumé des activités
+## Lien vers l'application
+## Gestionnaire de sources : [Repo Github](https://github.com/TommyRiquet/ProjetIntegration)
+## Gestionnaire de tâches : [Github Project](https://github.com/users/TommyRiquet/projects/6/views/1)
+## Lien vers le gestionnaire de temps
