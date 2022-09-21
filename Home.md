@@ -11,9 +11,18 @@
 - [Nathan Sancke-Squelin](https://github.com/Lopidurs) : Développeur
 
 ## B. Description du projet
-Le but de notre projet est de proposer une alternative aux personnes propriétaires d'un animal de compagnie et désireuses partir en vacances sans se ruiner et surtout sans abandonner leur animal!
-Il s'agit de mettre en relation ces personnes avec d'autres qui se proposent de garder l'animal en question
+Le but de notre projet est de proposer une alternative aux personnes propriétaires d'un animal de compagnie et qui partent en vacances afin d'éviter les abandons.
+Il s'agit de mettre en relation ces personnes avec d'autres qui se proposent de garder l'animal en question pour la durée indiquée.
+Ce système peut également être intéressant pour les personnes en situation précaire, perte d'emploi, de logement ou de mobilité et qui, pour une durée plus ou moins déterminée, ne savent plus s'occuper de leur animal.
 
+De plus, on va développer le concept pour que, toute l'année, des personnes désireuses de rentabiliser leur temps libre tels que les étudiants ou les retraités, puissent proposer leurs services pour promener un animal de manière régulière.
+
+Rendez-vous est pris avec Sans Collier, asbl active dans la protection animale de la région de Perwez, pour leur proposer notre projet.
+Le projet va se présenter sous la forme d'une appli web ainsi qu'une appli mobile afin de faciliter l'accès à un grand nombre d'utilisateurs. En parallèle avec le cours de traitement de signal, nous avons l'idée de développer une intelligence artificielle de reconnaissance de l'animal sur base des photos de profil.
+
+En ce qui concerne les contraintes, il faudra tenir compte du RGPD puisque nous utiliserons une base de données. Il y a également une vérification auprès de l'utilisateur sur base d'un extrait du Fichier Central Délinquance Environnementale qui prouve que l'utilisateur n'est pas déchu de ses droits de détenir un animal.
+
+Sur le marché, on peut trouver des applis telles que Pawshake ou Care.com qui sont des applis de mise en relation de dog-sitter. Ces applis ne concernent d'une part, que les chiens et d'autre part, ne permet pas de déposer une annonce.
 
 ## C. Lien divers
  
