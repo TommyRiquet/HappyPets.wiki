@@ -22,7 +22,7 @@ Le projet va se présenter sous la forme d'une appli web ainsi qu'une appli mobi
 
 En ce qui concerne les contraintes, il faudra tenir compte du RGPD puisque nous utiliserons une base de données. Il y a également une vérification auprès de l'utilisateur sur base d'un extrait du Fichier Central Délinquance Environnementale qui prouve que l'utilisateur n'est pas déchu de ses droits de détenir un animal.
 
-Rendez-vous est pris avec Sans Collier, asbl active dans la protection animale de la région de Perwez, pour leur proposer notre projet. Sans Collier a
+Rendez-vous est pris avec Sans Collier, asbl active dans la protection animale de la région de Perwez, pour leur proposer notre projet, affaire à suivre.
  
 Sur le marché, on trouve des pensions pour animaux moyennant rémunération mais rarement à la portée de toutes les bourses. On trouve également des applis telles que Pawshake ou Care.com qui sont des applis de mise en relation avec des pet-sitter. Ces applis ne permettent pas de déposer une annonce et tous les services sont contre rémunération.
 
