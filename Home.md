@@ -20,4 +20,4 @@ Le but de notre projet est de proposer une alternative aux personnes propriétai
 #### Lien vers l'application
 #### Gestionnaire de sources : [Repo Github](https://github.com/TommyRiquet/ProjetIntegration)
 #### Gestionnaire de tâches : [Github Project](https://github.com/users/TommyRiquet/projects/6/views/1)
-#### Gestionnaire de temps [Clockify](https://app.clockify.me/shared/632b649a3073f849b332d24d)
+#### Gestionnaire de temps : [Clockify](https://app.clockify.me/shared/632b649a3073f849b332d24d)
