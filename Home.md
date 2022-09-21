@@ -5,10 +5,10 @@
 ## A. Membres du groupe
 - [Marina Quadu](https://github.com/mquadu) : Product Owner
 - [Tommy Riquet](https://github.com/TommyRiquet) : Scrum Master
-- [Raphaël Marto](https://github.com/RaphaelMarto)
-- [Kevin Keurvels](https://github.com/KeviinKeurvels)
-- [Quentin Roeland](https://github.com/quentinrld)
-- [Nathan Sancke-Squelin](https://github.com/Lopidurs)
+- [Raphaël Marto](https://github.com/RaphaelMarto) : Développeur
+- [Kevin Keurvels](https://github.com/KeviinKeurvels) : Développeur
+- [Quentin Roeland](https://github.com/quentinrld) : Développeur
+- [Nathan Sancke-Squelin](https://github.com/Lopidurs) : Développeur
 
 ## B. Description du projet
 Le but de notre projet est de proposer une alternative aux personnes propriétaires d'un animal de compagnie et désireuses partir en vacances sans se ruiner et surtout sans abandonner leur animal.
