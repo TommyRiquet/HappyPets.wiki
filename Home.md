@@ -11,7 +11,8 @@
 - [Nathan Sancke-Squelin](https://github.com/Lopidurs) : Développeur
 
 ## B. Description du projet
-Le but de notre projet est de proposer une alternative aux personnes propriétaires d'un animal de compagnie et désireuses partir en vacances sans se ruiner et surtout sans abandonner leur animal.
+Le but de notre projet est de proposer une alternative aux personnes propriétaires d'un animal de compagnie et désireuses partir en vacances sans se ruiner et surtout sans abandonner leur animal!
+Il s'agit de mettre en relation ces personnes avec d'autres qui se proposent de garder l'animal en question
 
 
 ## C. Lien divers
