@@ -1,7 +1,12 @@
 # Backlog
 
 ## A. Liste et description des différents types d'utilisateurs
+
+[Lien](https://github.com/users/TommyRiquet/projects/6) vers le backlog
+
 ## B. Liste ordonnées par ordre de priorité de toutes les User stories imaginées
+
+[Lien](https://github.com/users/TommyRiquet/projects/6/views/2) vers la liste trié par priorité.
 
 Rappel:
 ```
