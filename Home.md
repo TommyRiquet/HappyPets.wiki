@@ -21,4 +21,10 @@ Il s'agit de mettre en relation ces personnes avec d'autres qui se proposent de 
 #### Lien vers l'application
 #### Gestionnaire de sources : [Repo Github](https://github.com/TommyRiquet/ProjetIntegration)
 #### Gestionnaire de tâches : [Github Project](https://github.com/users/TommyRiquet/projects/6/views/1)
-#### Gestionnaire de temps : [Clockify](https://app.clockify.me/shared/632b649a3073f849b332d24d)
+#### Gestionnaire de temps : Clockify  
+[Marina](https://app.clockify.me/shared/632b6656265f0c46f68270e1)  
+[Tommy](https://app.clockify.me/shared/632b65fc3073f849b332d52b)  
+[Raphaël](https://app.clockify.me/shared/632b6691265f0c46f682719a)  
+[Kevin](https://app.clockify.me/shared/632b6632d13bb20f257d4d87)  
+[Quentin]()  
+[Nathan](https://app.clockify.me/shared/632b666e265f0c46f682713c)  
