@@ -37,5 +37,5 @@ Sur le marché, on trouve des pensions pour animaux moyennant rémunération mai
 [Tommy](https://app.clockify.me/shared/632b65fc3073f849b332d52b)  
 [Raphaël](https://app.clockify.me/shared/632b6691265f0c46f682719a)  
 [Kevin](https://app.clockify.me/shared/632b6632d13bb20f257d4d87)  
-[Quentin]()  
+[Quentin](https://app.clockify.me/shared/632c04ba3073f849b3338c76)  
 [Nathan](https://app.clockify.me/shared/632b666e265f0c46f682713c)  
