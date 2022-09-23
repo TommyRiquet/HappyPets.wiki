@@ -33,6 +33,7 @@ Sur le marché, on trouve des pensions pour animaux moyennant rémunération mai
 #### Gestionnaire de sources : [Repo Github](https://github.com/TommyRiquet/ProjetIntegration)
 #### Gestionnaire de tâches : [Github Project](https://github.com/users/TommyRiquet/projects/6/views/1)
 #### Gestionnaire de temps : Clockify  
+#### Lien vers la maquette : [figma](https://www.figma.com/file/dTJS4qjPXVu5h1ZFIQB12u/Untitled?node-id=0%3A1)
 [Marina](https://app.clockify.me/shared/632b6656265f0c46f68270e1)  
 [Tommy](https://app.clockify.me/shared/632b65fc3073f849b332d52b)  
 [Raphaël](https://app.clockify.me/shared/632b6691265f0c46f682719a)  
