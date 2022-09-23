@@ -32,11 +32,13 @@ Sur le marché, on trouve des pensions pour animaux moyennant rémunération mai
 #### Lien vers l'application
 #### Gestionnaire de sources : [Repo Github](https://github.com/TommyRiquet/ProjetIntegration)
 #### Gestionnaire de tâches : [Github Project](https://github.com/users/TommyRiquet/projects/6/views/1)
-#### Lien vers la maquette : [figma](https://www.figma.com/file/dTJS4qjPXVu5h1ZFIQB12u/Untitled?node-id=0%3A1)
-#### Gestionnaire de temps : Clockify  
-[Marina](https://app.clockify.me/shared/632b6656265f0c46f68270e1)  
-[Tommy](https://app.clockify.me/shared/632b65fc3073f849b332d52b)  
-[Raphaël](https://app.clockify.me/shared/632b6691265f0c46f682719a)  
-[Kevin](https://app.clockify.me/shared/632b6632d13bb20f257d4d87)  
-[Quentin](https://app.clockify.me/shared/632c04ba3073f849b3338c76)  
-[Nathan](https://app.clockify.me/shared/632b666e265f0c46f682713c)  
+#### Gestionnaire de Design : [Figma](https://www.figma.com/file/dTJS4qjPXVu5h1ZFIQB12u/Untitled?node-id=0%3A1)
+#### Gestionnaire de temps : 
+<details><summary>Clockify</summary>
+<a href="https://app.clockify.me/shared/632b6656265f0c46f68270e1"> Marina</a><br>
+<a href="https://app.clockify.me/shared/632b65fc3073f849b332d52b"> Tommy</a><br>
+<a href="https://app.clockify.me/shared/632b6691265f0c46f682719a"> Raphaël</a><br>
+<a href="https://app.clockify.me/shared/632b6632d13bb20f257d4d87"> Kevin</a><br>
+<a href="https://app.clockify.me/shared/632c04ba3073f849b3338c76"> Quentin</a><br>
+<a href="https://app.clockify.me/shared/632b666e265f0c46f682713c"> Nathan</a><br>
+</details>
