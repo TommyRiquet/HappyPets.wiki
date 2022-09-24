@@ -8,7 +8,7 @@ Il faut aussi réfléchir à notre méthodologie de travail, tel que nos convent
 
 
 ### Daily Scrum Meeting
-
+Tommy je dois faire quoi?
 
 
 ### Sprint Review
