@@ -3,6 +3,7 @@
 ### Expliquer comment votre projet est construit (ajouter des points si utile).
 
 ### Structure de fichiers
+```
 ProjetIntegration
 ├─ README.md
 ├─ Web App
@@ -16,8 +17,7 @@ ProjetIntegration
 ├─ backend
    ├─ package.json
    └─
-
-
+```
 
 
 ### Expliquer comment votre application est structurée
