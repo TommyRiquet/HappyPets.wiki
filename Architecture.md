@@ -12,7 +12,7 @@ ProjetIntegration
 ├─ Mobile App
 │  ├─ package.json
 │  └─
-├─ backend
+└─ backend
    ├─ package.json
    └─
 ```
