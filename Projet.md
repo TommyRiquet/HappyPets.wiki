@@ -13,6 +13,8 @@ Le projet va se présenter sous la forme d'une appli web ainsi qu'une appli mobi
 
 
 ## B.  Maquettes ou schémas en support
+#### Gestionnaire de Design : [Figma](https://www.figma.com/file/dTJS4qjPXVu5h1ZFIQB12u/Untitled?node-id=0%3A1)
+
 ## C. Objectif / valeur ajoutée du projet pour le client
 
 Sur le marché, on trouve des pensions pour animaux moyennant rémunération mais rarement à la portée de toutes les bourses. On trouve également des applis telles que Pawshake ou Care.com qui sont des applis de mise en relation avec des pet-sitter. Ces applis ne permettent pas de déposer une annonce et tous les services sont contre rémunération.
