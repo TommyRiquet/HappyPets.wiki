@@ -11,6 +11,7 @@ Cette philosophie rentre donc dans l'ODD 15: "Protection de la faune et de la fl
 Notre application serra de toute évidences héberger par sur un serveur. La configuration de se serveur serra ainsi effectuer par nos soins comme appris lors du cours d'administration système de deuxième.
 
 ## 4 Sécurité des réseaux  
-L'application ainsi que le serveur hébergent cette dernière 
+L'application ainsi que le serveur hébergent cette dernière seront sécurisé de manière adéquate avec les méthodes que nous apprendrons au cours de Sécurité des réseaux de troisième année.
 
-## 5 IA
+## 5 Traitement des signaux et données  
+Un des éléments que nous souhaiterions ajouté à notre application serait une IA capable de reconnaitre les photos d'animaux. Ainsi nous pourrions empêcher des utilisateurs de poster des photos inapproprié sur notre application. Cette IA serra donc créer grâce à la matière que nous suivrons dans le cours de troisième année :"Traitement des signaux et données". 
