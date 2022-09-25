@@ -7,13 +7,11 @@
 ProjetIntegration
 ├─ README.md
 ├─ Web App
-│  └─ frontend
-│     ├─ package.json
-│     └─
+│  ├─ package.json
+│  └─
 ├─ Mobile App
-│  └─ frontend
-│     ├─ package.json
-│     └─
+│  ├─ package.json
+│  └─
 ├─ backend
    ├─ package.json
    └─
