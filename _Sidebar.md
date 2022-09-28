@@ -7,7 +7,7 @@
 5. [Intégration](https://github.com/TommyRiquet/ProjetIntegration/wiki/Intégration)<br>
 6. [Sprints](https://github.com/TommyRiquet/ProjetIntegration/wiki/Sprints)<br>
 7. [Technologies](https://github.com/TommyRiquet/ProjetIntegration/wiki/Technologies)<br>
-8. [Métodologie](https://github.com/TommyRiquet/ProjetIntegration/wiki/Métodologie)<br>
+8. [Méthodologie](https://github.com/TommyRiquet/ProjetIntegration/wiki/Métodologie)<br>
 9. [Architecture/Schémas](https://github.com/TommyRiquet/ProjetIntegration/wiki/Architecture)<br>
 10. [Testing](https://github.com/TommyRiquet/ProjetIntegration/wiki/Testing)<br>
 11. [Sécurité](https://github.com/TommyRiquet/ProjetIntegration/wiki/Sécurité)<br>
