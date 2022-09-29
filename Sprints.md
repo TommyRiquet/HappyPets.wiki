@@ -25,9 +25,9 @@ Il faut aussi réfléchir à notre méthodologie de travail, tel que nos convent
 ### Daily Scrum Meeting 
 Responsable : Nathan Sancke  
 réunion 22/09: discussion sur la structure des fichiers et sécurisation des branches Github  
--> tous le monde présent  
+-> tout le monde présent  
 réunion 25/09: explication du système de branches, figma, répartition des tâches  
--> tous le monde présent
+-> tout le monde présent
 
 
 
