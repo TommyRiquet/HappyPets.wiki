@@ -22,13 +22,18 @@ Nous avons ajouté 6 User Stories dans le Sprint Backlog quitte à en rajouter p
 Il faut aussi réfléchir à notre méthodologie de travail, tel que nos conventions de codage et nos futurs Daily Meetings.
 
 
-### Daily Scrum Meeting 
+### Daily Scrum Meeting  
 Responsable : Nathan Sancke  
+  
+Deux réunions de groupe sont programmé le lundi et le jeudi après et entre les cours où nous pouvons nous retrouvé en présentiel pour discuter du projet, vérifier l'avancement, répartir les tâches et demandé divers conseilles. Au besoin d'autres réunion peuvent être programmé. Un serveur discord à aussi été créer pour faciliter la communication et pour d'éventuel questions.  
 réunion 22/09: discussion sur la structure des fichiers et sécurisation des branches Github  
 -> tout le monde présent  
 réunion 25/09: explication du système de branches, figma, répartition des tâches  
 -> tout le monde présent
-
+réunion 26/09: création des maquettes figma, nom de l'application, initialisation des bases de données local  
+-> tout le monde présent
+réunion 29/09: travail en groupe 
+-> tout le monde présent
 
 
 
