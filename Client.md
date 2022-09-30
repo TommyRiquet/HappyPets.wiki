@@ -13,9 +13,8 @@ Le projet vise:
 - vendredi 30-09-22 15h
 - vendredi 14-10-22 15h15
 - vendredi 28-10-22 15h15
-### a. Liste des questions préparées pour ces réunions
-### b. Prises de notes de ces réunions
-#### **Réunion du *30-09-22* ** - Lieu : Sans Collier à Perwez
+## D. Comptes-rendus des réunions
+### **Réunion du *30-09-22* - Lieu : Sans Collier à Perwez**
 
 En présence de : 
 - Sébastien De Jonge, directeur de l'ASBL Sans Collier
