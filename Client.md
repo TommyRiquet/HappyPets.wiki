@@ -22,5 +22,12 @@ En présence de :
 - Kevin Keurvels
 - Quentin Roeland
 
-Ordre du jour
+Ordre du jour : 
+
+Présentation du projet QTPets et approbation de l'asbl Sans Collier en tant que client
+
+Déroulement : 
+
+Le projet a été présenté à Monsieur De Jonge sur base des maquettes déjà réalisées grâce à Figma.  
+test
 
