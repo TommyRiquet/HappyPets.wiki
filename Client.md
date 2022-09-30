@@ -32,8 +32,9 @@ Monsieur De Jonge accepte que l'on enregistre la séance.
 Le projet lui est présenté sur base des premières maquettes réalisées sur Figma.  Grâce au travail déjà fourni, il peut aisément se faire une idée de ce que pourrait apporter notre projet.  
 Cela lui permet d'être déjà critique quant à la concrétisation du projet.
 Selon lui, viser la diminution des abandons de vacances n'est pas réaliste car les personnes visées n'ont pas de considération pour l'animal. Dès lors, leur proposer une alternative telle que nous la concevons ne changera pas leur attitude, il faudrait pour cela rééduquer l'être humain!  
-Par contre, notre alternative proposant l'hébergement d'un animal pour les personnes en difficulté, que ce soit matériel ou physique, est tout à fait dans la mentalité et l'éthique développées chez Sans Collier. En effet, ces personnes sont parfois contraintes et forcées d'abandonner leur animal du fait de leur situation précaire.  
+Par contre, notre alternative proposant l'hébergement d'un animal pour les personnes en difficulté, que ce soit matériel ou physique, est tout à fait dans la mentalité et l'éthique développées chez Sans Collier. En effet, ces personnes sont parfois contraintes et forcées d'abandonner leur animal du fait de leur situation précaire et ce, malgré leur profond respect de la condition animale.  
 Les récentes inondations ainsi que la crise sanitaire a mis en avant cette problématique avec pour conséquence une explosion de ce genre de demandes auxquelles Sans Collier a essayé de répondre en alertant son réseau de bénévoles. 
+PAS FINI!!!!!!
   
 
 
