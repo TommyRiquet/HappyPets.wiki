@@ -2,14 +2,14 @@
 Après une entrevue avec le directeur de Sans Collier, il s'avère qu'il est intéressé par notre projet et accepte de devenir notre client.
 
 ## A. Description du client
-Sans Collier est une association active en Belgique dans la protection animale depuis 1972. L'association a pour objectif principal d'améliorer les relations entre l'homme et l'animal, en tenant compte de leur bien-être réciproque et de la place de l'animal dans la société.  
+[Sans Collier](https://www.sanscollier.be/index.html) est une association active en Belgique dans la protection animale depuis 1972. L'association a pour objectif principal d'améliorer les relations entre l'homme et l'animal, en tenant compte de leur bien-être réciproque et de la place de l'animal dans la société.  
 L'association est basée à Perwez en Région Wallonne et gère deux refuges pour chiens et chats trouvés, maltraités ou abandonnés tout en ne pratiquant pas l'euthanasie.  
 Outre la gestion des deux refuges, Sans Collier s'investit dans différentes missions telles que : 
 * des contrôles et interventions dans les dossiers de maltraitances
 * la sensibilisation du grand public à la cause animale
 * du lobbying auprès des acteurs politiques
 * la réinsertion sociale
-[Sans Collier](https://www.sanscollier.be/index.html)
+
 
 ## B. Description des utilisateurs cibles
 Le projet vise:
