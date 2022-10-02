@@ -16,25 +16,33 @@ Le projet vise:
 ## D. Comptes-rendus des réunions
 ### **Réunion du *30-09-22* - Lieu : Sans Collier à Perwez**
 
-En présence de : 
+**En présence de : ** 
 - Sébastien De Jonge, directeur de l'ASBL Sans Collier
 - Marina Quadu
 - Kevin Keurvels
 - Quentin Roeland
 
-Ordre du jour : 
+**Ordre du jour : **
 
 Présentation du projet QTPets et approbation de l'asbl Sans Collier en tant que client
 
-Déroulement : 
+**Déroulement : **
 
 Monsieur De Jonge accepte que l'on enregistre la séance.  
-Le projet lui est présenté sur base des premières maquettes réalisées sur Figma.  Grâce au travail déjà fourni, il peut aisément se faire une idée de ce que pourrait apporter notre projet.  
-Cela lui permet d'être déjà critique quant à la concrétisation du projet.
+Le projet lui est présenté sur base des premières maquettes réalisées sur Figma.  Grâce au travail déjà fourni, il peut aisément se faire une idée de ce que pourrait apporter notre projet.    
+Cela lui permet d'être déjà critique quant à la concrétisation dudit projet.  
 Selon lui, viser la diminution des abandons de vacances n'est pas réaliste car les personnes visées n'ont pas de considération pour l'animal. Dès lors, leur proposer une alternative telle que nous la concevons ne changera pas leur attitude, il faudrait pour cela rééduquer l'être humain!  
-Par contre, notre alternative proposant l'hébergement d'un animal pour les personnes en difficulté, que ce soit matériel ou physique, est tout à fait dans la mentalité et l'éthique développées chez Sans Collier. En effet, ces personnes sont parfois contraintes et forcées d'abandonner leur animal du fait de leur situation précaire et ce, malgré leur profond respect de la condition animale.  
-Les récentes inondations ainsi que la crise sanitaire a mis en avant cette problématique avec pour conséquence une explosion de ce genre de demandes auxquelles Sans Collier a essayé de répondre en alertant son réseau de bénévoles. 
-PAS FINI!!!!!!
+Par contre, notre alternative proposant l'hébergement d'un animal pour les personnes en difficulté, que ce soit matériel ou physique, est tout à fait dans la mentalité et l'éthique développées chez Sans Collier. En effet, ces personnes sont parfois contraintes et forcées d'abandonner leur animal et on éviterait ainsi les abandons chez des personnes responsables qui aiment leurs animaux.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+Les récentes inondations ainsi que la crise sanitaire a mis en avant cette problématique avec pour conséquence une explosion de la demande à laquelle Sans Collier a essayé de répondre en alertant son réseau de bénévoles mais n'ayant pas de plateforme dédiée, cela s'est fait tant bien que mal par le biais des réseaux sociaux d'où l'intérêt de Sans Collier pour notre projet.
+En ce qui concerne la présentation et suites aux remarques de Monsieur De Jonge : 
+- une page d'accueil reprenant le but et les fonctionnalités
+- une première page reprenant les gens qui se proposent
+ - quel type de foyer
+ - quel type d'animaux
+ - quels services
+
+
+
   
 
 
