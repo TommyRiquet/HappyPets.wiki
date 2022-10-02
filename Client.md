@@ -1,14 +1,20 @@
 # Client
+Après une entrevue avec le directeur de Sans Collier, il s'avère qu'il est intéressé par notre projet et accepte de devenir notre client.
+
 ## A. Description du client
-Après une entrevue avec le directeur de Sans Collier, il s'avère qu'ils sont intéressés par notre projet.
-
-Sans Collier est une association active en Belgique dans la protection animale depuis 1972. L'association a pour objectif principal d'améliorer les relations entre l'homme et l'animal, en tenant compte de leur bien-être réciproque et de la place de l'animal dans la société.
-
+Sans Collier est une association active en Belgique dans la protection animale depuis 1972. L'association a pour objectif principal d'améliorer les relations entre l'homme et l'animal, en tenant compte de leur bien-être réciproque et de la place de l'animal dans la société.  
+L'association est basée à Perwez en Région Wallonne et gère deux refuges pour chiens et chats trouvés, maltraités ou abandonnés tout en ne pratiquant pas l'euthanasie.  
+Outre la gestion des deux refuges, Sans Collier s'investit dans différentes missions telles que : 
+* des contrôles et interventions dans les dossiers de maltraitances
+* la sensibilisation du grand public à la cause animale
+* du lobbying auprès des acteurs politiques
+* la réinsertion sociale
 
 ## B. Description des utilisateurs cibles
 Le projet vise:
-- les personnes qui ont des animaux mais qui ne peuvent pas s'en occuper pendant une période plus ou moins longue.
-- les personnes qui ont du temps libre et l'envie de s'occuper des animaux pendant cette période.
+- les personnes qui ont des animaux mais qui ne peuvent pas s'en occuper pendant une période plus ou moins déterminée.
+- les personnes qui ont la possibilité et l'envie de venir en aide à ces personnes pendant la période mentionnée.    
+
 ## C. Liste des réunions avec le client
 - vendredi 30-09-22 15h
 - vendredi 14-10-22 15h15
@@ -33,28 +39,31 @@ Le projet lui est présenté sur base des premières maquettes réalisées sur F
 Cela lui permet d'être déjà critique quant à la concrétisation dudit projet.  
 Selon lui, viser la diminution des abandons de vacances n'est pas réaliste car les personnes visées n'ont pas de considération pour l'animal. Dès lors, leur proposer une alternative telle que nous la concevons ne changera pas leur attitude, il faudrait pour cela rééduquer l'être humain!  
 Par contre, notre alternative proposant l'hébergement d'un animal pour les personnes en difficulté, que ce soit matériel ou physique, est tout à fait dans la mentalité et l'éthique développées chez Sans Collier. En effet, ces personnes sont parfois contraintes et forcées d'abandonner leur animal et on éviterait ainsi les abandons chez des personnes responsables qui aiment leurs animaux.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
-Les récentes inondations ainsi que la crise sanitaire a mis en avant cette problématique avec pour conséquence une explosion de la demande à laquelle Sans Collier a essayé de répondre en alertant son réseau de bénévoles mais n'ayant pas de plateforme dédiée, cela s'est fait tant bien que mal par le biais des réseaux sociaux d'où l'intérêt de Sans Collier pour notre projet.
+Les récentes inondations ainsi que la crise sanitaire a mis en avant cette problématique avec pour conséquence une explosion de la demande à laquelle Sans Collier a essayé de répondre en alertant son réseau de bénévoles mais n'ayant pas de plateforme dédiée, cela s'est fait tant bien que mal par le biais des réseaux sociaux d'où l'intérêt de Sans Collier pour notre projet.  
+
 En ce qui concerne la présentation et suites aux remarques de Monsieur De Jonge : 
 * une page d'accueil reprenant le but et les fonctionnalités
 * une page prioritaire reprenant les gens qui se proposent avec comme renseignements : 
   * le type de foyer, contexte d'environnement
   * le type d'animaux
-  * les services
+  * les services (ponctuel ou permanent)
   * la localité
 * une deuxième page reprenant les annonces pour les animaux avec comme renseignements : 
   * un picto générique en fonction de l'animal, possibilité de plusieurs pictos 
-  * priorité sur la sociabilisation de l'animal (ok chiens, chats, enfants...)
+  * priorité sur la sociabilisation de l'animal (ok chiens, chats, enfants, ...)
   * localisation
   * période
   * taille/poids
-* page détaillée de l'animal à aider (possibilité d'ajouter des photos, un descriptif, un commentaire...)
+* page détaillée de l'animal à aider (possibilité d'ajouter des photos, un descriptif, un commentaire, ...)
 * appréciation du service en restant positif (bien, très bien, excellent) avec la possibilité de laisser un commentaire en cas de problème
-* contrôles d'annonces pour éviter les annonces mortes et système d'alerte en cas de problème avec un annonceur.
+* une annonce par service proposé
+* contrôles d'annonces pour éviter les annonces mortes et système d'alerte en cas de problème avec un annonceur
 * carte géographique pour visualiser la localisation
 * compteur pour comptabiliser les interventions réussies
 * alerte générale en cas de catastrophes généralisées (zones sinistrées, pandémies, ...)
-* poser les conditions à l'aide de guidelines et/ou une toolbox (le but est la mise en relation, les gens prennent leur responsabilité à partir de là)
+* poser les conditions à l'aide de guidelines et/ou une toolbox (le but est la mise en relation, les gens prennent leur responsabilité à partir de là)   
 
+La réunion s'est clôturée à 15h45.
 
 
   
