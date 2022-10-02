@@ -35,10 +35,10 @@ Sur le marché, on trouve des pensions pour animaux moyennant rémunération mai
 #### Gestionnaire de Design : [Figma](https://www.figma.com/file/dTJS4qjPXVu5h1ZFIQB12u/Untitled?node-id=0%3A1)
 #### Gestionnaire de temps : 
 <details><summary>Clockify</summary>
-<a href="https://app.clockify.me/shared/632b6656265f0c46f68270e1"> Marina</a><br>
-<a href="https://app.clockify.me/shared/632b65fc3073f849b332d52b"> Tommy</a><br>
-<a href="https://app.clockify.me/shared/632b6691265f0c46f682719a"> Raphaël</a><br>
-<a href="https://app.clockify.me/shared/632b6632d13bb20f257d4d87"> Kevin</a><br>
-<a href="https://app.clockify.me/shared/632c04ba3073f849b3338c76"> Quentin</a><br>
-<a href="https://app.clockify.me/shared/632b666e265f0c46f682713c"> Nathan</a><br>
+<a href="https://app.clockify.me/shared/63394aa9bcb2b2074588e317"> Marina</a><br>
+<a href="https://app.clockify.me/shared/63394adabcb2b2074588e355"> Tommy</a><br>
+<a href="https://app.clockify.me/shared/63394acfbcb2b2074588e34c"> Raphaël</a><br>
+<a href="https://app.clockify.me/shared/63394a8e11ba64540844e183"> Kevin</a><br>
+<a href="https://app.clockify.me/shared/63394abec7550d69167a18fa"> Quentin</a><br>
+<a href="https://app.clockify.me/shared/63394ab411ba64540844e1bf"> Nathan</a><br>
 </details>
