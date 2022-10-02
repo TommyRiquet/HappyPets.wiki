@@ -49,7 +49,7 @@ En ce qui concerne la présentation et suites aux remarques de Monsieur De Jonge
   * les services (ponctuel ou permanent)
   * la localité
 * une deuxième page reprenant les annonces pour les animaux avec comme renseignements : 
-  * un picto générique en fonction de l'animal, possibilité de plusieurs pictos 
+  * un picto générique en fonction de l'animal, possibilité de plusieurs pictos par annonce
   * priorité sur la sociabilisation de l'animal (ok chiens, chats, enfants, ...)
   * localisation
   * période
@@ -62,7 +62,7 @@ En ce qui concerne la présentation et suites aux remarques de Monsieur De Jonge
 * compteur pour comptabiliser les interventions réussies
 * alerte générale en cas de catastrophes généralisées (zones sinistrées, pandémies, ...)
 * poser les conditions à l'aide de guidelines et/ou une toolbox (le but est la mise en relation, les gens prennent leur responsabilité à partir de là)   
-
+Après cette entrevue, Monsieur De Jonge accepte d'être notre client et de planifier des réunions bimensuelles.   
 La réunion s'est clôturée à 15h45.
 
 
