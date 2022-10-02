@@ -61,7 +61,8 @@ En ce qui concerne la présentation et suites aux remarques de Monsieur De Jonge
 * carte géographique pour visualiser la localisation
 * compteur pour comptabiliser les interventions réussies
 * alerte générale en cas de catastrophes généralisées (zones sinistrées, pandémies, ...)
-* poser les conditions à l'aide de guidelines et/ou une toolbox (le but est la mise en relation, les gens prennent leur responsabilité à partir de là)   
+* poser les conditions à l'aide de guidelines et/ou une toolbox (le but est la mise en relation, les gens prennent leur responsabilité à partir de là) 
+  
 Après cette entrevue, Monsieur De Jonge accepte d'être notre client et de planifier des réunions bimensuelles.   
 La réunion s'est clôturée à 15h45.
 
