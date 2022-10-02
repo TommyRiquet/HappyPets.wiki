@@ -9,6 +9,7 @@ Outre la gestion des deux refuges, Sans Collier s'investit dans différentes mis
 * la sensibilisation du grand public à la cause animale
 * du lobbying auprès des acteurs politiques
 * la réinsertion sociale
+[Sans Collier](https://www.sanscollier.be/index.html)
 
 ## B. Description des utilisateurs cibles
 Le projet vise:
