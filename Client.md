@@ -1,5 +1,5 @@
 # Client
-Après une entrevue avec le directeur de Sans Collier, il s'avère qu'il est intéressé par notre projet et accepte de devenir notre client.
+Après une entrevue avec le directeur de [Sans Collier](https://www.sanscollier.be/index.html), il s'avère qu'il est intéressé par notre projet et accepte de devenir notre client.
 
 ## A. Description du client
 [Sans Collier](https://www.sanscollier.be/index.html) est une association active en Belgique dans la protection animale depuis 1972. L'association a pour objectif principal d'améliorer les relations entre l'homme et l'animal, en tenant compte de leur bien-être réciproque et de la place de l'animal dans la société.  
