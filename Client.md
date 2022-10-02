@@ -36,10 +36,24 @@ Par contre, notre alternative proposant l'hébergement d'un animal pour les pers
 Les récentes inondations ainsi que la crise sanitaire a mis en avant cette problématique avec pour conséquence une explosion de la demande à laquelle Sans Collier a essayé de répondre en alertant son réseau de bénévoles mais n'ayant pas de plateforme dédiée, cela s'est fait tant bien que mal par le biais des réseaux sociaux d'où l'intérêt de Sans Collier pour notre projet.
 En ce qui concerne la présentation et suites aux remarques de Monsieur De Jonge : 
 * une page d'accueil reprenant le but et les fonctionnalités
-* une première page reprenant les gens qui se proposent
-  * quel type de foyer
-  * quel type d'animaux
-  * quels services
+* une page prioritaire reprenant les gens qui se proposent avec comme renseignements : 
+  * le type de foyer, contexte d'environnement
+  * le type d'animaux
+  * les services
+  * la localité
+* une deuxième page reprenant les annonces pour les animaux avec comme renseignements : 
+  * un picto générique en fonction de l'animal, possibilité de plusieurs pictos 
+  * priorité sur la sociabilisation de l'animal (ok chiens, chats, enfants...)
+  * localisation
+  * période
+  * taille/poids
+* page détaillée de l'animal à aider (possibilité d'ajouter des photos, un descriptif, un commentaire...)
+* appréciation du service en restant positif (bien, très bien, excellent) avec la possibilité de laisser un commentaire en cas de problème
+* contrôles d'annonces pour éviter les annonces mortes et système d'alerte en cas de problème avec un annonceur.
+* carte géographique pour visualiser la localisation
+* compteur pour comptabiliser les interventions réussies
+* alerte générale en cas de catastrophes généralisées (zones sinistrées, pandémies, ...)
+* poser les conditions à l'aide de guidelines et/ou une toolbox (le but est la mise en relation, les gens prennent leur responsabilité à partir de là)
 
 
 
