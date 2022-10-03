@@ -11,7 +11,7 @@
 - [Nathan Sancke-Squelin](https://github.com/Lopidurs) : Développeur
 
 ## B. Description du projet
-Le but de notre projet est de proposer une alternative aux personnes propriétaires d'un animal de compagnie et qui partent en vacances afin d'éviter les abandons.
+Le but de notre projet est de proposer une alternative aux personnes propriétaires d'un animal de compagnie et qui se retrouvent en situation précaire.  
 
 Il s'agit de mettre en relation ces personnes avec d'autres qui se proposent de garder l'animal en question pour la durée indiquée.
 Ce système peut également être intéressant pour les personnes en situation précaire, perte d'emploi, de logement ou de mobilité et qui, pour une durée plus ou moins déterminée, ne savent plus s'occuper de leur animal.
