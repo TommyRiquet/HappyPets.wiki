@@ -11,7 +11,7 @@
 - [Nathan Sancke-Squelin](https://github.com/Lopidurs) : Développeur
 
 ## B. Description du projet
-Le but de notre projet est d'éviter les abandons de circonstances. Il s'agit de proposer une alternative aux personnes propriétaires d'un ou plusieurs animaux de compagnie et qui se retrouvent en situation précaire, telle que perte d'emploi, de logement ou de mobilité et qui, pour une durée plus ou moins déterminée, ne savent plus s'occuper de leurs animaux.
+Il s'agit de proposer une alternative aux personnes propriétaires d'un ou plusieurs animaux de compagnie et qui se retrouvent en situation précaire, telle que perte d'emploi, de logement ou de mobilité et qui, pour une durée plus ou moins déterminée, ne savent plus s'occuper de leurs animaux. On évite ainsi les abandons de circonstances. 
   
 Il s'agit de mettre en relation ces personnes avec d'autres qui se proposent de garder ou de promener l'animal en question pour la durée indiquée.
 
