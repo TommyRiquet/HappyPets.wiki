@@ -11,12 +11,11 @@
 - [Nathan Sancke-Squelin](https://github.com/Lopidurs) : Développeur
 
 ## B. Description du projet
-Le but de notre projet est de proposer une alternative aux personnes propriétaires d'un animal de compagnie et qui se retrouvent en situation précaire.  
+Le but de notre projet est d'éviter les abandons de circonstances. Il s'agit de proposer une alternative aux personnes propriétaires d'un ou plusieurs animaux de compagnie et qui se retrouvent en situation précaire, telle que perte d'emploi, de logement ou de mobilité et qui, pour une durée plus ou moins déterminée, ne savent plus s'occuper de leurs animaux.
+  
+Il s'agit de mettre en relation ces personnes avec d'autres qui se proposent de garder ou de promener l'animal en question pour la durée indiquée.
 
-Il s'agit de mettre en relation ces personnes avec d'autres qui se proposent de garder l'animal en question pour la durée indiquée.
-Ce système peut également être intéressant pour les personnes en situation précaire, perte d'emploi, de logement ou de mobilité et qui, pour une durée plus ou moins déterminée, ne savent plus s'occuper de leur animal.
-
-De plus, on va développer le concept pour que, toute l'année, des personnes désireuses de rentabiliser leur temps libre tels que les étudiants ou les retraités, puissent proposer leurs services pour promener un animal de façon régulière. Dans ce cas, seuls les étudiants pourront proposer leurs services contre rémunération.
+De plus, on va développer le concept pour que, toute l'année, des personnes désireuses de rentabiliser leur temps libre, puissent proposer leurs services pour promener un animal de façon régulière.  
 
 Le projet va se présenter sous la forme d'une appli web ainsi qu'une appli mobile afin de faciliter l'accès à un grand nombre d'utilisateurs. En parallèle avec le cours de traitement de signal, nous avons l'idée de développer une intelligence artificielle de reconnaissance de l'animal sur base des photos de profil.
 
