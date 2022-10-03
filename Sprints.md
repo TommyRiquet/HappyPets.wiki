@@ -10,13 +10,13 @@ Présents : Tommy Riquet, Marina Quadu, Quentin Roeland, Raphaël Marto
 US Ajoutés : 
 |  Numéro de l'US | Complexité  |
 |---|---|
-| #4  | 8 |  
+| #4  | 13 |  
 | #5  | 8 |
 | #6  | 8 | 
 | #7  | 8 | 
 | #8  | 2 |   
 | #38  | 8 |    
-| |**Total** : 42 |  
+| |**Total** : 47 |  
 
 Nous avons ajouté 6 User Stories dans le Sprint Backlog quitte à en rajouter par après. Comme il s'agit du premier sprint ,nous ne visons pas trop haut car il faut mettre en place tous les environnements et réfléchir aux différentes technologies que nous allons utiliser.
 Il faut aussi réfléchir à notre méthodologie de travail, tel que nos conventions de codage et nos futurs Daily Meetings.
