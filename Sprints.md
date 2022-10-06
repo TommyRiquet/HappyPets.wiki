@@ -25,7 +25,7 @@ Il faut aussi réfléchir à notre méthodologie de travail, tel que nos convent
 ### Daily Scrum Meeting  
 Responsable : Nathan Sancke  
   
-Deux réunions de groupe sont programmé le lundi et le jeudi après et entre les cours où nous pouvons nous retrouvé en présentiel pour discuter du projet, vérifier l'avancement, répartir les tâches et demandé divers conseilles. Au besoin d'autres réunion peuvent être programmé. Un serveur discord à aussi été créer pour faciliter la communication et pour d'éventuel questions.  
+Deux réunions de groupe sont programmées le lundi et le jeudi après et entre les cours où nous pouvons nous retrouver en présentiel pour discuter du projet, vérifier l'avancement, répartir les tâches et demander divers conseils. Au besoin d'autres réunions peuvent être programmées. Un serveur discord a aussi été créé pour faciliter la communication et pour d'éventuelles questions.  
 réunion 22/09: discussion sur la structure des fichiers et sécurisation des branches Github  
 -> tout le monde présent  
 réunion 25/09: explication du système de branches, figma, répartition des tâches  
@@ -35,14 +35,20 @@ réunion 26/09: création des maquettes figma, nom de l'application, initialisat
 réunion 29/09: travail en groupe 
 -> tout le monde présent
 
-
-
 ### Sprint Review
 responsable : Marina Quadu
 
+Le projet, après deux semaines de sprint, a été présenté à l'ensemble du groupe 3TI et en présence des professeurs, Madame Vroman et Monsieur Van Dormael.     
+Quelques pages ont déjà été créées notamment la page Accueil. Il y a des modifications à y apporter mais principalement au niveau du texte. En effet, notre client, l'asbl Sans Collier située à Perwez, a été trouvé après sa création, donc, ses remarques n'ont pas encore été entièrement implémentées.    
+Ensuite vient la page Annonces qui met en évidence la liste des différentes annonces concernant les animaux ayant besoin d'aide. Selon les observations du client, un picto désigne l'animal et non plus une photo comme décidé au début et ceci afin d'éviter de faire "son marché de la générosité". Mais les photos de l'animal pourront apparaître dans son profil.  
+Une troisième page, celle de la création de l'annonce proprement dite est aussi terminée et fonctionnelle.
+La dernière page est celle des propositions qui permet aux personnes de proposer leur aide en fonction de la place, de la localité et de la période. Une US spécifique, non encore implémentée permettra de cliquer et d'être redirigé vers la personne en question.  
+Suite aux commentaires du client, la priorité des US a été revue ce qui explique son non-respect au niveau du backlog et certaines US doivent encore être révisées pour mieux respecter les besoins du client. 
+ 
 
 ### Sprint Retrospective
 responsable : Marina Quadu
+
 le positif  
 * chacun est là pour aider
 * présence de tout le monde aux réunions
@@ -53,7 +59,7 @@ le négatif:
 * il faudrait déterminer une heure de fin pour les réunions
 * s'en tenir à ce qu'on a dit pour les réunions pour être plus productifs  
 * plus de communication sur discord  
-* respecter les conventions décidées du début et les rédiger convenablement
+* respecter les conventions décidées du début et les rédiger convenablement pour qu'il n'y ait plus d'équivoques
 
 Solutions proposées : 
 * création d'un salon réunion avec : 
@@ -69,6 +75,7 @@ Date : 06/10
 Heure : 14h30  
 Lieu : OpenLab    
 Présents : Tommy Riquet, Marina Quadu, Quentin Roeland, Raphaël Marto, Kevin Keurvels, Nathan Sancke
+
 US Ajoutés : 
 |  Numéro de l'US | Complexité  |
 |---|---|
