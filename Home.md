@@ -1,4 +1,4 @@
-# Projet d'intégration - Groupe 2 - Projet Happy Pet
+# Projet d'intégration - Groupe 2 - Projet QTPet
 
 # Infos de base et Liens
 
