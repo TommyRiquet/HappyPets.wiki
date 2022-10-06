@@ -94,5 +94,5 @@ US Ajoutés :
 |**Total** :| 43|
 
 Nous avons rajouté 5 US au sprint backlog et 2 sont en attente d'être complétées avant d'être rajoutées. Certaines US doivent encore être révisées pour mieux coller aux besoins du client.  
-Nous allons probablement en rajouter car le sprint suivant s'étale sur 3 semaines. 
+Nous allons probablement en rajouter car le sprint suivant s'étale sur 3 semaines.  
 La prochaine réunion avec le client est programmée pour vendredi prochain, le 13/10 et nous donnera probablement l'occasion de rédiger d'autres US et d'en supprimer certaines.
