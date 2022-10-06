@@ -10,16 +10,19 @@ Présents : Tommy Riquet, Marina Quadu, Quentin Roeland, Raphaël Marto
 US Ajoutées : 
 |  Numéro de l'US | Complexité  |
 |---|---|
-| #4  | 8 |  
-| #5  | 8 |
-| #6  | 8 | 
-| #7  | 8 | 
-| #8  | 2 |   
-| #38  | 8 |    
-| |**Total** : 47 |  
+| #12| 8 |  
+| #30| 3 |
+| #37| 8 | 
+| #42| 8 | 
+| #54| 8 |   
+| #52| TT | 
+| #15| 8 |
+   
+| |**Total** : 35|  
 
-Nous avons ajouté 6 User Stories dans le Sprint Backlog quitte à en rajouter par après. Comme il s'agit du premier sprint ,nous ne visons pas trop haut car il faut mettre en place tous les environnements et réfléchir aux différentes technologies que nous allons utiliser.
-Il faut aussi réfléchir à notre méthodologie de travail, tel que nos conventions de codage et nos futurs Daily Meetings.
+Nous avons rajouté 5 US au sprint backlog et 2 sont en attente d'être complétées avant d'être rajoutées. Certaines US doivent encore être révisées pour mieux coller aux besoins du client.  
+Nous allons probablement en rajouter car le sprint suivant s'étale sur 3 semaines. 
+La prochaine réunion avec le client est programmée pour vendredi prochain, le 13/10 et nous donnera probablement l'occasion de rédiger d'autres US et d'en supprimer certaines. 
 
 
 ### Daily Scrum Meeting  
