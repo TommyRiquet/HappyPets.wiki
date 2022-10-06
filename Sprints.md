@@ -10,7 +10,7 @@ Présents : Tommy Riquet, Marina Quadu, Quentin Roeland, Raphaël Marto
 US Ajoutés : 
 |  Numéro de l'US | Complexité  |
 |---|---|
-| #4  | 13 |  
+| #4  | 8 |  
 | #5  | 8 |
 | #6  | 8 | 
 | #7  | 8 | 
