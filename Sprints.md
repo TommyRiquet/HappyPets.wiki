@@ -64,10 +64,10 @@ Solutions proposées :
 
 ## Sprint 06/10-20/10
 ### Sprint Planning Meeting
-Responsable : Marina Quadu
-Date : 06/10
-Heure : 14h30
-Lieu : OpenLab  
+Responsable : Marina Quadu  
+Date : 06/10  
+Heure : 14h30  
+Lieu : OpenLab    
 Présents : Tommy Riquet, Marina Quadu, Quentin Roeland, Raphaël Marto, Kevin Keurvels, Nathan Sancke
 US Ajoutés : 
 |  Numéro de l'US | Complexité  |
