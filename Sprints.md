@@ -10,19 +10,16 @@ Présents : Tommy Riquet, Marina Quadu, Quentin Roeland, Raphaël Marto
 US Ajoutées : 
 |  Numéro de l'US | Complexité  |
 |---|---|
-| #12| 8 |  
-| #30| 3 |
-| #37| 8 | 
-| #42| 8 | 
-| #54| 8 |   
-| #52| TT | 
-| #15| 8 |
-   
-| |**Total** : 35|  
+| #4  | 8 |  
+| #5  | 8 |
+| #6  | 8 | 
+| #7  | 8 | 
+| #8  | 2 |   
+| #38  | 8 |    
+| |**Total** : 47 |
+     
 
-Nous avons rajouté 5 US au sprint backlog et 2 sont en attente d'être complétées avant d'être rajoutées. Certaines US doivent encore être révisées pour mieux coller aux besoins du client.  
-Nous allons probablement en rajouter car le sprint suivant s'étale sur 3 semaines. 
-La prochaine réunion avec le client est programmée pour vendredi prochain, le 13/10 et nous donnera probablement l'occasion de rédiger d'autres US et d'en supprimer certaines. 
+Nous avons rajouté 6 User Stories au Sprint Backlog. Comme c'est le début, nous préférons commencer doucement quitte à en rajouter au fur et à mesure.  
 
 
 ### Daily Scrum Meeting  
@@ -87,11 +84,15 @@ Présents : Tommy Riquet, Marina Quadu, Quentin Roeland, Raphaël Marto, Kevin K
 US Ajoutés : 
 |  Numéro de l'US | Complexité  |
 |---|---|
-| #4  | 8 |  
-| #5  | 8 |
-| #6  | 8 | 
-| #7  | 8 | 
-| #8  | 2 |   
-| #38  | 8 |    
-| |**Total** : 47 |
+| #12| 8 |  
+| #30| 3 |
+| #37| 8 | 
+| #42| 8 | 
+| #54| 8 |   
+| #52| TT | 
+| #15| 8 |
+|**Total** :| 43|
 
+Nous avons rajouté 5 US au sprint backlog et 2 sont en attente d'être complétées avant d'être rajoutées. Certaines US doivent encore être révisées pour mieux coller aux besoins du client.  
+Nous allons probablement en rajouter car le sprint suivant s'étale sur 3 semaines. 
+La prochaine réunion avec le client est programmée pour vendredi prochain, le 13/10 et nous donnera probablement l'occasion de rédiger d'autres US et d'en supprimer certaines.
