@@ -38,9 +38,11 @@ réunion 29/09: travail en groupe
 
 
 ### Sprint Review
+responsable : Marina Quadu
 
 
 ### Sprint Retrospective
+responsable : Marina Quadu
 le positif  
 * chacun est là pour aider
 * présence de tout le monde aux réunions
@@ -59,3 +61,22 @@ Solutions proposées :
   * sujet
   * checklist des points à aborder
  
+
+## Sprint 06/10-20/10
+### Sprint Planning Meeting
+Responsable : Marina Quadu
+Date : 06/10
+Heure : 14h30
+Lieu : OpenLab  
+Présents : Tommy Riquet, Marina Quadu, Quentin Roeland, Raphaël Marto, Kevin Keurvels, Nathan Sancke
+US Ajoutés : 
+|  Numéro de l'US | Complexité  |
+|---|---|
+| #4  | 8 |  
+| #5  | 8 |
+| #6  | 8 | 
+| #7  | 8 | 
+| #8  | 2 |   
+| #38  | 8 |    
+| |**Total** : 47 |
+
