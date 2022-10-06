@@ -41,3 +41,21 @@ réunion 29/09: travail en groupe
 
 
 ### Sprint Retrospective
+le positif  
+* chacun est là pour aider
+* présence de tout le monde aux réunions
+* tout a été préparé avant de commencer à coder
+
+le négatif:
+* tout le monde doit être à l'heure aux réunions
+* il faudrait déterminer une heure de fin pour les réunions
+* s'en tenir à ce qu'on a dit pour les réunions pour être plus productifs  
+* plus de communication sur discord  
+* respecter les conventions décidées du début et les rédiger convenablement
+
+Solutions proposées : 
+* création d'un salon réunion avec : 
+  * heures des réunions
+  * sujet
+  * checklist des points à aborder
+ 
