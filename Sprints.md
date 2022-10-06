@@ -7,7 +7,7 @@ Date : 22/09
 Heures : 11h  
 Lieu : OpenLab  
 Présents : Tommy Riquet, Marina Quadu, Quentin Roeland, Raphaël Marto   
-US Ajoutés : 
+US Ajoutées : 
 |  Numéro de l'US | Complexité  |
 |---|---|
 | #4  | 8 |  
@@ -36,33 +36,38 @@ réunion 29/09: travail en groupe
 -> tout le monde présent
 
 ### Sprint Review
-responsable : Marina Quadu
+Responsable : Marina Quadu
 
-Le projet, après deux semaines de sprint, a été présenté à l'ensemble du groupe 3TI et en présence des professeurs, Madame Vroman et Monsieur Van Dormael.     
-Quelques pages ont déjà été créées notamment la page Accueil. Il y a des modifications à y apporter mais principalement au niveau du texte. En effet, notre client, l'asbl Sans Collier située à Perwez, a été trouvé après sa création, donc, ses remarques n'ont pas encore été entièrement implémentées.    
-Ensuite vient la page Annonces qui met en évidence la liste des différentes annonces concernant les animaux ayant besoin d'aide. Selon les observations du client, un picto désigne l'animal et non plus une photo comme décidé au début et ceci afin d'éviter de faire "son marché de la générosité". Mais les photos de l'animal pourront apparaître dans son profil.  
-Une troisième page, celle de la création de l'annonce proprement dite est aussi terminée et fonctionnelle.
+Le projet, après deux semaines de sprint, a été présenté à l'ensemble du groupe 3TI et en présence des professeurs, Madame Vroman et Monsieur Van Dormael.  
+   
+Quelques pages ont déjà été créées notamment la page Accueil. Il y a des modifications à y apporter mais principalement au niveau du texte. En effet, notre client, l'asbl Sans Collier située à Perwez, a été trouvé après sa création, donc, ses remarques n'ont pas encore été entièrement implémentées.
+    
+Ensuite vient la page Annonces qui met en évidence la liste des différentes annonces concernant les animaux ayant besoin d'aide. Selon les observations du client, un picto désigne l'animal et non plus une photo comme décidé au début et ceci afin d'éviter de faire "son marché de la générosité". Mais les photos de l'animal pourront apparaître dans son profil. 
+ 
+Une troisième page, celle de la création de l'annonce proprement dite est aussi terminée et fonctionnelle.  
+
 La dernière page est celle des propositions qui permet aux personnes de proposer leur aide en fonction de la place, de la localité et de la période. Une US spécifique, non encore implémentée permettra de cliquer et d'être redirigé vers la personne en question.  
+  
 Suite aux commentaires du client, la priorité des US a été revue ce qui explique son non-respect au niveau du backlog et certaines US doivent encore être révisées pour mieux respecter les besoins du client. 
  
 
 ### Sprint Retrospective
 responsable : Marina Quadu
 
-le positif  
+#### Les points positifs  
 * chacun est là pour aider
 * présence de tout le monde aux réunions
 * tout a été préparé avant de commencer à coder
 
-le négatif:
+#### Les points négatifs:
 * tout le monde doit être à l'heure aux réunions
 * il faudrait déterminer une heure de fin pour les réunions
 * s'en tenir à ce qu'on a dit pour les réunions pour être plus productifs  
 * plus de communication sur discord  
 * respecter les conventions décidées du début et les rédiger convenablement pour qu'il n'y ait plus d'équivoques
 
-Solutions proposées : 
-* création d'un salon réunion avec : 
+#### Solutions proposées : 
+* Création d'un salon réunion avec : 
   * heures des réunions
   * sujet
   * checklist des points à aborder
