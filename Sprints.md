@@ -19,7 +19,8 @@ US Ajoutées :
 | |**Total** : 47 |
      
 
-Nous avons rajouté 6 User Stories au Sprint Backlog. Comme c'est le début, nous préférons commencer doucement quitte à en rajouter au fur et à mesure.  
+Nous avons ajouté 6 User Stories dans le Sprint Backlog quitte à en rajouter par après. Comme il s'agit du premier sprint ,nous ne visons pas trop haut car il faut mettre en place tous les environnements et réfléchir aux différentes technologies que nous allons utiliser.
+Il faut aussi réfléchir à notre méthodologie de travail, tel que nos conventions de codage et nos futurs Daily Meetings  
 
 
 ### Daily Scrum Meeting  
@@ -95,4 +96,4 @@ US Ajoutés :
 
 Nous avons rajouté 5 US au sprint backlog et 2 sont en attente d'être complétées avant d'être rajoutées. Certaines US doivent encore être révisées pour mieux coller aux besoins du client.  
 Nous allons probablement en rajouter car le sprint suivant s'étale sur 3 semaines.  
-La prochaine réunion avec le client est programmée pour vendredi prochain, le 13/10 et nous donnera probablement l'occasion de rédiger d'autres US et d'en supprimer certaines.
+La prochaine réunion avec le client est programmée pour vendredi prochain, le 14/10 et nous donnera probablement l'occasion de rédiger d'autres US et d'en supprimer certaines.
