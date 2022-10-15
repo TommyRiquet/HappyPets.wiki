@@ -2,7 +2,7 @@
 # [Backlog](https://github.com/users/TommyRiquet/projects/6)
 
 ## A. Liste et description des différents types d'utilisateurs
-- Administrateur : Utilisateur connecté ayant les droit d'administration.
+- Administrateur : Utilisateur connecté ayant les droits d'administration.
 - Utilisateur connecté : Utilisateur ayant un compte auquel il est connecté.
 - Utilisateur non connecté : Utilisateur ayant un compte auquel il n'est pas connecté.
 - Visiteur : Utilisateur n'ayant pas de compte.
