@@ -36,7 +36,8 @@ Présentation du projet QTPets et approbation de l'asbl Sans Collier en tant que
 
 **Déroulement :**
 
-Monsieur De Jonge accepte que l'on enregistre la séance.  
+Monsieur De Jonge accepte que l'on enregistre la séance.
+  
 Le projet lui est présenté sur base des premières maquettes réalisées sur Figma.  Grâce au travail déjà fourni, il peut aisément se faire une idée de ce que pourrait apporter notre projet.    
 Cela lui permet d'être déjà critique quant à la concrétisation dudit projet.  
 Selon lui, viser la diminution des abandons de vacances n'est pas réaliste car les personnes visées n'ont pas de considération pour l'animal. Dès lors, leur proposer une alternative telle que nous la concevons ne changera pas leur attitude, il faudrait pour cela rééduquer l'être humain!  
@@ -84,15 +85,25 @@ Présentation de l'avancée du projet
 
 **Déroulement :**
   
-Monsieur De Jonge accepte que l'on enregistre la séance.  
+Monsieur De Jonge accepte que l'on enregistre la séance.
+  
 Nous lui montrons la page d'accueil. La question du compteur qui avait été évoquée à la fin de la réunion précédente est clarifiée. Il s'agit bien d'un compteur comptabilisant le nombre d'animaux que la plateforme a pu secourir en se basant sur le nombre d'annonces créées.
 Ne pas oublier de remanier le texte de la page d'accueil!  
 Les checkbox "ok chiens, chats, enfants" prévues dans la fiche de chaque animal n'ont pas lieu d'être pour des animaux autres que les chiens ou les chats, elles seront retirées pour les autres types.  
 De plus, mettre les checks en vert pour que ce soit plus visuel et peut-être remplacer "chien, chat, enfant" par un pictogram, à voir au niveau visuel.   
-On devra rajouter sur la fiche de l'animal la demande spécifique à savoir : garde à domicile, promenade, gardiennage... ainsi que la durée en jours du  service demandé, le sexe de l'animal et si l'animal est stérilisé ou non. Tout cela de manière à faciliter la recherche de l'utilisateur et éviter une lassitude à l'utilisation.    
-Le client soulève la question de savoir si un utilisateur peut mettre son annonce en pause. Cela va donner lieu à une nouvelle US car nous n'y avions pas pensé.  
+On devra rajouter sur la fiche de l'animal : 
+* la demande spécifique à savoir : garde à domicile, promenade, gardiennage... 
+* la durée en jours du service demandé
+* le sexe de l'animal
+* si l'animal est stérilisé ou non.
+ 
+Tout cela de manière à faciliter la recherche de l'utilisateur et éviter une lassitude à l'utilisation.
+     
+Le client soulève la question de savoir si un utilisateur peut mettre son annonce en pause. Cela va donner lieu à une nouvelle US.  
 De même, lorsque l'utilisateur se rend sur le site pour mettre une évaluation sur le service fourni, l'idéal serait de proposer directement à cet utilisateur la possibilité de réitérer son annonce le cas échéant ou de la retirer tout simplement afin de ne pas rester avec des annonces dormantes plus longtemps que nécessaire.  
-Le client rappelle l'importance de la géolocalisation de l'utilisateur afin de proposer un tri sélectif au niveau des annonces et de rajouter aussi sur la fiche de l'animal la distance entre les deux protagonistes. 
+  
+Le client rappelle l'importance de la géolocalisation de l'utilisateur afin de proposer un tri sélectif au niveau des annonces et de rajouter aussi sur la fiche de l'animal la distance entre les deux protagonistes.
+ 
 La réunion s'est clôturée à 11h45. 
 
 
