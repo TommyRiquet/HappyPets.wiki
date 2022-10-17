@@ -18,8 +18,9 @@ Le projet vise:
 
 ## C. Liste des réunions avec le client
 - vendredi 30-09-22 15h
-- vendredi 14-10-22 15h15
+- lundi 17-10-22 11h15
 - vendredi 28-10-22 15h15
+
 ## D. Comptes-rendus des réunions
 ### **Réunion du *30-09-22* - Lieu : Sans Collier à Perwez**
 
@@ -67,7 +68,22 @@ En ce qui concerne la présentation et suites aux remarques de Monsieur De Jonge
 Après cette entrevue, Monsieur De Jonge accepte d'être notre client et de planifier des réunions bimensuelles.   
 La réunion s'est clôturée à 15h45.
 
+### **Réunion du *17-10-22* - Lieu : Sans Collier à Perwez**
 
+**En présence de :** 
+- Sébastien De Jonge, directeur de l'ASBL Sans Collier
+- Marina Quadu
+- Tommy Riquet
+- Quentin Roeland
+- Nathan Sancke 
+- Raphaël Marto 
+
+**Ordre du jour :**
+
+Présentation de l'avancée du projet.
+
+**Déroulement :**
   
-
+Monsieur De Jonge accepte que l'on enregistre la séance.  
+Nous lui montrons 
 
