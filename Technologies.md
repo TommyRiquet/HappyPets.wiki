@@ -15,4 +15,4 @@ Par souci de cohérence nous avons choisi de réaliser une application en Full-S
 ## Base de données  
 
 Pour la Base de données nous avons besoin d'une base de données relationnelle et gratuite.
-Nous avons donc décidé que la base de données serra en MySQL car elle répond à nos attentes, est facile d'accès et possède une grande documentation. De plus c'est aussi le gestionnaire de base de données avec lequel l'équipe à l'habitude de travailler.
+Nous avons donc opté pour MySQL car elle répond à nos attentes, est facile d'accès et possède une grande documentation. De plus c'est aussi le gestionnaire de base de données avec lequel l'équipe à l'habitude de travailler.
