@@ -31,7 +31,15 @@ Le framework que nous avons choisi est *React* car il est très simple d'utilisa
 - React-Bootstrap: est une bibliothèque contenant plein de composants stylisés Bootstrap prêts à l'emploi.
 ## Backend  
 
-Par souci de cohérence nous avons choisi de réaliser une application en Full-Stack JS. Le framework le plus populaire en Backend JS est *Express*. En effet Express est minimaliste, très flexible et possède une grande documentation.  
+Par souci de cohérence nous avons choisi de réaliser une application en Full-Stack JS. Nous avons donc décidé que le framework devra tourner dans un environnement node.js. Nous alors retenu trois framwork populaires nous semblant intéressant: Next.js, Express Fastify
+
+###Présentation  
+#### Next.js
+Est un framework fonctionnant avec React. Il est simple, facile d'utilisation et est facilement déployable. 
+#### Express
+Express est tout comme son nom l'indique un framework express. C'est un framework minimaliste et donc flexible, performant et impose peu de contraites. Il est souvent considérer comme étant une configuration standard. 
+#### Fastify
+
 
 ### Bibliothèques supplémentaires
 
