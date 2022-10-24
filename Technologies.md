@@ -5,17 +5,16 @@ Parmi les plus populaires, on retrouve :
 - Angular
 - Vue
 - React
-React est à la base une bibliothèque mais ses nombreux outils et packages font que nous pouvons la placer au même niveau que les frameworks cités ci-dessus.
  
 Nous avons donc décidé que le Framework que nous utiliserons serait l'un de ces trois là pour qu'une documentation fournie soit disponible et que les compétences obtenues soient utiles dans nos futurs projets.  
 ### Présentation  
 #### Angular  
-Angular est un framework open source crée en 2009 par google, utilisant TypeScript. Il est entretenu par une équipe de chez Google ainsi que par une communauté de particuliers et de sociétés. Angular est complet et homogène, on a pas besoin d'ajouter de composants extérieurs pour avoir un fonctionnement complet et optimal. L'objectif principal de React est d'être rapide, évolutif et simple.
+Angular est un framework open source créé en 2009 par google, utilisant TypeScript. Il est entretenu par une équipe de chez Google ainsi que par une communauté de particuliers et de sociétés. Angular est complet et homogène, on n'a pas besoin d'ajouter de composants extérieurs pour avoir un fonctionnement complet et optimal. L'objectif principal de React est d'être rapide, évolutif et simple.
 #### React
-React est une librairie javascript créé par Facebook. Bien que se ne soit originellement qu'une librairie cette dernière est devenu tellement complète qu'à l'heure actuelle nous la considérons comme un Framework. React a été utilisé pour la première fois en 2011 sur Facebook et sur Instagram en 2012.
+React est une librairie javascript créée par Facebook. Bien que ce ne soit originellement qu'une librairie, cette dernière est devenu tellement complète qu'à l'heure actuelle nous la considérons comme un Framework. React a été utilisé pour la première fois en 2011 sur Facebook et sur Instagram en 2012.
 #### Vue
 Vue est un framework open-source créé par Evan You en 2014. C'est un Framework minimaliste qui se concentre principalement sur les vues. Pour tout 
-React permet aux développeurs de créer de grandes applications web qui peuvent modifier les données, sans avoir à recharger la page. . Il ne fonctionne que sur les interfaces utilisateur de l'application.
+React permet aux développeurs de créer de grandes applications web qui peuvent modifier les données, sans avoir à recharger la page. Il ne fonctionne que sur les interfaces utilisateur de l'application.
 ### Comparaison  
 
 
