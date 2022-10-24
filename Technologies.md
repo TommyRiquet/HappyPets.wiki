@@ -33,14 +33,17 @@ Le framework que nous avons choisi est *React* car il est très simple d'utilisa
 
 Par souci de cohérence nous avons choisi de réaliser une application en Full-Stack JS. Nous avons donc décidé que le framework devra tourner dans un environnement node.js. Nous alors retenu trois framwork populaires nous semblant intéressant: Next.js, Express Fastify
 
-###Présentation  
+### Présentation  
 #### Next.js
 Est un framework fonctionnant avec React. Il est simple, facile d'utilisation et est facilement déployable. 
 #### Express
 Express est tout comme son nom l'indique un framework express. C'est un framework minimaliste et donc flexible, performant et impose peu de contraites. Il est souvent considérer comme étant une configuration standard. 
 #### Fastify
+Comme son nom l'indique le but de se Framework est d'être rapide et c'est même le framework backend le plus rapide.
 
+### Conclusion
 
+Nous avons choisi express par ce que nous n'avions besoin de rien de plus.
 ### Bibliothèques supplémentaires
 
 - Sequelize: est un ORM qui nous facilitera l'interaction et la sécurisation avec la base de données.  
