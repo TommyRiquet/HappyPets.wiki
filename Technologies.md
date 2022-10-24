@@ -16,8 +16,14 @@ React est une librairie javascript créée par Facebook. Bien que ce ne soit ori
 Vue est un framework open-source créé par Evan You en 2014. C'est un Framework minimaliste qui se concentre principalement sur les vues. Pour tout 
 React permet aux développeurs de créer de grandes applications web qui peuvent modifier les données, sans avoir à recharger la page. Il ne fonctionne que sur les interfaces utilisateur de l'application.
 ### Comparaison  
+| | Angular | React | Vue
+|-| ----------|-----|-----
+|Performances | Moyen | Haut | Haut
+|Scalabilité| Haut|Haut|Faible
+|Aprentissage|Difficile|Moyen|Facile
+|Utilisation|Grand|Très grand|Grand
 
-
+### Conclusion
 Le framework que nous avons choisi est *React* car il est très simple d'utilisation, très populaire, flexible et est le framework sur lequel l'équipe a le plus d'expérience. De plus, l'équipe souhaitant faire une version mobile de l'application le choix de React permettra de faciliter cette migration en utilisant React native pour la version mobile.  
 
 ### Bibliothèques supplémentaires
