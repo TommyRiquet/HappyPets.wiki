@@ -1,6 +1,13 @@
 # Technologies
-## Frontend  
-Les trois framwork les plus utilisés en js sont Angular, React et Vue. Nous avons donc décider que le Framework que nous utiliserons serait l'un de ces trois là pour qu'une documentation fournie soit disponible et que les compétences obtenu soient utiles dans nos futurs projets.  
+## Frontend 
+JavaScript est considéré comme le langage du Web. Ce n'est en aucun cas le seul langage présent sur le Web, mais il est suffisamment populaire pour qu'un certain nombre de frameworks soient disponibles.  
+Parmi les plus populaires, on retrouve : 
+- Angular
+- Vue
+- React
+React est à la base une bibliothèque mais ses nombreux outils et packages font que nous pouvons la placer au même niveau que les frameworks cités ci-dessus.
+ 
+Nous avons donc décidé que le Framework que nous utiliserons serait l'un de ces trois là pour qu'une documentation fournie soit disponible et que les compétences obtenues soient utiles dans nos futurs projets.  
 ### Présentation  
 #### Angular  
 Angular est un framework open source crée en 2009 par google, utilisant TypeScript. Il est entretenu par une équipe de chez Google ainsi que par une communauté de particuliers et de sociétés. Angular est complet et homogène, on a pas besoin d'ajouter de composants extérieurs pour avoir un fonctionnement complet et optimal. L'objectif principal de React est d'être rapide, évolutif et simple.
