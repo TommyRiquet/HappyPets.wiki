@@ -1,5 +1,17 @@
 # Technologies
-## Frontend
+## Frontend  
+Les trois framwork les plus utilisés en js sont Angular, React et Vue. Nous avons donc décider que le Framework que nous utiliserons serait l'un de ces trois là pour qu'une documentation fournie soit disponible et que les compétences obtenu soient utiles dans nos futurs projets.  
+### Présentation  
+#### Angular  
+Angular est un framework open source crée en 2009 par google, utilisant TypeScript. Il est entretenu par une équipe de chez Google ainsi que par une communauté de particuliers et de sociétés. Angular est complet et homogène, on a pas besoin d'ajouter de composants extérieurs pour avoir un fonctionnement complet et optimal. L'objectif principal de React est d'être rapide, évolutif et simple.
+#### React
+React est une librairie javascript créé par Facebook. Bien que se ne soit originellement qu'une librairie cette dernière est devenu tellement complète qu'à l'heure actuelle nous la considérons comme un Framework. React a été utilisé pour la première fois en 2011 sur Facebook et sur Instagram en 2012.
+#### Vue
+Vue est un framework open-source créé par Evan You en 2014. C'est un Framework minimaliste qui se concentre principalement sur les vues. Pour tout 
+React permet aux développeurs de créer de grandes applications web qui peuvent modifier les données, sans avoir à recharger la page. . Il ne fonctionne que sur les interfaces utilisateur de l'application.
+### Comparaison  
+
+
 Le framework que nous avons choisi est *React* car il est très simple d'utilisation, très populaire, flexible et est le framework sur lequel l'équipe a le plus d'expérience. De plus, l'équipe souhaitant faire une version mobile de l'application le choix de React permettra de faciliter cette migration en utilisant React native pour la version mobile.  
 
 ### Bibliothèques supplémentaires
