@@ -97,3 +97,21 @@ US Ajoutés :
 Nous avons rajouté 5 US au sprint backlog et 2 sont en attente d'être complétées avant d'être rajoutées. Certaines US doivent encore être révisées pour mieux coller aux besoins du client.  
 Nous allons probablement en rajouter car le sprint suivant s'étale sur 3 semaines.  
 La prochaine réunion avec le client est programmée pour vendredi prochain, le 14/10 et nous donnera probablement l'occasion de rédiger d'autres US et d'en supprimer certaines.
+
+
+### Sprint Review
+Responsable: Tommy Riquet
+
+Présentation de l'avancement du site aux professeurs 
+Quelques soucis ont été rencontré lors de la review , une page qui ne s'affiche pas .
+Malgré ces quelques problèmes, le professeur est content de l'avancement du projet, pour le prochain sprint, nous allons nous concentrer sur la navigation du site et la connexion entre les pages.
+
+
+### Sprint Retrospective
+Responsable: Tommy Riquet
+
+- Mettre en place des tests d'intégration 
+- Faire plus attention au pull requests/review
+- Github c'est de la merde car on est nul
+
+
