@@ -119,9 +119,9 @@ Responsable: Tommy Riquet
 
 ### Sprint Planning Meeting
 Responsable : Marina Quadu  
-Date : 06/10  
-Heure : 14h30  
-Lieu : OpenLab    
+Date : 28/10  
+Heure : 20h00  
+Lieu : Distanciel    
 Présents : Tommy Riquet, Marina Quadu, Quentin Roeland, Raphaël Marto, Nathan Sancke
 
 US Ajoutés : 
