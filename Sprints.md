@@ -114,4 +114,28 @@ Responsable: Tommy Riquet
 - Faire plus attention au pull requests/review
 - Github c'est de la merde car on est nul
 
+## Sprint 28/10-17/11
+### Sprint Planning Meeting
+
+### Sprint Planning Meeting
+Responsable : Marina Quadu  
+Date : 06/10  
+Heure : 14h30  
+Lieu : OpenLab    
+Présents : Tommy Riquet, Marina Quadu, Quentin Roeland, Raphaël Marto, Nathan Sancke
+
+US Ajoutés : 
+|  Numéro de l'US | Complexité  |
+|---|---|
+| #6| 8 |  
+| #30| 8 |
+| #12| 8 | 
+| #52| TT | 
+| #88| 8 |   
+| #30| 8 | 
+| #63| 2 |
+| #23| 8 |
+|**Total** :| 50|
+
+
 
