@@ -116,8 +116,6 @@ Responsable: Tommy Riquet
 
 ## Sprint 28/10-17/11
 ### Sprint Planning Meeting
-
-### Sprint Planning Meeting
 Responsable : Marina Quadu  
 Date : 28/10  
 Heure : 20h00  
