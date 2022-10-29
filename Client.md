@@ -91,7 +91,7 @@ Monsieur De Jonge accepte que l'on enregistre la séance.
 Nous lui montrons la page d'accueil. La question du compteur qui avait été évoquée à la fin de la réunion précédente est clarifiée. Il s'agit bien d'un compteur comptabilisant le nombre d'animaux que la plateforme a pu secourir en se basant sur le nombre d'annonces créées.
 Ne pas oublier de remanier le texte de la page d'accueil!  
 Les checkbox "ok chiens, chats, enfants" prévues dans la fiche de chaque animal n'ont pas lieu d'être pour des animaux autres que les chiens ou les chats, elles seront retirées pour les autres types.  
-De plus, mettre les checks en vert pour que ce soit plus visuel et peut-être remplacer "chien, chat, enfant" par un pictogramme, à voir au niveau visuel.   
+De plus, mettre les checks en vert pour que ce soit plus visuel et peut-être remplacer "chien, chat, enfant" par un pictogramme, à voir au niveau visuel.     
 On devra rajouter sur la fiche de l'animal : 
 * la demande spécifique à savoir : garde à domicile, promenade, gardiennage... 
 * la durée en jours du service demandé
