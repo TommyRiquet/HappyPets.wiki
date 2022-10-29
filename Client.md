@@ -20,6 +20,7 @@ Le projet vise:
 - vendredi 30-09-22 15h
 - lundi 17-10-22 11h15
 - vendredi 28-10-22 15h15
+- mercredi 16-11-22 13h15
 
 ## D. Comptes-rendus des réunions
 ### **Réunion du *30-09-22* - Lieu : Sans Collier à Perwez**
@@ -90,7 +91,7 @@ Monsieur De Jonge accepte que l'on enregistre la séance.
 Nous lui montrons la page d'accueil. La question du compteur qui avait été évoquée à la fin de la réunion précédente est clarifiée. Il s'agit bien d'un compteur comptabilisant le nombre d'animaux que la plateforme a pu secourir en se basant sur le nombre d'annonces créées.
 Ne pas oublier de remanier le texte de la page d'accueil!  
 Les checkbox "ok chiens, chats, enfants" prévues dans la fiche de chaque animal n'ont pas lieu d'être pour des animaux autres que les chiens ou les chats, elles seront retirées pour les autres types.  
-De plus, mettre les checks en vert pour que ce soit plus visuel et peut-être remplacer "chien, chat, enfant" par un pictogram, à voir au niveau visuel.   
+De plus, mettre les checks en vert pour que ce soit plus visuel et peut-être remplacer "chien, chat, enfant" par un pictogramme, à voir au niveau visuel.   
 On devra rajouter sur la fiche de l'animal : 
 * la demande spécifique à savoir : garde à domicile, promenade, gardiennage... 
 * la durée en jours du service demandé
@@ -101,10 +102,43 @@ Tout cela de manière à faciliter la recherche de l'utilisateur et éviter une 
      
 Le client soulève la question de savoir si un utilisateur peut mettre son annonce en pause. Cela va donner lieu à une nouvelle US.  
 De même, lorsque l'utilisateur se rend sur le site pour mettre une évaluation sur le service fourni, l'idéal serait de proposer directement à cet utilisateur la possibilité de réitérer son annonce le cas échéant ou de la retirer tout simplement afin de ne pas rester avec des annonces dormantes plus longtemps que nécessaire.  
+
+
+### **Réunion du *28-10-22* - Lieu : Sans Collier à Perwez**
+
+**En présence de :** 
+- Sébastien De Jonge, directeur de l'ASBL Sans Collier
+- Marina Quadu
+- Tommy Riquet
+
+**Ordre du jour :**
+
+Présentation de l'avancée du projet 
+
+**Déroulement :**
   
-Le client rappelle l'importance de la géolocalisation de l'utilisateur afin de proposer un tri sélectif au niveau des annonces et de rajouter aussi sur la fiche de l'animal la distance entre les deux protagonistes.
- 
-La réunion s'est clôturée à 11h45. 
+Monsieur De Jonge accepte que l'on enregistre la séance.
+
+Présentation du compteur ajouté à la page d'accueil, le client propose : 
+* mettre 2 compteurs, les offres et les annonces.  
+Présentation de la carte de l'animal, le client propose : 
+* remplacer gardiennage par hébergement 
+* recentrer le service demandé
+* retirer le propriétaire
+* retirer l'âge  
+* remplacer 
+Concernant les services proposés, on étoffe les catégories : 
+* soins à domicile
+* garde à domicile 
+* promenade
+* logement
+Au niveau du logo, Monsieur De Jonge préconise d'avoir une identité propre plutôt que de reprendre le logo de Sans Collier. En effet, cette plateforme doit pouvoir servir à d'autres et, le secteur étant un secteur assez compliqué, le fait d'être relié à Sans Collier pourrait empêcher certains d'utiliser ou de promouvoir la plateforme.  
+Au niveau du nom, Monsieur De Jonge penche pour quelque chose de positif et trouve la proposition HappyPets très sympathique. À voir si le nom est dispo.
+
+Pas Fini...............
+
+  
+
 
 
 
