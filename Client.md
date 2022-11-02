@@ -132,10 +132,13 @@ Concernant les services proposés, on étoffe les catégories :
 * garde à domicile 
 * promenade
 * logement
-Au niveau du logo, Monsieur De Jonge préconise d'avoir une identité propre plutôt que de reprendre le logo de Sans Collier. En effet, cette plateforme doit pouvoir servir à d'autres et, le secteur étant un secteur assez compliqué, le fait d'être relié à Sans Collier pourrait empêcher certains d'utiliser ou de promouvoir la plateforme.  
-Au niveau du nom, Monsieur De Jonge penche pour quelque chose de positif et trouve la proposition HappyPets très sympathique. À voir si le nom est dispo et brainstorming des 2 côtés.  
-Au niveau de la modération au sein de la plateforme, il est décidé de permettre aux utilisateurs de signaler une annonce, qui sera mise en suspens jusqu'à vérification, à raison d'un maximum de 3 annonces par jour. Un système de détection de mots inappropriés et de n° de téléphone sera mis en place.  
-Au niveau de la page des propositions, on se pose la question du bien fondé de la page. Il est décidé qu'elle sera un récapitulatif des offres de services sur le même schéma que la vignette de l'animal. On y retrouve l'offre que la personne propose, les animaux qu'il possède et leurs affinités chien, chat, enfant
+
+Au niveau du logo, Monsieur De Jonge préconise d'avoir une identité propre plutôt que de reprendre le logo de Sans Collier. En effet, cette plateforme doit pouvoir servir à d'autres et, le secteur étant un secteur assez compliqué, le fait d'être relié à Sans Collier pourrait empêcher certains d'utiliser ou de promouvoir la plateforme.    
+Au niveau du nom, Monsieur De Jonge penche pour quelque chose de positif et trouve la proposition HappyPets très sympathique. À voir si le nom est dispo et brainstorming des 2 côtés.    
+Au niveau de la modération au sein de la plateforme, il est décidé de permettre aux utilisateurs de signaler une annonce, qui sera mise en suspens jusqu'à vérification, à raison d'un maximum de 3 annonces par jour. Un système de détection de mots inappropriés et de n° de téléphone sera mis en place.     
+Au niveau de la page des propositions, on se pose la question du bien fondé de la page. Il est décidé qu'elle sera un récapitulatif des offres de services sur le même schéma que la vignette de l'animal et renommée en "Offre de services". On y retrouve l'offre que la personne propose, les animaux qu'il possède et leurs affinités chien, chat, enfant.  
+Dès lors, la personne qui est intéressée de répondre favorablement à une demande est mise en contact directement via le chat. Il faut prévoir un moyen de rediriger la personne vers le chat afin qu'elle puisse laisser un message. Une vérification dans la base de données permet de prévenir également la personne grâce à une alerte en cas de restrictions chien, chat, enfant.  
+
 PAS FINI!!
 
 
