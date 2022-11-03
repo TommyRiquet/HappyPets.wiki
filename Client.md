@@ -67,7 +67,8 @@ En ce qui concerne la présentation et suites aux remarques de Monsieur De Jonge
 * alerte générale en cas de catastrophes généralisées (zones sinistrées, pandémies, ...)
 * poser les conditions à l'aide de guidelines et/ou une toolbox (le but est la mise en relation, les gens prennent leur responsabilité à partir de là) 
   
-Après cette entrevue, Monsieur De Jonge accepte d'être notre client et de planifier des réunions bimensuelles.   
+Après cette entrevue, Monsieur De Jonge accepte d'être notre client et de planifier des réunions bimensuelles. 
+  
 La réunion s'est clôturée à 15h45.
 
 ### **Réunion du *17-10-22* - Lieu : Sans Collier à Perwez**
@@ -103,6 +104,8 @@ Tout cela de manière à faciliter la recherche de l'utilisateur et éviter une 
 Le client soulève la question de savoir si un utilisateur peut mettre son annonce en pause. Cela va donner lieu à une nouvelle US.  
 De même, lorsque l'utilisateur se rend sur le site pour mettre une évaluation sur le service fourni, l'idéal serait de proposer directement à cet utilisateur la possibilité de réitérer son annonce le cas échéant ou de la retirer tout simplement afin de ne pas rester avec des annonces dormantes plus longtemps que nécessaire.  
 
+La réunion s'est clôturée à 11h45.
+
 
 ### **Réunion du *28-10-22* - Lieu : Sans Collier à Perwez**
 
@@ -119,27 +122,41 @@ Présentation de l'avancée du projet
   
 Monsieur De Jonge accepte que l'on enregistre la séance.
 
-Présentation du compteur ajouté à la page d'accueil, le client propose : 
-* mettre 2 compteurs, les offres et les annonces.  
+Présentation du compteur ajouté à la page d'accueil, le client propose de regrouper les offres et les annonces pour avoir un chiffre plus important.
+ 
 Présentation de la carte de l'animal, le client propose : 
-* remplacer gardiennage par hébergement 
+* remplacer gardiennage par logement 
 * recentrer le service demandé
 * retirer le propriétaire
 * retirer l'âge  
-* remplacer 
+ 
 Concernant les services proposés, on étoffe les catégories : 
 * soins à domicile
 * garde à domicile 
 * promenade
 * logement
 
-Au niveau du logo, Monsieur De Jonge préconise d'avoir une identité propre plutôt que de reprendre le logo de Sans Collier. En effet, cette plateforme doit pouvoir servir à d'autres et, le secteur étant un secteur assez compliqué, le fait d'être relié à Sans Collier pourrait empêcher certains d'utiliser ou de promouvoir la plateforme.    
-Au niveau du nom, Monsieur De Jonge penche pour quelque chose de positif et trouve la proposition HappyPets très sympathique. À voir si le nom est dispo et brainstorming des 2 côtés.    
-Au niveau de la modération au sein de la plateforme, il est décidé de permettre aux utilisateurs de signaler une annonce, qui sera mise en suspens jusqu'à vérification, à raison d'un maximum de 3 annonces par jour. Un système de détection de mots inappropriés et de n° de téléphone sera mis en place.     
-Au niveau de la page des propositions, on se pose la question du bien fondé de la page. Il est décidé qu'elle sera un récapitulatif des offres de services sur le même schéma que la vignette de l'animal et renommée en "Offre de services". On y retrouve l'offre que la personne propose, les animaux qu'il possède et leurs affinités chien, chat, enfant.  
-Dès lors, la personne qui est intéressée de répondre favorablement à une demande est mise en contact directement via le chat. Il faut prévoir un moyen de rediriger la personne vers le chat afin qu'elle puisse laisser un message. Une vérification dans la base de données permet de prévenir également la personne grâce à une alerte en cas de restrictions chien, chat, enfant.  
+Au niveau du logo, Monsieur De Jonge préconise d'avoir une identité propre plutôt que de reprendre le logo de Sans Collier. En effet, cette plateforme doit pouvoir servir à d'autres et, le secteur étant un secteur assez compliqué, le fait d'être relié à Sans Collier pourrait empêcher certains d'utiliser ou de promouvoir la plateforme. 
+   
+Au niveau du nom, Monsieur De Jonge penche pour quelque chose de positif et trouve la proposition HappyPets très sympathique. À voir si le nom est dispo et brainstorming des 2 côtés.
+    
+Au niveau de la modération au sein de la plateforme, il est décidé de permettre aux utilisateurs de signaler une annonce, qui sera mise en suspens jusqu'à vérification, à raison d'un maximum de 3 annonces par jour. Un système de détection de mots inappropriés et de n° de téléphone sera mis en place.
+     
+Au niveau de la page des propositions, on se pose la question du bien fondé de la page. Il est décidé qu'elle sera un récapitulatif des offres de services sur le même schéma que la vignette de l'animal et renommée en "Offres de services". On y retrouve l'offre que la personne propose, les animaux qu'il possède et leurs affinités chien, chat, enfant.
+  
+Dès lors, la personne qui est intéressée de répondre favorablement à une demande est mise en contact directement via le chat. Il faut prévoir un moyen de rediriger la personne vers le chat afin qu'elle puisse laisser un message. Une vérification dans la base de données permet de prévenir également la personne grâce à une alerte en cas de restrictions chien, chat, enfant. 
+ 
+La personne qui se propose pour un service aura la possibilité de s'identifier avec un avatar et non pas une photo. 
+ 
+Par contre, pour la vignette de l'animal, le client change d'avis et propose d'identifier l'animal avec une photo mais avec toujours la possibilité d'avoir accès au pictogramme.
+  
+En ce qui concerne la barre de navigation, les demandes et offres d'aide doivent être visibles par tous. 2 champs : "J'ai besoin d'aide" et "J'offre mon aide" seront accessibles même si l'utilisateur n'est pas connecté. 
+ 
+Le texte d'accueil doit être légèrement modifié pour être plus précis au niveau des chiffres et des faits. De même, les images chat et poule doivent être inversées ainsi que les textes.  
 
-PAS FINI!!
+La réunion s'est clôturée à 16h15.
+
+
 
 
 
