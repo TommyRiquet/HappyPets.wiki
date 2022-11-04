@@ -20,7 +20,7 @@ Le projet vise:
 - vendredi 30-09-22 15h
 - lundi 17-10-22 11h15
 - vendredi 28-10-22 15h15
-- mercredi 16-11-22 13h15
+- mardi 15-11-22 12h00
 
 ## D. Comptes-rendus des réunions
 ### **Réunion du *30-09-22* - Lieu : Sans Collier à Perwez**
