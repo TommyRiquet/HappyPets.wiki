@@ -6,16 +6,49 @@
 ```
 ProjetIntegration
 ├─ README.md
-├─ Web App
-│  ├─ package.json
-│  └─
-├─ Mobile App
-│  ├─ package.json
-│  └─
-└─ backend
-   ├─ package.json
-   └─
-```
+│
+├─ backend
+│  ├─ config
+│  │   └─ config.json
+│  ├─ models
+│  │   └─ ...
+│  ├─ routes
+│  │   └─ ...
+│  ├─ index.js
+│  └─ package.json
+│
+├─ Web App Frontend
+│  ├─ public
+│  │   └─ index.html
+│  ├─ src
+│  │   ├─ Assets
+│  │   │  └─ ...
+│  │   ├─ Components
+│  │   │  └─ ...
+│  │   ├─ Pages
+│  │   │  └─ ...
+│  │   └─ index.js
+│  │
+│  └─ package.json
+│
+└─ Mobile App Frontend
+   ├─ android
+   │   ├─ app
+   │   │  └─ ...
+   │   ├─ gradle
+   │   │  └─ ...
+   │   └─ ...
+   ├─ ios
+   │   ├─ test
+   │   │  └─ ...
+   │   ├─ test.xcodeproj
+   │   │  └─ ...
+   │   └─ ...
+   ├─ index.js
+   ├─ App.js
+   └─ package.json
+
+  ```
 
 
 ### Expliquer comment votre application est structurée
