@@ -8,7 +8,8 @@ Pour le choix de la méthodologie, nous avons décidé de mettre en avant notre 
 ### SCRUM  
 #### Déroulement du projet
 ![image](https://user-images.githubusercontent.com/71312500/200071768-46c42bd3-f81a-419c-8c1a-7db921d2da23.png) 
-<center>https://www.tuleap.org/fr/agile/comprendre-methode-agile-scrum-10-minutes</center>
+<center>https://www.tuleap.org/fr/agile/comprendre-methode-agile-scrum-10-minutes</center>  
+
 Dans le cadre de ce projet, il nous est demandé de travailler par Sprint, en respectant un maximum la méthode Scrum.  
 Nous avons donc élu un Product Owner, qui sert d'intermédiaire entre le client et l'équipe de développement, ainsi qu'un Scrum Master qui s'occupe de suivre le bon déroulement de la méthode Scrum en impliquant chaque membre du groupe.  
 
@@ -80,6 +81,8 @@ Nous avons choisi ESLint comme Linter pour notre code car nous l'avons déjà to
 ![18133](https://user-images.githubusercontent.com/71312500/200077220-039a1335-8e66-46ef-bb5a-bb85d689cf2b.png)
 ![01 What is git rebase](https://user-images.githubusercontent.com/71312500/200078171-f0d47c92-d462-4381-866d-2cf99e774936.svg)  
 <center>https://www.atlassian.com/git/tutorials/rewriting-history/git-rebase</center>
+
+
 
 Afin de gérer au mieux notre Git, nous avons décidé d'utiliser des rebases pour permettre à notre historique sur Github d'être linéaire et facilement compréhensible pour une personne externe à notre projet.  
 Nous travaillons chacun sur une branche personnelle à notre nom et utilisons des rebases lorsque nous mergeons vers la branche "dev". Les commits de chacun doivent être approuvés par quelqu'un d'autre grâce à une pull request.  
