@@ -26,53 +26,6 @@ Nous avons aussi ajouté un Label pour chaque Sprint, pour mieux retrouver les U
 
 
 ### Comment votre code est-il organisé ? Quel linter est utilisé ?  
-#### Organisation du code
-```
-ProjetIntegration
-├─ README.md
-│
-├─ backend
-│  ├─ config
-│  │   └─ config.json
-│  ├─ models
-│  │   └─ ...
-│  ├─ routes
-│  │   └─ ...
-│  ├─ index.js
-│  └─ package.json
-│
-├─ Web App Frontend
-│  ├─ public
-│  │   └─ index.html
-│  ├─ src
-│  │   ├─ Assets
-│  │   │  └─ ...
-│  │   ├─ Components
-│  │   │  └─ ...
-│  │   ├─ Pages
-│  │   │  └─ ...
-│  │   └─ index.js
-│  │
-│  └─ package.json
-│
-└─ Mobile App Frontend
-   ├─ android
-   │   ├─ app
-   │   │  └─ ...
-   │   ├─ gradle
-   │   │  └─ ...
-   │   └─ ...
-   ├─ ios
-   │   ├─ test
-   │   │  └─ ...
-   │   ├─ test.xcodeproj
-   │   │  └─ ...
-   │   └─ ...
-   ├─ index.js
-   ├─ App.js
-   └─ package.json
-
-  ```
 #### Linter
 Nous avons choisi ESLint comme Linter pour notre code car nous l'avons déjà tous utilisé.    
 ![image](https://user-images.githubusercontent.com/71312500/200076968-72b52bb3-fedb-4499-896d-113128455fea.png)
