@@ -52,6 +52,7 @@ ProjetIntegration
 
 
 ### Expliquer comment votre application est structurée
+Nous avons donc toute la partie **Web App Frontend** qui contient tout le frontend de notre application web. Dans le dossier **src**, on peut trouver un dossier **Assets**, contenant tout les images pour l'application, le dossier **Components**, pour tout les composants qu'on utilise dans plusieurs pages, le dossier **Pages**, contenant toutes les pages de notre application Web et finalement, un fichier index.js qui va lancer notre application.
 
 ###  Expliquer comment votre DB est concue
 
