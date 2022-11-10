@@ -89,3 +89,5 @@ On utilise Express et plus précisément Sequelize comme ORM (https://sequelize.
 ### Quels sont vos configurations ? (Fichiers de config à mettre dans le git, attention aux données sensibles.)
 
 ### Ne pas oublier de fournir les SCHEMAS utiles. (DB, UML, électronique, réseau, ..)
+Voici le schéma de notre base de données:  
+![image](https://user-images.githubusercontent.com/93135833/201041037-7c889e7c-a4ca-49d0-837c-c747573fac86.png)
