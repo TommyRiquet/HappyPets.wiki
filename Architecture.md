@@ -114,7 +114,7 @@ On a utilisé Express pour générer notre structure de fichiers de notre applic
 |  Propositions |  belongsTo(Users) - belongsTo(Annonces)  | Une propositions sur le site web |  
   
   
-[Lien vers la documentation de l'API]()  
+[Lien vers la documentation de l'API](https://github.com/TommyRiquet/ProjetIntegration/wiki/Documentation-de-L'API)  
   
 
 ### Quels sont vos configurations ?
