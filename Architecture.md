@@ -104,10 +104,25 @@ Voici le schéma de notre base de données:
 
 ### Présenter votre API (s'il y en a), avec lien vers la documentation 
 
-On utilise Express et plus précisément Sequelize comme ORM (https://sequelize.org/docs/v6/getting-started/) 
+On a utilisé Express pour générer notre structure de fichiers de notre application backend et on utilise [Sequelize](https://sequelize.org/docs/v6/getting-started/) comme ORM pour simplifier la communication avec la base de données 
 
-### Expliquer tout fonctionnement intéressant au sein de votre projet …
+| Models  |  Relation(s) | Commentaire |
+|---|---|---|
+| Annonces  |  HasMany(Propositions) - belongsToMany(Pets) | Une annonce sur le site web|
+|  Pets |  belongsTo(Users) - belongsToMany(Annonces)  |   L'animal d'un utilisateur  |
+|  Users |  HasMany(Propositions) - hasMany(Pets)  |      Un utilisateur   |
+|  Propositions |  belongsTo(Users) - belongsTo(Annonces)  | Une propositions sur le site web |  
+  
+  
+[Lien vers la documentation de l'API]()  
+  
 
-### Quels sont vos configurations ? (Fichiers de config à mettre dans le git, attention aux données sensibles.)
+### Quels sont vos configurations ?
+Configuration du Backend : [config.json](https://github.com/TommyRiquet/ProjetIntegration/tree/main/backend/config)
 
-
+| Secret | Commentaire |
+|---|---|
+| TEST_DB_USERNAME | Le nom d'utilisateur utilisé pour la connexion avec la DB |
+| TEST_DB_DATABASE | Le nom de la base de donnée à laquelle on se connecte |
+| TEST_DB_HOST | L'hôte à laquelle on se connecte |
+| TEST_DB_PASSWORD | Le mot de passe de la DB |
