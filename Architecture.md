@@ -98,14 +98,15 @@ Nous avons plusieurs tables:
 
   ![image](https://user-images.githubusercontent.com/93135833/201039225-348f433b-c6d2-4b83-a873-bdb678e4993b.png)  
 
+Voici le schéma de notre base de données:  
+![image](https://user-images.githubusercontent.com/93135833/201041037-7c889e7c-a4ca-49d0-837c-c747573fac86.png)
 
+### Présenter votre API (s'il y en a), avec lien vers la documentation 
 
-### Présenter votre API (s'il y en a), avec lien vers la documentation
 On utilise Express et plus précisément Sequelize comme ORM (https://sequelize.org/docs/v6/getting-started/) 
+
 ### Expliquer tout fonctionnement intéressant au sein de votre projet …
 
 ### Quels sont vos configurations ? (Fichiers de config à mettre dans le git, attention aux données sensibles.)
 
-### Ne pas oublier de fournir les SCHEMAS utiles. (DB, UML, électronique, réseau, ..)
-Voici le schéma de notre base de données:  
-![image](https://user-images.githubusercontent.com/93135833/201041037-7c889e7c-a4ca-49d0-837c-c747573fac86.png)
+
