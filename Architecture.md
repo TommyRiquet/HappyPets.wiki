@@ -83,7 +83,7 @@ Nous avons plusieurs tables:
 
 
 ### Présenter votre API (s'il y en a), avec lien vers la documentation
-
+On utilise Express et plus précisément Sequelize comme ORM (https://sequelize.org/docs/v6/getting-started/) 
 ### Expliquer tout fonctionnement intéressant au sein de votre projet …
 
 ### Quels sont vos configurations ? (Fichiers de config à mettre dans le git, attention aux données sensibles.)
