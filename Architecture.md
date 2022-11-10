@@ -60,7 +60,27 @@ Ensuite, nous avons la partie **backend** contenant le dossier **config**, conte
 
 Finalement, il y a toute la partie concernant l'application mobile dans le dossier **Mobile App Frontend**. Pour le moment, nous n'avons rien à propos de cela.
 
-###  Expliquer comment votre DB est concue
+###  Expliquer comment votre DB est conçue
+Voici à quoi ressemble notre base de données:  
+![image](https://user-images.githubusercontent.com/93135833/201037472-d7a87693-41dc-4cb2-bdea-0ce886076f76.png)  
+Nous avons plusieurs tables:
+- **annonces**: table contenant toutes les informations concernant les annonces:  
+  Exemple d'entrée dans la DB:   
+  ![image](https://user-images.githubusercontent.com/93135833/201038169-28e0d3cd-61b0-4c0b-aa01-992201bc7789.png)  
+- **pets**: table contenant toutes les informations concernant les animaux:  
+  Exemple d'entrée dans la DB:   
+  ![image](https://user-images.githubusercontent.com/93135833/201038562-d32ad3dc-f52d-40df-b37e-d3b7e41409b2.png) 
+- **petsannonces**: table faisant la liaison entre la table **pets** et la table **annonces**:  
+  Exemple d'entrée dans la DB:   
+  ![image](https://user-images.githubusercontent.com/93135833/201038883-8f094c3b-2c28-4f19-b892-6557274afd43.png)  
+- **propositions**: table faisant la liaison entre la table **users** et la table **annonces**: 
+  Exemple d'entrée dans la DB:   
+  ![image](https://user-images.githubusercontent.com/93135833/201039037-5d01fb43-1eca-4d83-9c8f-ce3fde149849.png)  
+- **users**: table contenant toutes les informations concernant les utilisateurs:  
+  Exemple d'entrée dans la DB:   
+  ![image](https://user-images.githubusercontent.com/93135833/201039225-348f433b-c6d2-4b83-a873-bdb678e4993b.png)  
+
+
 
 ### Présenter votre API (s'il y en a), avec lien vers la documentation
 
