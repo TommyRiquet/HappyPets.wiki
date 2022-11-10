@@ -1,6 +1,6 @@
 # Architecture
 
-### Expliquer comment votre projet est construit (ajouter des points si utile).
+### Expliquer comment votre projet est construit .
 
 ### Structure de fichiers
 ```
