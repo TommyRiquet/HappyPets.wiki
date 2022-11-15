@@ -33,7 +33,11 @@ Le projet vise:
 - Quentin Roeland
 
    <details>
-   <summary>Compte-rendu de la réunion du 30-09-22</summary>
+   <summary>
+
+   #### *Compte-rendu de la réunion du 30-09-22*
+
+   </summary>
 
    **Ordre du jour :**
 
@@ -83,6 +87,7 @@ Le projet vise:
    
    </details>
 
+
 ### **Réunion du *17-10-22* - Lieu : Sans Collier à Perwez**
 
 **En présence de :** 
@@ -94,7 +99,11 @@ Le projet vise:
 - Raphaël Marto 
 
    <details>
-   <summary>Compte-rendu de la réunion du 17-10-22</summary>
+   <summary>
+
+   #### *Compte-rendu de la réunion du 17-10-22*
+
+   </summary>
  
    **Ordre du jour :**
 
@@ -136,7 +145,11 @@ Le projet vise:
 - Tommy Riquet
 
    <details>
-   <summary>Compte-rendu de la réunion du 28-10-22</summary>
+   <summary>
+
+   #### *Compte-rendu de la réunion du 28-10-22*
+
+   </summary>
 
    **Ordre du jour :**
 
@@ -200,9 +213,12 @@ Le projet vise:
 - Sébastien De Jonge, directeur de l'ASBL Sans Collier
 - Marina Quadu
 - Tommy Riquet
-
    <details>
-   <summary>Compte-rendu de la réunion du 15-11-22</summary>
+   <summary>
+
+   #### *Compte-rendu de la réunion du 15-11-22*
+
+   </summary>
 
    **Ordre du jour :**
 
