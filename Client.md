@@ -21,6 +21,7 @@ Le projet vise:
 - lundi 17-10-22 11h15
 - vendredi 28-10-22 15h15
 - mardi 15-11-22 12h00
+- lundi 28-11-22 13h00
 
 ## D. Comptes-rendus des réunions
 ### **Réunion du *30-09-22* - Lieu : Sans Collier à Perwez**
@@ -156,6 +157,42 @@ Le texte d'accueil doit être légèrement modifié pour être plus précis au n
 
 La réunion s'est clôturée à 16h15.
 
+### **Réunion du *15-11-22* - Lieu : Sans Collier à Perwez**
+
+**En présence de :** 
+- Sébastien De Jonge, directeur de l'ASBL Sans Collier
+- Marina Quadu
+- Tommy Riquet
+
+**Ordre du jour :**
+
+Présentation de l'avancée du projet 
+
+**Déroulement :**
+  
+Monsieur De Jonge accepte que l'on enregistre la séance.
+
+Présentation des différents changements apportés aux pages du site. Toujours dans un souci de lisibilité maximale, Monsieur De Jonge propose les changements suivants : 
+* Page Accueil : 
+   - Au niveau de la troisième page, celle avec la poule, on rajouterait le menu présent dans la barre de navigation
+* Page Annonce : 
+   - Il faut descendre stérilisation au niveau du sexe, de la taille et du poids de l'animal qui se trouvent en-dessous du picto
+   - On ne met stérilisation que pour les chiens et les chats
+   - Il faut remonter les pictos chien, chat, enfant ok à la place de stérilisation
+   - Il faut rajouter la commune en-dessous de la ville
+   - Il faut agrandir le service demandé, peut-être en majuscule et un background pour le faire ressortir
+   - Il faut rajouter un bouton pour mettre la personne qui se propose en relation avec le propriétaire via le chat et un moyen de signaler l'annonce (3 petits points ou attention)
+   - Dans le filtre, il faut rajouter une explication quand on passe sur les services dans le filtre et peut-être un surlignage sur le type de l'animal
+   - Il faudrait rajouter un filtre par région et par date de publication. (Ne pas oublier de supprimer les annonces out-of-date)
+
+* Page Détail Annonce : 
+   - Plutôt que de cliquer sur l'image de l'animal pour afficher le détail de l'animal, avoir le détail simplement quand on passe dessus
+* Page Register : 
+   - Fix du code postal en adéquation avec la ville
+* Page Private Policy (pas encore implémentée mais en cours)
+   - Ne pas oublier de mentionner les conditions de l'hébergeur en plus de celles du site
+
+La réunion s'est clôturée à 12h35.
 
 
 
