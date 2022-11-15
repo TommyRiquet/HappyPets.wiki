@@ -32,6 +32,9 @@ Le projet vise:
 - Kevin Keurvels
 - Quentin Roeland
 
+<details>
+<summary>Compte-rendu de la réunion du 30-09-22</summary>
+
 **Ordre du jour :**
 
 Présentation du projet QTPets et approbation de l'asbl Sans Collier en tant que client
@@ -72,6 +75,8 @@ Après cette entrevue, Monsieur De Jonge accepte d'être notre client et de plan
   
 La réunion s'est clôturée à 15h45.
 
+</details>
+
 ### **Réunion du *17-10-22* - Lieu : Sans Collier à Perwez**
 
 **En présence de :** 
@@ -81,6 +86,9 @@ La réunion s'est clôturée à 15h45.
 - Quentin Roeland
 - Nathan Sancke 
 - Raphaël Marto 
+
+<details>
+<summary>Compte-rendu de la réunion du 17-10-22</summary>
 
 **Ordre du jour :**
 
@@ -107,6 +115,8 @@ De même, lorsque l'utilisateur se rend sur le site pour mettre une évaluation 
 
 La réunion s'est clôturée à 11h45.
 
+</détails>
+
 
 ### **Réunion du *28-10-22* - Lieu : Sans Collier à Perwez**
 
@@ -114,6 +124,9 @@ La réunion s'est clôturée à 11h45.
 - Sébastien De Jonge, directeur de l'ASBL Sans Collier
 - Marina Quadu
 - Tommy Riquet
+
+<details>
+<summary>Compte-rendu de la réunion du 28-10-22</summary>
 
 **Ordre du jour :**
 
@@ -157,12 +170,17 @@ Le texte d'accueil doit être légèrement modifié pour être plus précis au n
 
 La réunion s'est clôturée à 16h15.
 
+</détails>
+
 ### **Réunion du *15-11-22* - Lieu : Sans Collier à Perwez**
 
 **En présence de :** 
 - Sébastien De Jonge, directeur de l'ASBL Sans Collier
 - Marina Quadu
 - Tommy Riquet
+
+<details>
+<summary>Compte-rendu de la réunion du 15-11-22</summary>
 
 **Ordre du jour :**
 
@@ -189,10 +207,12 @@ Présentation des différents changements apportés aux pages du site. Toujours 
    - Plutôt que de cliquer sur l'image de l'animal pour afficher le détail de l'animal, avoir le détail simplement quand on passe dessus
 * Page Register : 
    - Fix du code postal en adéquation avec la ville
-* Page Private Policy (pas encore implémentée mais en cours)
+* Page Private Policy (pas encore implémentée mais en cours) : 
    - Ne pas oublier de mentionner les conditions de l'hébergeur en plus de celles du site
 
 La réunion s'est clôturée à 12h35.
+
+</détails>
 
 
 
