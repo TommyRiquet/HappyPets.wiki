@@ -24,7 +24,7 @@ Le projet vise:
 - lundi 28-11-22 13h00
 
 ## D. Comptes-rendus des réunions
-### **Réunion du *30-09-22* - Lieu : Sans Collier à Perwez**
+### **Réunion du **30-09-22** - Lieu : Sans Collier à Perwez**
 
 **En présence de :** 
 - Sébastien De Jonge, directeur de l'ASBL Sans Collier
@@ -88,7 +88,7 @@ Le projet vise:
    </details>
 
 
-### **Réunion du *17-10-22* - Lieu : Sans Collier à Perwez**
+### **Réunion du **17-10-22** - Lieu : Sans Collier à Perwez**
 
 **En présence de :** 
 - Sébastien De Jonge, directeur de l'ASBL Sans Collier
@@ -137,7 +137,7 @@ Le projet vise:
 
    </details>
 
-### **Réunion du *28-10-22* - Lieu : Sans Collier à Perwez**
+### **Réunion du **28-10-22** - Lieu : Sans Collier à Perwez**
 
 **En présence de :** 
 - Sébastien De Jonge, directeur de l'ASBL Sans Collier
@@ -207,7 +207,7 @@ Le projet vise:
 
    </détails>
 
-### **Réunion du *15-11-22* - Lieu : Sans Collier à Perwez**
+### **Réunion du **15-11-22** - Lieu : Sans Collier à Perwez**
 
 **En présence de :** 
 - Sébastien De Jonge, directeur de l'ASBL Sans Collier
