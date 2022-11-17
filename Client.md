@@ -208,7 +208,7 @@ Le projet vise:
 
    La réunion s'est clôturée à 16h15.
 
-   </détails>
+   </details>
 
 ### **Réunion du 15-11-22**  
 **Lieu : Sans Collier à Perwez**
@@ -257,7 +257,7 @@ Le projet vise:
 
    La réunion s'est clôturée à 12h35.
 
-   </détails>
+   </details>
 
 
 
