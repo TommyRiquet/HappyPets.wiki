@@ -135,5 +135,44 @@ US Ajoutés :
 | #23| 8 |
 |**Total** :| 50|
 
+### Sprint Review
+Responsable : Roeland Quentin
 
+La présentation c'est bien passé, on a pu montrer de nouvelle fonctionnalité aux profs. Les profs sont satisfait de notre avancement dans le projet grâce par exemple au déploiement du site sur internet.
+Nous avons pu montrer un système d'authentification fonctionnel et une connexion entre les différentes pages via une barre de navigation.
+
+### Sprint Retrospective
+Responsable : Roeland Quentin 
+
+#### Points négatifs  
+- Focalisé principalement sur le code de Dev et gestion de projet mais nous laissons trop les autres projets sur le coté 
+- faut améliorer la qualité des reviews de code 
+- attention au bug laisser dans le code lors des reviews
+
+#### Points positifs 
+- fonctionne bien 
+- le projet avance bien
+- de plus en plus productif et structuré 
+- plus d'éléments à montrer à la fin
+- prise en conte des dernière rétrospective 
+- amélioration de l'environnement de travail
+
+## Sprint 17/11-1/12
+### Sprint planning meeting 
+Responsable : Roeland Quentin   
+Date : 17/11   
+Heure : 11h   
+Lieu : Ephec   
+
+US Ajoutés :    
+| Numéro de l'US | Complexité |
+|---|---|
+| #11 | 1 |
+| #136 | 20 |
+| #138 | 8 |
+| #77 | 3 |
+| #139 | 8 |
+| #131 | 8 |
+| #134| 8 |
+| **Total** :| 56 |
 
