@@ -138,7 +138,7 @@ US Ajoutés :
 ### Sprint Review
 Responsable : Roeland Quentin
 
-La présentation c'est bien passé, on a pu montrer de nouvelle fonctionnalité aux profs. Les profs sont satisfait de notre avancement dans le projet grâce par exemple au déploiement du site sur internet.
+La présentation s'est bien passée, on a pu montrer de nouvelles fonctionnalités aux profs. Les profs sont satisfaits de notre avancement dans le projet grâce par exemple au déploiement du site sur internet.
 Nous avons pu montrer un système d'authentification fonctionnel et une connexion entre les différentes pages via une barre de navigation.
 
 ### Sprint Retrospective
@@ -154,7 +154,7 @@ Responsable : Roeland Quentin
 - le projet avance bien
 - de plus en plus productif et structuré 
 - plus d'éléments à montrer à la fin
-- prise en conte des dernière rétrospective 
+- prise en conte des dernières rétrospectives 
 - amélioration de l'environnement de travail
 
 ## Sprint 17/11-1/12
