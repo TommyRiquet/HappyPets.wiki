@@ -102,8 +102,8 @@ La prochaine réunion avec le client est programmée pour vendredi prochain, le 
 ### Sprint Review
 Responsable: Tommy Riquet
 
-Présentation de l'avancement du site aux professeurs 
-Quelques soucis ont été rencontré lors de la review , une page qui ne s'affiche pas .
+Présentation de l'avancement du site aux professeurs.   
+Quelques soucis ont été rencontrés lors de la review , une page qui ne s'affiche pas .  
 Malgré ces quelques problèmes, le professeur est content de l'avancement du projet, pour le prochain sprint, nous allons nous concentrer sur la navigation du site et la connexion entre les pages.
 
 
