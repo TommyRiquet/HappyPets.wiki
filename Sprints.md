@@ -176,3 +176,28 @@ US Ajoutés :
 | #134| 8 |
 | **Total** :| 56 |
 
+### Sprint Review
+Responsable : Raphael Marto
+
+
+ 
+
+### Sprint Retrospective
+responsable : Raphael Marto
+
+#### Les points positifs  
+* Les reviews ce sont amélioré
+
+
+#### Les points négatifs:
+* Peu de personnes s'occupent des reviews
+* Pas assez de tests présent
+* Trop de pull request de dernière minutes avant la présentation
+
+#### Solutions proposées : 
+* Pull request minimum 1 Jour avant la présentation
+* Ajout de plus de tests
+ 
+
+
+
