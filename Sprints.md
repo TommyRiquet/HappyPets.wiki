@@ -179,8 +179,10 @@ US Ajoutés :
 ### Sprint Review
 Responsable : Raphael Marto
 
+Présentation de l'avancement du projet à Mme Vroman les nouvelles fonctionnalités sont: l'ajout des pictos, Modification de la photo de profile et la private police.
+Nous avons eu un sprint plus calme donc moins productif car nous avons mis la plupart de nos efforts pour avancer sur notre projet de traitement de signal.
+Pour le prochain sprint nous allons continuer d'ajouter quelques fonctionnalités tout en nous concentrant sur le côté sécurité et accessibilité du projet.
 
- 
 
 ### Sprint Retrospective
 responsable : Raphael Marto
