@@ -198,6 +198,23 @@ responsable : Raphael Marto
 * Pull request minimum 1 Jour avant la présentation
 * Ajout de plus de tests
  
+### Sprint planning meeting 
+Responsable : Nathan Sancke  
+Date : 01/12   
+Heure : 10h45
+Lieu : Ephec   
+Présents : Tommy Riquet, Marina Quadu, Kevin Kurvels, Raphaël Marto, Nathan Sancke
 
-
-
+US Ajoutés :    
+| Numéro de l'US | Complexité |
+|---|---|
+| #30 | 8 |
+| #126 | 8 |
+| #145 | 8 |
+| #149| 3 |
+| #11| 1 |
+| #136| 20 |
+| #138| 8 |
+| #77| 2 |
+| #139| 8 |
+| **Total** :| 66 |
