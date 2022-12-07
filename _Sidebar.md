@@ -12,7 +12,7 @@
 10. [Testing](https://github.com/TommyRiquet/ProjetIntegration/wiki/Testing)<br>
 11. [Sécurité](https://github.com/TommyRiquet/ProjetIntegration/wiki/Sécurité)<br>
 12. [Devops](https://github.com/TommyRiquet/ProjetIntegration/wiki/Devops)<br>
-13. [GDPR](https://github.com/TommyRiquet/ProjetIntegration/wiki/GDPR)<br>
+13. [RGPD](https://github.com/TommyRiquet/ProjetIntegration/wiki/GDPR)<br>
 14. [RSE](https://github.com/TommyRiquet/ProjetIntegration/wiki/RSE)<br>
 15. [A mettre en avant](https://github.com/TommyRiquet/ProjetIntegration/wiki/A)<br>
 16. [Manuel d'installation](https://github.com/TommyRiquet/ProjetIntegration/wiki/Manuel )<br>
