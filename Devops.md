@@ -1,8 +1,6 @@
 # Devops
 
-## Ce que vous avez réalisé dans le cadre du cours de Mr Castiaux… ou même en dehors ! (Déploiement automatisé et continu, tests automatiques, …)
-
-### Automatisation des Tests
+## Automatisation des Tests
 Nous avons actuellement deux workflows qui s'exécutent lorsqu'une pull request est soumise et lors d'un push sur la branche main.  
 Nous utilisons les Github Actions pour automatiser les tests, ceux-ci exécutent deux [fichiers .yml](https://github.com/TommyRiquet/ProjetIntegration/tree/main/.github/workflows).
 
@@ -13,8 +11,8 @@ Nous utilisons les Github Actions pour automatiser les tests, ceux-ci exécutent
 
 Exemple :  
 ![image](https://user-images.githubusercontent.com/71312500/206266305-74c07390-0575-4df4-b1b2-be45a5680237.png)
-#### Structure des fichiers yml
-##### [Fichier test-backend.yml](https://github.com/TommyRiquet/ProjetIntegration/blob/main/.github/workflows/test-backend.yml)
+### Structure des fichiers yml
+#### [Fichier test-backend.yml](https://github.com/TommyRiquet/ProjetIntegration/blob/main/.github/workflows/test-backend.yml)
 ```yml
 ###
 # Nom du fichier
@@ -77,7 +75,7 @@ jobs:
 ```
    
 
-##### [Fichier test-frontend.yml](https://github.com/TommyRiquet/ProjetIntegration/blob/main/.github/workflows/test-frontend.yml)
+#### [Fichier test-frontend.yml](https://github.com/TommyRiquet/ProjetIntegration/blob/main/.github/workflows/test-frontend.yml)
 ```yml
 ###
 # Nom du fichier
@@ -133,16 +131,67 @@ jobs:
 
 
 
-### Github Secrets
+## Github Secrets
 Nous avons utilisé 4 Github Secrets dans le cadre de notre projet;
 |Nom|Utilité|
 |---|---|
-|TEST_DB_DATABASE||
-|TEST_DB_DATABASE||
-|TEST_DB_DATABASE||
+|TEST_DB_DATABASE|Nom de la base de données|
+|TEST_DB_HOST|Nom de l'hôte|
+|TEST_DB_PASSWORD|Mot de passe de la base de données|
+|TEST_DB_USERNAME|Nom d'utilisateur pour la base de données|
+
 ![image](https://user-images.githubusercontent.com/71312500/206268258-81d3a183-30bd-4606-a0cc-3a86816bbf12.png)
 
 
+## Github Template
+Pour faciliter notre utilisation de Github, j'ai crée 3 templates que nous utilisons pour la rédaction de nos Issues ([Voir ici](https://github.com/TommyRiquet/ProjetIntegration/tree/main/.github/ISSUE_TEMPLATE)).  
+Celles-ci permettent de garder la même structure d'issues dans les cas cités ci-dessous.  
+
+![image](https://user-images.githubusercontent.com/71312500/206268696-74050b7c-2c94-4ac9-81df-e25fe99dd39e.png)  
+
+|Nom|Utilité|
+|---|---|
+|Rapport de Bug|Lorsqu'on découvre un bug|
+|Tâche Technique|Une tâche technique|
+|User Story|Un besoin client|
 
 
+## Déploiement Continu
+### Déploiement du Frontend
+Nous avons utilisé Netlify pour le déploiement du Frontend.  
+<details>
+<summary>Screenshot</summary>
+
+![image](https://user-images.githubusercontent.com/71312500/206270083-210b8e9f-ac4e-4b5f-b5ae-9ab032e9f0d1.png)
+
+</details>
+Son utilisation est très simple et facile à mettre en place.  
+La seule modification qu'il fallait apporter était l'url de requête du backend, celle-ci étant dans le fichier de configuration du Frontend.  
+Un simple petit script avant le lancement du build ferait l'affaire.  
+
+[config.json](https://github.com/TommyRiquet/ProjetIntegration/blob/main/Web%20App%20Frontend/src/config.json)
+
+
+``` sh
+sed -i 's|http://localhost:3001|<URL-BACKEND>|g' src/config.json | npm run build
+```
+
+### Déploiement du Backend
+Nous avons utilisé DigitalOcean pour le déploiement du Backend.  
+
+<details>
+<summary>Screenshot</summary>
+
+![image](https://user-images.githubusercontent.com/71312500/206272225-29622cd0-b836-4885-b1c5-5bb5751a53ce.png)
+
+</details>
+Pour le bon fonctionnement du déploiement, nous avons besoin de 5 variables d'environnement;
+
+|Nom|Utilité|
+|---|---|
+|NODE_ENV| le mode d'execution de l'application (ici "production")|
+|PROD_DB_DATABASE|Nom de la base de données de production|
+|PROD_DB_HOST|Nom de l'hôte|
+|PROD_DB_PASSWORD|Mot de passe de la base de données de production|
+|PROD_DB_USERNAME|Nom d'utilisateur pour la base de données de production|
 
