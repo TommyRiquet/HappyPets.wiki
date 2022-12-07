@@ -28,7 +28,7 @@ Pour les personnes avec un trouble de déficit de l'attention, nous avons mis au
 - Tout le site peut être utilisé en zoomant sans avoir une perte d'information quelconque.  
 - Toutes les inscriptions présentes sur le site ont été écrites en langage clair pour ne pas perdre l'utilisateur qui aurait du mal avec la lecture.  
 
-# Les impacts environnementales 
+# Les impacts environnementaux  
 - Afin de ne pas sauvegarder inutilement une photo de profil pour chaque utilisateurs, nous avons choisi avec le client de partir sur un système de 6 avatars prédéfinis. De cette manière, le nombre de photos stockées diminue drastiquement.  
 - Toujours dans la même optique de ne pas sauvegarder énormément de photos, il a été convenu avec le client que l'utilisateur ne pourra mettre au maximum que 3 photos par animal qu'il possédé. Nous avons estimé que 3 photos permettraient à une personne de bien pouvoir visualiser à quoi ressemble le chien.
 
