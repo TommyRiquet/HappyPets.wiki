@@ -194,4 +194,18 @@ Pour le bon fonctionnement du déploiement, nous avons besoin de 5 variables d'e
 |PROD_DB_HOST|Nom de l'hôte|
 |PROD_DB_PASSWORD|Mot de passe de la base de données de production|
 |PROD_DB_USERNAME|Nom d'utilisateur pour la base de données de production|
+  
+Et d'un petit script pour ajouter tout cela aux fichiers  
+##### Commande de Build
+``` sh
+#!/bin/bash
+sed -i "s/root/$PROD_DB_USERNAME/g" config/config.json
+sed -i "s/null/\"$PROD_DB_PASSWORD\"/g" config/config.json
+sed -i "s/qtpets/$PROD_DB_DATABASE/g" config/config.json
+sed -i "s/localhost/$PROD_DB_HOST/g" config/config.json
+```
+##### Commande de Lancement
+``` sh
+npm start
+```
 
