@@ -14,7 +14,10 @@ En cas d'arrangement, les deux parties sont mises en contact et elles sont prév
 Elles acceptent ainsi en cliquant sur un bouton "j'accepte" d'être mise en relation avec l'autre partie de manière consentante et responsable.  
 Libres à elles de partager alors plus d'informations afin de finaliser l'arrangement. Dès lors, HappyPets ne peut être tenu pour responsable en cas de litige.
 
-#### **Pseudonymisation**
+#### **Anonymisation des données** 
+Afin de pouvoir garantir une continuité dans le traitement des annonces, nous avons opté pour l'anonymisation des données de l'utilisateur quand le traitement arrive à échéance ou bien quand celui-ci se désinscrit.  
+En effet, contrairement à la pseudonymisation, les données à caractères personnelles sont irréversiblement modifiées de telle manière à ce que la personne concernée ne soit plus identifiable directement ou indirectement.  
+Cela permettra, par exemple, de garder notre compteur de la page d'accueil à jour.
 
 #### **Politique en matière de cookies**
 HappyPets n'utilise pas de cookies. L'identification de la session se fait par token, ce qui facilite la gestion du RGPD car ce token ne contient aucune donnée à caractère personnel.
@@ -22,12 +25,12 @@ HappyPets n'utilise pas de cookies. L'identification de la session se fait par t
 #### **Sous-traitants**  
 HappyPets est hébergé sur Netlify et la base de données est prise en charge par Digital Ocean. Leur politique de confidentialité sont mises à disposition de l'utilisateur via la [politique de confidentialité](lien_privacy_policy) que l'utilisateur est invité à signer lors de son inscription.
 
-#### **Anonymisation des données** 
-Afin de pouvoir garantir une continuité dans le traitement des annonces, nous avons opté pour l'anonymisation des données de l'utilisateur quand le traitement arrive à échéance ou bien quand celui-ci se désinscrit.  
-En effet, contrairement à la pseudonymisation, les données à caractères personnelles sont irréversiblement modifiées de telle manière à ce que la personne concernée ne soit plus identifiable directement ou indirectement.  
-Cela permettra, par exemple, de garder notre compteur de la page d'accueil à jour.
 
-Sources :
+
+#### **Sources :***
+
 Règlement général sur la protection des données. Consulté le 25/11/22, de https://gdprinfo.eu/fr  
-CookieBot, Mon site est-il conforme ?. Consulté le 25/11/22, de https://www.cookiebot.com/fr/?utm_source=google&utm_medium=cpc&utm_campaign=be-generic&utm_device=c&utm_term=r%C3%A8glement+gdpr&utm_content=be-fr-gdpr-rgpd-cookies&gclid=Cj0KCQiAkMGcBhCSARIsAIW6d0A8QwtH8ZFw-Pl_Hb1I7bAVJrHY19AOJQJs6ukVOUrEdBwUutMA0z8aAtnnEALw_wcB  
+
+CookieBot, Mon site est-il conforme ?. Consulté le 25/11/22, de https://www.cookiebot.com/fr/?utm_source=google&utm_medium=cpc&utm_campaign=be-generic&utm_device=c&utm_term=r%C3%A8glement+gdpr&utm_content=be-fr-gdpr-rgpd-cookies&gclid=Cj0KCQiAkMGcBhCSARIsAIW6d0A8QwtH8ZFw-Pl_Hb1I7bAVJrHY19AOJQJs6ukVOUrEdBwUutMA0z8aAtnnEALw_wcB 
+ 
 Enisa, "Techniques et meilleures pratiques de pseudonymisation", novembre 2019. Consulté le 02/12/22, de https://www.enisa.europa.eu/publications/pseudonymisation-techniques-and-best-practices_fr#:~:text=La%20pseudonymisation%20est%20d%C3%A9finie%20comme,suppl%C3%A9mentaires%20soient%20conserv%C3%A9es%20s%C3%A9par%C3%A9ment%20et
