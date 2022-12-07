@@ -24,15 +24,15 @@
 
 ### Tests d'intégration 
 
-- Test pour testé la validité des routes backend [Admin ](https://github.com/TommyRiquet/ProjetIntegration/blob/main/backend/test/Admin.test.js)
+- Test pour tester la validité des routes backend [Admin ](https://github.com/TommyRiquet/ProjetIntegration/blob/main/backend/test/Admin.test.js)
 
-- Test pour testé la validité des routes backend [Annonces ](https://github.com/TommyRiquet/ProjetIntegration/blob/main/backend/test/Annonces.test.js)
+- Test pour tester la validité des routes backend [Annonces ](https://github.com/TommyRiquet/ProjetIntegration/blob/main/backend/test/Annonces.test.js)
 
-- Test pour testé la validité des routes backend [Pets](https://github.com/TommyRiquet/ProjetIntegration/blob/main/backend/test/Pets.test.js)
+- Test pour tester la validité des routes backend [Pets](https://github.com/TommyRiquet/ProjetIntegration/blob/main/backend/test/Pets.test.js)
 
-- Test pour testé la validité des routes backend [Propositions ](https://github.com/TommyRiquet/ProjetIntegration/blob/main/backend/test/Propositions.test.js)
+- Test pour tester la validité des routes backend [Propositions ](https://github.com/TommyRiquet/ProjetIntegration/blob/main/backend/test/Propositions.test.js)
 
-- Test pour testé la validité des routes backend [Users ](https://github.com/TommyRiquet/ProjetIntegration/blob/main/backend/test/Users.test.js)
+- Test pour tester la validité des routes backend [Users ](https://github.com/TommyRiquet/ProjetIntegration/blob/main/backend/test/Users.test.js)
 
 
 ### Tests End 2 End 
