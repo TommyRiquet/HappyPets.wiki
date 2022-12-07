@@ -23,7 +23,7 @@ Cela permettra, par exemple, de garder notre compteur de la page d'accueil à jo
 HappyPets n'utilise pas de cookies. L'identification de la session se fait par token, ce qui facilite la gestion du RGPD car ce token ne contient aucune donnée à caractère personnel.
 
 #### **Sous-traitants**  
-HappyPets est hébergé sur Netlify et la base de données est prise en charge par Digital Ocean. Leur politique de confidentialité sont mises à disposition de l'utilisateur via la [politique de confidentialité](lien_privacy_policy) que l'utilisateur est invité à signer lors de son inscription.
+HappyPets est hébergé sur Netlify et la base de données est prise en charge par Digital Ocean. Leur politique de confidentialité sont mises à disposition de l'utilisateur via la [politique de confidentialité du site HappyPets](lien_privacy_policy) que l'utilisateur est invité à signer lors de son inscription.
 
 
 
