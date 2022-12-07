@@ -10,4 +10,4 @@ Pour apporter de la protection supplémentaire nous avons installé un Reverse-P
 
 ## Capcha
 
-Nous avons décider d'installer un Capcha pour permettre de réduire la quantité de spams sur notre site et parce qu'ils sont  une barrière efficace contre les attaques automatiques. Cela nous permettra de différencier automatiquement les utilisateurs humain des machines qui nous attaqueraient. Pour cela on a plusieurs choix qui nous sont possible, comme une case a cochée, une suite de caractères a réécrire ou un différentiation d'images.
+Nous avons décider d'installer un Capcha pour permettre de réduire la quantité de spams sur notre site et parce qu'ils sont une barrière efficace contre les attaques automatiques. Cela nous permettra de différencier automatiquement les utilisateurs humain des machines qui nous attaqueraient. Pour cela on a plusieurs choix qui nous sont possible, comme une case à cochée, une suite de caractères à réécrire ou une différentiation d'images.
