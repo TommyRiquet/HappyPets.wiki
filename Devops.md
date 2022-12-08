@@ -196,16 +196,50 @@ Pour le bon fonctionnement du déploiement, nous avons besoin de 5 variables d'e
 |PROD_DB_USERNAME|Nom d'utilisateur pour la base de données de production|
   
 Et d'un petit script pour ajouter tout cela aux fichiers  
-##### Commande de Build
-``` sh
-#!/bin/bash
-sed -i "s/root/$PROD_DB_USERNAME/g" config/config.json
-sed -i "s/null/\"$PROD_DB_PASSWORD\"/g" config/config.json
-sed -i "s/qtpets/$PROD_DB_DATABASE/g" config/config.json
-sed -i "s/localhost/$PROD_DB_HOST/g" config/config.json
-```
-##### Commande de Lancement
-``` sh
-npm start
+##### Script yml
+``` yml
+envs:
+- key: PROD_DB_USERNAME
+  scope: RUN_AND_BUILD_TIME
+  type: SECRET
+  value: EV[1:+GhcSI8JdOrqR+tSEuSkoSg9Grxctkua:9Qr504GtDr2nFKua0gt21NtllRcHIX2AmVU=]
+- key: PROD_DB_PASSWORD
+  scope: RUN_AND_BUILD_TIME
+  type: SECRET
+  value: EV[1:rQNjqsfVGvtmQ83F3Z9URaiRVFuQKOS7:xTYqTZnPkMXWqh35JmEQSHBSC7B/0v/9oys=]
+- key: PROD_DB_HOST
+  scope: RUN_AND_BUILD_TIME
+  type: SECRET
+  value: EV[1:4UHtYwE86WfDrx6WacaWzUxA0adQAE2t:RNAt1ITHEt+1ns6cCTqjDZNc9ZW0DkXn/SDsTMw1v3ct2XHLxS0y/rw=]
+- key: PROD_DB_DATABASE
+  scope: RUN_AND_BUILD_TIME
+  type: SECRET
+  value: EV[1:e5jf2mrt0wk1PcUifkBAA8yDDev9JdYs:HSB1i0QAk66mvTDjwPRNHODlIglNZ58iFgw=]
+- key: NODE_ENV
+  scope: RUN_AND_BUILD_TIME
+  value: production
+name: happy-pets-backend
+region: ams
+services:
+- build_command: |-
+    #!/bin/bash
+    sed -i "s/root/$PROD_DB_USERNAME/g" config/config.json
+    sed -i "s/null/\"$PROD_DB_PASSWORD\"/g" config/config.json
+    sed -i "s/qtpets/$PROD_DB_DATABASE/g" config/config.json
+    sed -i "s/localhost/$PROD_DB_HOST/g" config/config.json
+  environment_slug: node-js
+  github:
+    branch: main
+    deploy_on_push: true
+    repo: TommyRiquet/ProjetIntegration
+  http_port: 3001
+  instance_count: 1
+  instance_size_slug: basic-xxs
+  name: projetintegration-backend
+  routes:
+  - path: /
+  run_command: npm start
+  source_dir: backend
+
 ```
 
