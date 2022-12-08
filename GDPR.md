@@ -31,6 +31,8 @@ HappyPets est hébergé sur Netlify et la base de données est prise en charge p
 
 Règlement général sur la protection des données. Consulté le 25/11/22, de https://gdprinfo.eu/fr  
 
+EUR-Lex, RÈGLEMENT (UE) 2016/679 DU PARLEMENT EUROPÉEN ET DU CONSEIL du 27 avril 2016. Consulté le 25/11/22, de https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32016R0679 
+
 CookieBot, Mon site est-il conforme ?. Consulté le 25/11/22, de https://www.cookiebot.com/fr/?utm_source=google&utm_medium=cpc&utm_campaign=be-generic&utm_device=c&utm_term=r%C3%A8glement+gdpr&utm_content=be-fr-gdpr-rgpd-cookies&gclid=Cj0KCQiAkMGcBhCSARIsAIW6d0A8QwtH8ZFw-Pl_Hb1I7bAVJrHY19AOJQJs6ukVOUrEdBwUutMA0z8aAtnnEALw_wcB 
  
 Enisa, "Techniques et meilleures pratiques de pseudonymisation", novembre 2019. Consulté le 02/12/22, de https://www.enisa.europa.eu/publications/pseudonymisation-techniques-and-best-practices_fr#:~:text=La%20pseudonymisation%20est%20d%C3%A9finie%20comme,suppl%C3%A9mentaires%20soient%20conserv%C3%A9es%20s%C3%A9par%C3%A9ment%20et
