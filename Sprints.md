@@ -188,17 +188,20 @@ Pour le prochain sprint nous allons continuer d'ajouter quelques fonctionnalité
 responsable : Raphael Marto
 
 #### Les points positifs  
-* La façon de faire reviews se sont améliorées: le reviewer vérifie mieux que les tests passent bien, que le code est propre est fonctionnel et qu'aucune erreur n'apparait dans la console du frontend ou du backend.
+* La façon de faire reviews se sont améliorées: le reviewer vérifie mieux que les tests passent bien, que le code est propre (console log, point virgule, indentation,...) et fonctionnel et qu'aucune erreur n'apparait dans la console du frontend ou du backend.
 
 
 #### Les points négatifs:
-* Peu de personnes s'occupent des reviews: Tommy et Kevin sont ceux qui font le plus de reviews (40% chacun). Nathan et Raphael font 10% des reviews chacun. Marina et Quentin ne font pas de review. Il faudrait que tout le monde se mettent sur les reviews avec un pourcentage égal.
-* Pas assez de tests présent: le code coverage est très bas donc faudrait que chacun teste directement sa US.
-* Trop de pull request de dernière minutes avant la présentation: La partie sur la privacy policy est passé juste avant la présentation est a fait planter tout le site.
+* Peu de personnes s'occupent des reviews: Tommy et Kevin sont ceux qui font le plus de reviews (40% chacun). Nathan et Raphael font 10% des reviews chacun. Marina et Quentin ont fait peu de review pendant le sprint 4. Il faudrait que tout le monde se mettent sur les reviews avec un pourcentage égal.
+* Pas assez de tests présent: le code coverage est très bas donc faudrait que chacun teste directement sa US. Code covergae idéal visé: 80% grand minimum.
+* Trop de pull request de dernière minute avant la présentation: La partie sur la privacy policy est passé juste avant la présentation et a fait planter tout le site.
+* Personne ne lit les résumés des reviews.
 
 #### Solutions proposées : 
-* Pull request approuvé minimum 1 Jour avant la présentation
-* Ajout de plus de tests dans la US de chacun
+* Pull request approuvé minimum 1 jour avant la présentation
+* Ajout de plus de tests dans la US de chacun (CC idéal: 80%)
+* Lire les résumés ensemble et/ou écrire les reviews avec les autres.
+* S'assurer, par le développeur, que le code est propre (voir le linter)
  
 ### Sprint planning meeting 
 Responsable : Nathan Sancke  
