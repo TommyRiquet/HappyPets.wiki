@@ -13,7 +13,9 @@ Le projet va se présenter sous la forme d'une appli web ainsi qu'une appli mobi
 
 
 ## B.  Maquettes ou schémas en support
-#### Gestionnaire de Design : [Figma](https://www.figma.com/file/dTJS4qjPXVu5h1ZFIQB12u/Untitled?node-id=0%3A1)
+#### Gestionnaire de Design : [Figma](https://www.figma.com/file/dTJS4qjPXVu5h1ZFIQB12u/Untitled?node-id=0%3A1)  
+![image](https://user-images.githubusercontent.com/93135833/206406372-d99fd203-9924-43a8-8507-f73143a85728.png)
+
 
 ## C. Objectif / valeur ajoutée du projet pour le client
 
