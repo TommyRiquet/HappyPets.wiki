@@ -1,6 +1,6 @@
 # Sprints
 
-## Sprint 22/09-06/10
+## Sprint 1 - 22/09-06/10
 ### Sprint Planning Meeting
 Responsable : Tommy Riquet  
 Date : 22/09  
@@ -74,7 +74,7 @@ responsable : Marina Quadu
   * checklist des points à aborder
  
 
-## Sprint 06/10-20/10
+## Sprint 2 - 06/10-20/10
 ### Sprint Planning Meeting
 Responsable : Marina Quadu  
 Date : 06/10  
@@ -114,7 +114,7 @@ Responsable: Tommy Riquet
 - Faire plus attention au pull requests/review
 - Github c'est de la merde car on est nul
 
-## Sprint 28/10-17/11
+## Sprint 3 - 28/10-17/11
 ### Sprint Planning Meeting
 Responsable : Marina Quadu  
 Date : 28/10  
@@ -157,7 +157,7 @@ Responsable : Roeland Quentin
 - prise en conte des dernières rétrospectives 
 - amélioration de l'environnement de travail
 
-## Sprint 17/11-1/12
+## Sprint 4 - 17/11-1/12
 ### Sprint planning meeting 
 Responsable : Roeland Quentin   
 Date : 17/11   
