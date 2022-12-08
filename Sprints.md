@@ -166,21 +166,20 @@ Lieu : Ephec
 Présents : Tommy Riquet, Marina Quadu, Quentin Roeland, Raphaël Marto, Kevin Keurvels
 
 US Ajoutés :    
-| Numéro de l'US | Complexité |
-|---|---|
-| #11 | 1 |
-| #136 | 20 |
-| #138 | 8 |
-| #77 | 3 |
-| #139 | 8 |
-| #131 | 8 |
-| #134| 8 |
-| **Total** :| 56 |
+| Numéro de l'US | Nom | Complexité |
+|---|---|---|
+| #11 | Bouton de déconnexion | 1 |
+| #134 | Page Admin | 8 |
+| #138 | Filtre Page Proposition | 8 |
+| #77 | Ajout d'un footer | 3 |
+| #139 | Créer une proposition | 8 |
+| #131 | Système d'avatar et couleurs d'arrière-plan | 8 |
+| **Total** :| | 36 |
 
 ### Sprint Review
 Responsable : Raphael Marto
 
-Présentation de l'avancement du projet à Mme Vroman les nouvelles fonctionnalités sont: l'ajout des pictos, Modification de la photo de profile et la private police.
+Présentation de l'avancement du projet à Mme Vroman les nouvelles fonctionnalités sont: l'ajout des pictos, Modification de la photo de profil et la private police.
 Nous avons eu un sprint plus calme donc moins productif car nous avons mis la plupart de nos efforts pour avancer sur notre projet de traitement de signal.
 Pour le prochain sprint nous allons continuer d'ajouter quelques fonctionnalités tout en nous concentrant sur le côté sécurité et accessibilité du projet.
 
@@ -189,24 +188,24 @@ Pour le prochain sprint nous allons continuer d'ajouter quelques fonctionnalité
 responsable : Raphael Marto
 
 #### Les points positifs  
-* Les reviews ce sont amélioré
+* La façon de faire reviews se sont améliorées: le reviewer vérifie mieux que les tests passent bien, que le code est propre est fonctionnel et qu'aucune erreur n'apparait dans la console du frontend ou du backend.
 
 
 #### Les points négatifs:
-* Peu de personnes s'occupent des reviews
-* Pas assez de tests présent
-* Trop de pull request de dernière minutes avant la présentation
+* Peu de personnes s'occupent des reviews: Tommy et Kevin sont ceux qui font le plus de reviews (40% chacun). Nathan et Raphael font 10% des reviews chacun. Marina et Quentin ne font pas de review. Il faudrait que tout le monde se mettent sur les reviews avec un pourcentage égal.
+* Pas assez de tests présent: le code coverage est très bas donc faudrait que chacun teste directement sa US.
+* Trop de pull request de dernière minutes avant la présentation: La partie sur la privacy policy est passé juste avant la présentation est a fait planter tout le site.
 
 #### Solutions proposées : 
-* Pull request minimum 1 Jour avant la présentation
-* Ajout de plus de tests
+* Pull request approuvé minimum 1 Jour avant la présentation
+* Ajout de plus de tests dans la US de chacun
  
 ### Sprint planning meeting 
 Responsable : Nathan Sancke  
 Date : 01/12   
 Heure : 10h45
 Lieu : Ephec   
-Présents : Tommy Riquet, Marina Quadu, Kevin Kurvels, Raphaël Marto, Nathan Sancke
+Présents : Tommy Riquet, Marina Quadu, Kevin Keurvels, Raphaël Marto, Nathan Sancke
 
 US Ajoutés :    
 | Numéro de l'US | Complexité |
