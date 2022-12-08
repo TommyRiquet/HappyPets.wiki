@@ -34,6 +34,7 @@
 
 - Test pour tester la validité des routes backend [Users ](https://github.com/TommyRiquet/ProjetIntegration/blob/main/backend/test/Users.test.js)
 
+- code [coverage](https://cdn.discordapp.com/attachments/664115739648720906/1050330294068183100/image.png)
 
 ### Tests End 2 End 
 
