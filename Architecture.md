@@ -126,3 +126,16 @@ Configuration du Backend : [config.json](https://github.com/TommyRiquet/ProjetIn
 | TEST_DB_DATABASE | Le nom de la base de donnée à laquelle on se connecte |
 | TEST_DB_HOST | L'hôte à laquelle on se connecte |
 | TEST_DB_PASSWORD | Le mot de passe de la DB |
+
+### Captures d'écrans
+Voici les captures d'écrans des éléments utilisant beaucoup la DB   
+**Page Mon Profil**  
+![image](https://user-images.githubusercontent.com/93135833/206406855-cf73eba7-ed6f-4b37-9233-7e3d8e8df39b.png)  
+**Page Annonces**  
+![image](https://user-images.githubusercontent.com/93135833/206407388-292caeeb-6331-4d48-bd77-8ac028c5ab8d.png)  
+**Page Propositions**  
+![image](https://user-images.githubusercontent.com/93135833/206407526-8e33e7f8-c8cb-4915-86ca-2c9e9ef53747.png)  
+
+
+
+
