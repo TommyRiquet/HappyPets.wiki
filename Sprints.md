@@ -162,7 +162,8 @@ Responsable : Roeland Quentin
 Responsable : Roeland Quentin   
 Date : 17/11   
 Heure : 11h   
-Lieu : Ephec   
+Lieu : Ephec 
+Présents : Tommy Riquet, Marina Quadu, Quentin Roeland, Raphaël Marto, Kevin Keurvels
 
 US Ajoutés :    
 | Numéro de l'US | Complexité |
