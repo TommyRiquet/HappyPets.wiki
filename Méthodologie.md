@@ -10,12 +10,12 @@ Pour le choix de la méthodologie, nous avons décidé de mettre en avant notre 
 ![image](https://user-images.githubusercontent.com/71312500/200071768-46c42bd3-f81a-419c-8c1a-7db921d2da23.png) 
 <center>https://www.tuleap.org/fr/agile/comprendre-methode-agile-scrum-10-minutes</center>  
 
-Dans le cadre de ce projet, il nous est demandé de travailler par Sprint, en respectant un maximum la méthode Scrum.  
-Nous avons donc élu un Product Owner, qui sert d'intermédiaire entre le client et l'équipe de développement, ainsi qu'un Scrum Master qui s'occupe de suivre le bon déroulement de la méthode Scrum en impliquant chaque membre du groupe.  
+Dans le cadre de ce projet, il nous est demandé de travailler par Sprint, en respectant un maximum le Framework Scrum.  
+Nous avons donc élu un Product Owner, qui sert d'intermédiaire entre le client et l'équipe de développement, ainsi qu'un Scrum Master qui s'occupe de suivre le bon déroulement de le Framework Scrum en impliquant chaque membre du groupe.  
 
 ##### Organisation du projet
 ###### Scrum Board  
-Pour respecter un maximum la méthode Scrum, nous avons mis en place un Scrum Board sur Github à l'aide de Github Project, dans lequel nous pouvons consulter le Backlog, le Sprint Backlog, les tâches en cours d'implémentation, les tâches en cours de review, et celles qui sont terminées.  
+Pour respecter un maximum le Framework Scrum, nous avons mis en place un Scrum Board sur Github à l'aide de Github Project, dans lequel nous pouvons consulter le Backlog, le Sprint Backlog, les tâches en cours d'implémentation, les tâches en cours de review, et celles qui sont terminées.  
 La colonne New contient les User Stories qui ne sont pas encore achevées.  
 ![image](https://user-images.githubusercontent.com/71312500/200072802-7419eeed-9eb4-40d5-aab3-d62f36cee0c9.png)  
 ###### Labels
