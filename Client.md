@@ -259,8 +259,55 @@ Le projet vise:
 
    </details>
 
+### **Réunion du 08-12-22**  
+**Lieu : Sans Collier à Perwez**
 
+**En présence de :** 
+- Sébastien De Jonge, directeur de l'ASBL Sans Collier
+- Marina Quadu
+- Tommy Riquet
 
+   <details>
+   <summary>
+
+   #### *Compte-rendu de la réunion du 08-12-22*
+
+   </summary>
+
+   **Ordre du jour :**
+
+   Présentation de l'avancée du projet 
+
+   **Déroulement :**
+  
+   Monsieur De Jonge accepte que l'on enregistre la séance.  
+   
+   * Page Propositions : 
+      - Dans un souci de lisibilité, on oublie la liste déroulante pour indiquer les animaux possédés par celui qui se propose et 
+        on remplace par un picto représentant le ou les animaux.
+      - On rajoute un bouton "Je propose mon aide".
+
+   * Page Animaux : 
+      - On remplace le bouton Annonce par "J'ai besoin d'aide" 
+      - On change le terme "Stérilisation" par "stérilisé" et on applique les petits changements de présentation qu'on avait décidé à la 
+        réunion précédente.
+      - On s'arrange pour que le nom de la commune ne soit plus sur 2 lignes si il est plus long.
+      - On rajoute un filtre pour les provinces puisque nous n'avons plus le temps d'implémenter la géolocalisation des utilisateurs.  
+   
+   * Page Accueil : 
+      - Dans le menu déroulante de l'utilisateur, il faut remplacer "Je propose mon aide" par "Ils proposent leur aide" et "J'ai besoin d'aide" par "Ils 
+        ont besoin d'aide". 
+
+   * Page Mon compte : 
+      - 
+
+   * Logo : 
+      - Monsieur De Jonge valide le 2ème logo 
+
+   La réunion s'est clôturée à 9h30.
+     
+   
+   
 
   
 
