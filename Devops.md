@@ -169,8 +169,8 @@ Son utilisation est très simple et facile à mettre en place.
 La seule modification qu'il fallait apporter était l'url de requête du backend, celle-ci étant dans le fichier de configuration du Frontend.  
 Un simple petit script avant le lancement du build ferait l'affaire.  
 
-[config.json](https://github.com/TommyRiquet/ProjetIntegration/blob/main/Web%20App%20Frontend/src/config.json)
-
+[config.json](https://github.com/TommyRiquet/ProjetIntegration/blob/main/Web%20App%20Frontend/src/config.json) : fichier de configuration frontend    
+[netlify.toml](https://github.com/TommyRiquet/ProjetIntegration/blob/main/netlify.toml) : fichier de configuration de netlify   
 
 ``` sh
 sed -i 's|http://localhost:3001|<URL-BACKEND>|g' src/config.json | npm run build
