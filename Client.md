@@ -302,7 +302,7 @@ Le projet vise:
       - 
 
    * Logo : 
-      - Monsieur De Jonge valide le 2ème logo 
+      - Monsieur De Jonge valide le 2ème logo.   
 
    La réunion s'est clôturée à 9h30.
      
