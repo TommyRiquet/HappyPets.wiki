@@ -1,12 +1,13 @@
 # Déontologie et Responsabilité Sociétale des Entreprises
 Notre objectif pour la réalisation de notre projet est de délivrer un service en accord avec la démarche RSE et en lien avec les ODD.
 
-### À propos des ODD, voici ceux qui sont en lien direct ou indirect avec notre projet.
+## À propos des ODD, voici ceux qui sont en lien direct ou indirect avec notre projet.
 
 ### Objectif n°3 : Permettre à tous de vivre en bonne santé et promouvoir le bien-être de tous à tout âge
 Dans le cadre des personnes visées par notre projet, un animal est bien plus qu'un simple animal de compagnie, il fait partie intégrante de la famille.   
 Mais en terme de bienfaits sur la santé et le bien-être en général, ils jouent un rôle indéniable. 
-Il est avéré selon plusieurs études qu'ils sont un anti-stress efficace en contribuant à diminuer la tension artérielle, premier symptôme du stress.     
+Il est avéré selon plusieurs études qu'ils sont un anti-stress efficace en contribuant à diminuer la tension artérielle, premier symptôme du stress.
+     
 Pour information, les coûts du stress en Europe s'élèvent à 240 milliards d'Euros par an répartis sur deux budgets : 
 - 104 milliards pour les soins de santé
 - 136 milliards pour l'absentéisme, les congés maladie, l'inattention, le manque de productivité, etc...  
@@ -22,7 +23,7 @@ Outre le fait d'influer sur notre stress, posséder un animal engendre plusieurs
 - ...  
 
 Bref, autant de bonnes raisons de promouvoir la possession responsable d'un animal et la capacité de pouvoir continuer à faire valoir ce droit pour le bien-être mental des personnes malmenées par la vie.  
-De plus, la mise en relation des personnes en difficulté et celles disposées à apporter leur aide est elle aussi un facteur de bien-être mental de par la rencontre et le rapprochement de ces personnes.    
+De plus, la mise en relation des personnes en difficulté et celles disposées à apporter leur aide est elle aussi un facteur de bien-être mental de par la rencontre et le rapprochement de ces personnes   et ce, toutes tranches d'âge confondues.    
 
 ### Objectif n° 13 : prendre d'urgence des mesures pour lutter contre les changements climatiques et leurs répercussions
 La croissance du web constitue un véritable enjeu environnemental.  
@@ -73,7 +74,7 @@ Pour les personnes souffrant d'un trouble de l'attention, nous avons mis aucune 
 
 ## Conclusion :
 Que ce soit au niveau sociétal ou économique, toutes les catégories de personnes ainsi que toutes les tranches d'âge peuvent bénéficier de notre application.  
-Nous sommes conscients qu'il y a toujours des améliorations à apporter que ce soit en terme de fonctionnalités ou en terme de visuel mais le site est fonctionnel et ne demande qu'à évoluer de manière constructive et positive dans le respect de tous les bénéficiaires, qu'ils soient à 2, 3 ou 4 pattes, à poils ou à plumes.    
+Nous sommes conscients qu'il y a toujours des améliorations à apporter que ce soit en terme de fonctionnalités ou en terme de visuel mais le site est fonctionnel et ne demande qu'à évoluer de manière constructive et positive dans le respect de tous les bénéficiaires, qu'ils soient à 2, 3 ou 4 pattes, à  poils ou à plumes.    
 
  
 ### Sources : 
