@@ -18,7 +18,7 @@ Affichage du détail d'une annonce
 ### Pull Request de la US
 [Cliquez-ici](https://github.com/TommyRiquet/ProjetIntegration/pull/105) 
 ### Lien vers la vidéo de la US
-[Cliquez-ici](https://ephec.sharepoint.com/:v:/r/sites/2022t30423tlmmesl-Groupe2-Pet-sitting/Documents%20partages/Groupe%202%20-%20HappyPet/[Marina_Quadu_US42.mp4](https://ephec.sharepoint.com/:v:/r/sites/2022t30423tlmmesl-Groupe2-Pet-sitting/Documents%20partages/Groupe%202%20-%20HappyPet/Marina_Quadu_US42.mp4?csf=1&web=1&e=IhUuTV)?csf=1&web=1&e=IhUuTV) 
+[Cliquez-ici](https://ephec.sharepoint.com/sites/2022t30423tlmmesl-Groupe2-Pet-sitting/_layouts/15/stream.aspx?id=%2Fsites%2F2022t30423tlmmesl%2DGroupe2%2DPet%2Dsitting%2FDocuments%20partages%2FGroupe%202%20%2D%20HappyPet%2FMarina%5FQuadu%5FUS42%2Emp4&referrer=Teams%2ETEAMS%2DELECTRON&referrerScenario=teamsSdk%2DopenFilePreview)
 
 ## Raphael Marto
 ### Titre de la US
