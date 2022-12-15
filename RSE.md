@@ -1,7 +1,7 @@
 # Déontologie et Responsabilité Sociétale des Entreprises
-Notre objectif pour la réalisation de notre projet a été de délivrer un service en accord avec la démarche RSE et en lien avec les ODD.
+Notre objectif pour la réalisation de notre projet est de délivrer un service en accord avec la démarche RSE et en lien avec les ODD.
 
-## À propos des ODD, voici ceux qui sont en lien direct ou indirect avec notre projet.
+### À propos des ODD, voici ceux qui sont en lien direct ou indirect avec notre projet.
 
 ### Objectif n°3 : Permettre à tous de vivre en bonne santé et promouvoir le bien-être de tous à tout âge
 Dans le cadre des personnes visées par notre projet, un animal est bien plus qu'un simple animal de compagnie, il fait partie intégrante de la famille.   
@@ -9,7 +9,8 @@ Mais en terme de bienfaits sur la santé et le bien-être en général, ils joue
 Il est avéré selon plusieurs études qu'ils sont un anti-stress efficace en contribuant à diminuer la tension artérielle, premier symptôme du stress.     
 Pour information, les coûts du stress en Europe s'élèvent à 240 milliards d'Euros par an répartis sur deux budgets : 
 - 104 milliards pour les soins de santé
-- 136 milliards pour l'absentéisme, les congés maladie, l'inattention, le manque de productivité, etc...
+- 136 milliards pour l'absentéisme, les congés maladie, l'inattention, le manque de productivité, etc...  
+
 Outre le fait d'influer sur notre stress, posséder un animal engendre plusieurs autres aspects positifs intimement liés au facteur stress : 
 - réduction des symptômes de la dépression
 - réduction du sentiment de solitude
@@ -18,30 +19,31 @@ Outre le fait d'influer sur notre stress, posséder un animal engendre plusieurs
 - structuration de la vie quotidienne => responsabilisation de la personne
 - rapprochement des membres au sein d'une même famille
 - moyen de communication avec les personnes handicapées
-- ...
-Bref, autant de bonnes raisons de promouvoir la possession responsable d'un animal et la capacité de pouvoir continuer à faire valoir ce droit pour le bien-être mental des personnes malmenées par la vie.  
-De plus, la mise en relation des personnes en difficulté et celles disposées à apporter leur aide est elle aussi un facteur de bien-être mental par la rencontre et le rapprochement de ces personnes. 
+- ...  
 
-## Objectif n° 13 : prendre d'urgence des mesures pour lutter contre les changements climatiques et leurs répercussions
-La croissance du web constitue un véritable enjeu environnemental!  
+Bref, autant de bonnes raisons de promouvoir la possession responsable d'un animal et la capacité de pouvoir continuer à faire valoir ce droit pour le bien-être mental des personnes malmenées par la vie.  
+De plus, la mise en relation des personnes en difficulté et celles disposées à apporter leur aide est elle aussi un facteur de bien-être mental de par la rencontre et le rapprochement de ces personnes.    
+
+### Objectif n° 13 : prendre d'urgence des mesures pour lutter contre les changements climatiques et leurs répercussions
+La croissance du web constitue un véritable enjeu environnemental.  
 Il faut savoir qu'Internet pollue 1.5 fois plus que le trafic aérien en matière d'émissions de CO2 et l'internaute est responsable de 50% des gaz à effets de serre d'internet. 
-Dès lors, dans un souci de réduire l'impact environnemental de notre site
+Dès lors, dans un souci de réduire l'impact environnemental de notre site, nous avons mis en place quelques fonctionnalités : 
 - Afin de ne pas sauvegarder inutilement une photo de profil pour chaque utilisateur, nous avons choisi avec le client de partir sur un système de 6 avatars prédéfinis. Un pictogramme prédéfini des différents types d'animaux est également à disposition pour la page Annonces.    
 De cette manière, le nombre de photos stockées diminue drastiquement.  
 - Toujours dans la même optique de ne pas sauvegarder plus de photos que nécessaire, il a été convenu avec le client que l'utilisateur ne pourra mettre au maximum que 3 photos par animal enregistré. Nous avons estimé que 3 photos permettraient à une personne de bien pouvoir visualiser l'animal en question. 
 
 ## Économie circulaire
-En accord avec les 2 ODD repris ci-dessus et conformément au bon usage de l'échelle de Lansink, nous participons, de manière indirecte, à l'économie circulaire.  
-En effet, en réduisant les abandons de circonstances tels que décrit dans la page [Accueil](https://github.com/TommyRiquet/ProjetIntegration/wiki) 
+En accord avec les 2 ODD repris ci-dessus et conformément au bon usage de l'échelle de Lansink, nous participons, de manière indirecte certes mais bien réelle, à l'économie circulaire.  
+En effet, en réduisant les abandons de circonstances tels que décrit dans la page [Accueil](https://github.com/TommyRiquet/ProjetIntegration/wiki) de notre wiki, nous réduisons également l'engorgement au niveau des refuges. Les refuges, subsistant principalement grâce aux dons, pourront utiliser l'argent à d'autres fins telles que l'éducation et la formation, contribuant ainsi au changement des mentalités.  
+Nous touchons ainsi, dans une moindre mesure, à l'ODD n°4 qui promeut une éducation de qualité égale pour tous même si nous ne parlons pas ici de scolarisation mais le changement des mentalités est un gage d'évolution et de progrès dans une société.
 
- 
-Nous avons également été sensibilisés aux différentes difficultés rencontrées par les personnes avec handicap.   
-
-## Les aides aux différentes personnes
-Les sites tels qu'ils sont, représentent plusieurs challenges pour certaines personnes qui ont développé des handicaps qu'ils soient permanents, temporaires ou situationnels.  
+## Les aides aux différentes personnes 
+Nous avons également été sensibilisés aux différentes difficultés rencontrées par les personnes avec handicap.  
+Les sites, quels qu'ils soient, représentent plusieurs challenges pour certaines personnes qui ont développé des handicaps, qu'ils soient permanents, temporaires ou situationnels.  
 Dès lors, nous avons essayé de faciliter l'accès et la navigation au sein de notre site.
-### Pour personnes à handicap moteur
-L'utilisateur à handicap moteur peut s'orienter sur le site grâce à la touche **ALT** et à  la touche **ENTER**.   
+
+### Pour les personnes présentant un handicap moteur
+L'utilisateur avec un handicap moteur peut s'orienter sur le site grâce à la touche **ALT** et à  la touche **ENTER**.   
 
 Pour les listes déroulantes, il peut, en arrivant dessus grâce à la touche **ALT**, sélectionner son option grâce aux **touches de directions** et à la touche **ENTER**.  
 ![image](https://user-images.githubusercontent.com/93135833/206240638-ab89ea3f-3a94-4bd8-a500-a02f91ca601a.png)  
@@ -52,24 +54,28 @@ Pour les boutons switchs, il peut, en arrivant dessus grâce à la touche **ALT*
 
 ### Pour les personnes malvoyantes
 L'utilisateur malvoyant peut s'orienter grâce aux textes alternatifs des images.  
-L'utilisateur malvoyant peut aussi s'orienter grâce aux aides décrites pour les personnes à handicap moteur.  
+L'utilisateur malvoyant peut aussi s'orienter grâce aux aides décrites pour les personnes avec un handicap moteur.  
 Tout le site a bien été structuré en listes, titres, etc... afin de pouvoir aider la visualisation mentale de la page par les personnes malvoyantes.  
-Tout le site a été configuré pour que la langue du texte soit du français. De cette façon, la lecture vocale automatique sera bien configuré en français.
+Tout le site a été configuré pour que la langue du texte soit en français. De cette façon, la lecture vocale automatique sera bien configuré en français.
 
 ### Pour les personnes daltoniennes  
-L'utilisateur daltoniens n'a aucun problème à utiliser le site car chaque bouton est accompagné d'un intitulé. Aucun bouton ne se suffit de sa couleur pour faire comprendre à l'utilisateur son usage.  
+L'utilisateur souffrant de daltonisme n'a aucun problème à utiliser le site car chaque bouton est accompagné d'un intitulé. Aucun bouton ne se suffit de sa couleur pour faire comprendre à l'utilisateur son usage.  
 
 ### Pour les personnes malentendantes
 Aucun problème n'est à détecter pour les personnes sourdes. Aucun son n'est présent sur l'intégralité du site.  
 
-### Pour les personnes avec un trouble de déficit de l'attention (TDAH)  
-Pour les personnes avec un trouble de déficit de l'attention, nous avons mis aucune distraction. Le site apportera directement l'information à la personne sans lui mettre des distractions sur son passage.  
+### Pour les personnes présentant un trouble de déficit de l'attention (TDAH)  
+Pour les personnes souffrant d'un trouble de l'attention, nous avons mis aucune distraction. Le site apportera directement l'information à la personne sans que des distractions ne viennent perturber sa navigation.  
 
 ### Options supplémentaires
-- Tout le site peut être utilisé en zoomant sans avoir une perte d'information quelconque.  
+- Tout le site peut être utilisé en zoomant sans aucune perte d'information quelconque.  
 - Toutes les inscriptions présentes sur le site ont été écrites en langage clair pour ne pas perdre l'utilisateur qui aurait du mal avec la lecture.  
 
+## Conclusion :
+Que ce soit au niveau sociétal ou économique, toutes les catégories de personnes ainsi que toutes les tranches d'âge peuvent bénéficier de notre application.  
+Nous sommes conscients qu'il y a toujours des améliorations à apporter que ce soit en terme de fonctionnalités ou en terme de visuel mais le site est fonctionnel et ne demande qu'à évoluer de manière constructive et positive dans le respect de tous les bénéficiaires, qu'ils soient à 2, 3 ou 4 pattes, à poils ou à plumes.    
 
+ 
 ### Sources : 
 https://www.un.org/sustainabledevelopment/fr/
 https://www.psychologue.net/articles/les-animaux-un-soutien-de-tous-les-jours
