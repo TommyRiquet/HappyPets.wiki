@@ -32,8 +32,7 @@ De cette manière, le nombre de photos stockées diminue drastiquement.
 
 ## Économie circulaire
 En accord avec les 2 ODD repris ci-dessus et conformément au bon usage de l'échelle de Lansink, nous participons, de manière indirecte, à l'économie circulaire.  
-En effet, en réduisant les abandons de circonstances tels que décrit dans la partie client de notre wiki
-
+En effet, en réduisant les abandons de circonstances tels que décrit dans la page [Accueil](https://github.com/TommyRiquet/ProjetIntegration/wiki) 
 
  
 Nous avons également été sensibilisés aux différentes difficultés rencontrées par les personnes avec handicap.   
