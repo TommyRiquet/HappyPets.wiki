@@ -1,5 +1,47 @@
-# Les aides aux différentes personnes
-## Pour personnes à handicap moteur
+# Déontologie et Responsabilité Sociétale des Entreprises
+Notre objectif pour la réalisation de notre projet a été de délivrer un service en accord avec la démarche RSE et en lien avec les ODD.
+
+## À propos des ODD, voici ceux qui sont en lien direct ou indirect avec notre projet.
+
+### Objectif n°3 : Permettre à tous de vivre en bonne santé et promouvoir le bien-être de tous à tout âge
+Dans le cadre des personnes visées par notre projet, un animal est bien plus qu'un simple animal de compagnie, il fait partie intégrante de la famille.   
+Mais en terme de bienfaits sur la santé et le bien-être en général, ils jouent un rôle indéniable. 
+Il est avéré selon plusieurs études qu'ils sont un anti-stress efficace en contribuant à diminuer la tension artérielle, premier symptôme du stress.     
+Pour information, les coûts du stress en Europe s'élèvent à 240 milliards d'Euros par an répartis sur deux budgets : 
+- 104 milliards pour les soins de santé
+- 136 milliards pour l'absentéisme, les congés maladie, l'inattention, le manque de productivité, etc...
+Outre le fait d'influer sur notre stress, posséder un animal engendre plusieurs autres aspects positifs intimement liés au facteur stress : 
+- réduction des symptômes de la dépression
+- réduction du sentiment de solitude
+- accroissement de la confiance en soi et réconfort
+- sentiment d'être utile => valorisation de la personne
+- structuration de la vie quotidienne => responsabilisation de la personne
+- rapprochement des membres au sein d'une même famille
+- moyen de communication avec les personnes handicapées
+- ...
+Bref, autant de bonnes raisons de promouvoir la possession responsable d'un animal et la capacité de pouvoir continuer à faire valoir ce droit pour le bien-être mental des personnes malmenées par la vie.  
+De plus, la mise en relation des personnes en difficulté et celles disposées à apporter leur aide est elle aussi un facteur de bien-être mental par la rencontre et le rapprochement de ces personnes. 
+
+## Objectif n° 13 : prendre d'urgence des mesures pour lutter contre les changements climatiques et leurs répercussions
+La croissance du web constitue un véritable enjeu environnemental!  
+Il faut savoir qu'Internet pollue 1.5 fois plus que le trafic aérien en matière d'émissions de CO2 et l'internaute est responsable de 50% des gaz à effets de serre d'internet. 
+Dès lors, dans un souci de réduire l'impact environnemental de notre site
+- Afin de ne pas sauvegarder inutilement une photo de profil pour chaque utilisateur, nous avons choisi avec le client de partir sur un système de 6 avatars prédéfinis. Un pictogramme prédéfini des différents types d'animaux est également à disposition pour la page Annonces.    
+De cette manière, le nombre de photos stockées diminue drastiquement.  
+- Toujours dans la même optique de ne pas sauvegarder plus de photos que nécessaire, il a été convenu avec le client que l'utilisateur ne pourra mettre au maximum que 3 photos par animal enregistré. Nous avons estimé que 3 photos permettraient à une personne de bien pouvoir visualiser l'animal en question. 
+
+## Économie circulaire
+En accord avec les 2 ODD repris ci-dessus et conformément au bon usage de l'échelle de Lansink, nous participons, de manière indirecte, à l'économie circulaire.  
+En effet, en réduisant les abandons de circonstances tels que décrit dans la partie client de notre wiki
+
+
+ 
+Nous avons également été sensibilisés aux différentes difficultés rencontrées par les personnes avec handicap.   
+
+## Les aides aux différentes personnes
+Les sites tels qu'ils sont, représentent plusieurs challenges pour certaines personnes qui ont développé des handicaps qu'ils soient permanents, temporaires ou situationnels.  
+Dès lors, nous avons essayé de faciliter l'accès et la navigation au sein de notre site.
+### Pour personnes à handicap moteur
 L'utilisateur à handicap moteur peut s'orienter sur le site grâce à la touche **ALT** et à  la touche **ENTER**.   
 
 Pour les listes déroulantes, il peut, en arrivant dessus grâce à la touche **ALT**, sélectionner son option grâce aux **touches de directions** et à la touche **ENTER**.  
@@ -9,26 +51,34 @@ Pour appliquer le filtre dans ce cas-ci, il peut appuyer sur la touche **ALT** j
 Pour les boutons switchs, il peut, en arrivant dessus grâce à la touche **ALT**, appuyer sur **ESPACE** pour activer ou désactiver le switch.  
 ![image](https://user-images.githubusercontent.com/93135833/206240210-eeeb4fe5-9fca-447a-baad-03c70e4b1f79.png)  
 
-## Pour les personnes malvoyantes
+### Pour les personnes malvoyantes
 L'utilisateur malvoyant peut s'orienter grâce aux textes alternatifs des images.  
 L'utilisateur malvoyant peut aussi s'orienter grâce aux aides décrites pour les personnes à handicap moteur.  
 Tout le site a bien été structuré en listes, titres, etc... afin de pouvoir aider la visualisation mentale de la page par les personnes malvoyantes.  
 Tout le site a été configuré pour que la langue du texte soit du français. De cette façon, la lecture vocale automatique sera bien configuré en français.
 
-## Pour les personnes daltoniennes  
+### Pour les personnes daltoniennes  
 L'utilisateur daltoniens n'a aucun problème à utiliser le site car chaque bouton est accompagné d'un intitulé. Aucun bouton ne se suffit de sa couleur pour faire comprendre à l'utilisateur son usage.  
 
-## Pour les personnes malentendantes
+### Pour les personnes malentendantes
 Aucun problème n'est à détecter pour les personnes sourdes. Aucun son n'est présent sur l'intégralité du site.  
 
-## Pour les personnes avec un trouble de déficit de l'attention (TDAH)  
+### Pour les personnes avec un trouble de déficit de l'attention (TDAH)  
 Pour les personnes avec un trouble de déficit de l'attention, nous avons mis aucune distraction. Le site apportera directement l'information à la personne sans lui mettre des distractions sur son passage.  
 
-## Options supplémentaires
+### Options supplémentaires
 - Tout le site peut être utilisé en zoomant sans avoir une perte d'information quelconque.  
 - Toutes les inscriptions présentes sur le site ont été écrites en langage clair pour ne pas perdre l'utilisateur qui aurait du mal avec la lecture.  
 
-# Les impacts environnementaux  
-- Afin de ne pas sauvegarder inutilement une photo de profil pour chaque utilisateur, nous avons choisi avec le client de partir sur un système de 6 avatars prédéfinis. De cette manière, le nombre de photos stockées diminue drastiquement.  
-- Toujours dans la même optique de ne pas sauvegarder énormément de photos, il a été convenu avec le client que l'utilisateur ne pourra mettre au maximum que 3 photos par animal qu'il possédé. Nous avons estimé que 3 photos permettraient à une personne de bien pouvoir visualiser à quoi ressemble le chien.
 
+### Sources : 
+https://www.un.org/sustainabledevelopment/fr/
+https://www.psychologue.net/articles/les-animaux-un-soutien-de-tous-les-jours
+https://www.lively.brussels/index.php/2020/06/09/lechelle-de-lansink-pour-les-nuls/
+19-08-2011, https://www.linkedin.com/pulse/du-bon-usage-de-l%C3%A9chelle-lansink-fr%C3%A9d%C3%A9ric-jaouen/?originalSubdomain=fr
+https://www.coeuretavc.ca/maladies-du-coeur/risque-et-prevention/affections-qui-sont-des-facteurs-de-risque/hypertension-arterielle#:~:text=La%20pression%20art%C3%A9rielle%20est%20la,art%C3%A9rielle%20repose%20sur%20deux%20mesures.
+https://www.passeportsante.net/fr/Actualites/Dossiers/DossierComplexe.aspx?doc=maladies-liees-stress
+https://www.belgiqueenbonnesante.be/fr/etat-de-sante/sante-mentale/anxiete-et-depression
+https://www.joellehuaux.be/le-stress-et-le-burnout-en-chiffres-en-europe/
+https://www.fournisseur-energie.com/internet-plus-gros-pollueur-de-planete/#:~:text=En%20mati%C3%A8re%20d'%C3%A9missions%20de,r%C3%A9seau%20et%20les%20data%20centers.
+https://fr.wikipedia.org/wiki/%C3%89conomie_circulaire
