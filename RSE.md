@@ -18,7 +18,7 @@ Tout le site a été configuré pour que la langue du texte soit du français. D
 ## Pour les personnes daltoniennes  
 L'utilisateur daltoniens n'a aucun problème à utiliser le site car chaque bouton est accompagné d'un intitulé. Aucun bouton ne se suffit de sa couleur pour faire comprendre à l'utilisateur son usage.  
 
-## Pour les personnes sourdes  
+## Pour les personnes malentendantes
 Aucun problème n'est à détecter pour les personnes sourdes. Aucun son n'est présent sur l'intégralité du site.  
 
 ## Pour les personnes avec un trouble de déficit de l'attention (TDAH)  
@@ -29,6 +29,6 @@ Pour les personnes avec un trouble de déficit de l'attention, nous avons mis au
 - Toutes les inscriptions présentes sur le site ont été écrites en langage clair pour ne pas perdre l'utilisateur qui aurait du mal avec la lecture.  
 
 # Les impacts environnementaux  
-- Afin de ne pas sauvegarder inutilement une photo de profil pour chaque utilisateurs, nous avons choisi avec le client de partir sur un système de 6 avatars prédéfinis. De cette manière, le nombre de photos stockées diminue drastiquement.  
+- Afin de ne pas sauvegarder inutilement une photo de profil pour chaque utilisateur, nous avons choisi avec le client de partir sur un système de 6 avatars prédéfinis. De cette manière, le nombre de photos stockées diminue drastiquement.  
 - Toujours dans la même optique de ne pas sauvegarder énormément de photos, il a été convenu avec le client que l'utilisateur ne pourra mettre au maximum que 3 photos par animal qu'il possédé. Nous avons estimé que 3 photos permettraient à une personne de bien pouvoir visualiser à quoi ressemble le chien.
 
