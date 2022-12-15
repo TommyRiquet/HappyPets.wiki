@@ -8,7 +8,7 @@ Affichage de la liste des animaux
 ### Pull Request de la US
 [Cliquez-ici](https://github.com/TommyRiquet/ProjetIntegration/pull/41) 
 ### Lien vers la vidéo de la US
-[Cliquez-ici](https://ephec.sharepoint.com/:v:/r/sites/2022t30423tlmmesl-Groupe2-Pet-sitting/Documents%20partages/Groupe%202%20-%20HappyPet/[Tommy-Riquet-US.mp4](https://ephec.sharepoint.com/:v:/r/sites/2022t30423tlmmesl-Groupe2-Pet-sitting/Documents%20partages/Groupe%202%20-%20HappyPet/Tommy-Riquet-US.mp4?csf=1&web=1&e=rkv8ad)?csf=1&web=1&e=rkv8ad) 
+[Cliquez-ici](https://ephec.sharepoint.com/:v:/s/2022t30423tlmmesl-Groupe2-Pet-sitting/EbX7RhtlrnVCpk0sDKhQS7QBUpr9jhfoZo4TSaBIUx8sug?e=JGWOe4) 
 
 ## Marina Quadu
 ### Titre de la US
@@ -28,7 +28,7 @@ Page administration
 ### Pull Request de la US
 [Cliquez-ici](https://github.com/TommyRiquet/ProjetIntegration/pull/127) 
 ### Lien vers la vidéo de la US
-[Cliquez-ici](https://ephec.sharepoint.com/:v:/r/sites/2022t30423tlmmesl-Groupe2-Pet-sitting/Documents%20partages/Groupe%202%20-%20HappyPet/[Raphael_Marto_US.mp4](https://ephec.sharepoint.com/:v:/r/sites/2022t30423tlmmesl-Groupe2-Pet-sitting/Documents%20partages/Groupe%202%20-%20HappyPet/Raphael_Marto_US.mp4?csf=1&web=1&e=FhXQMe)?csf=1&web=1&e=FhXQMe) 
+[Cliquez-ici](https://ephec.sharepoint.com/:v:/s/2022t30423tlmmesl-Groupe2-Pet-sitting/Ec94McIAOCVChAWOxX7ZUvAB9qYyhvs3ggKQuNl7_kKMjA?e=iddOo0) 
 
 ## Nathan Sancke
 ### Titre de la US
@@ -38,7 +38,7 @@ Création du profil d'un animal
 ### Pull Request de la US
 [Cliquez-ici](https://github.com/TommyRiquet/ProjetIntegration/pull/73) 
 ### Lien vers la vidéo de la US
-[Cliquez-ici]() 
+[Cliquez-ici](https://ephec.sharepoint.com/:v:/s/2022t30423tlmmesl-Groupe2-Pet-sitting/EX0LScPo-pBEnDfSyXARg1AByrCUu_UW9YlH2qG8ZDWB7w?e=jkU6yc) 
 
 
 ## Quentin Roeland
