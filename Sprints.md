@@ -103,16 +103,22 @@ La prochaine réunion avec le client est programmée pour vendredi prochain, le 
 Responsable: Tommy Riquet
 
 Présentation de l'avancement du site aux professeurs.   
-Quelques soucis ont été rencontrés lors de la review , une page qui ne s'affiche pas .  
+Quelques soucis ont été rencontrés lors de la review , la page profil ne s'affichait pas car un bug est passé en production à cause d'une omission dans la pull request #71.
 Malgré ces quelques problèmes, le professeur est content de l'avancement du projet, pour le prochain sprint, nous allons nous concentrer sur la navigation du site et la connexion entre les pages.
 
 
 ### Sprint Retrospective
 Responsable: Tommy Riquet
 
-- Mettre en place des tests d'intégration 
-- Faire plus attention au pull requests/review
-- Github c'est de la merde car on est nul
+#### Points positifs
+- La ponctualité des membres du groupe s'est franchement améliorés
+- Nous communiquons beaucoup plus et plus clairement sur le serveur Discord
+- Nous respectons désormais les conventions décidés au début de notre projet pour ce qui est de la structure de fichiers des composants React
+
+#### Points négatifs  
+- Mettre en place des tests d'intégration pour l'intégralité des pages de la web app
+- Faire plus attention au pull requests/review, car on retrouve souvent des bugs en production(ex:#71, 73)
+- Nathan et Kevin ont eu plein de soucis avec Github, il faudrait donc qu'il améliore leurs connaissances sur le sujet.
 
 ## Sprint 3 - 28/10-17/11
 ### Sprint Planning Meeting
