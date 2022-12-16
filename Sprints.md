@@ -9,13 +9,13 @@ Lieu : OpenLab
 Présents : Tommy Riquet, Marina Quadu, Quentin Roeland, Raphaël Marto   
 US Ajoutées : 
 |  Numéro de l'US | Complexité  |
-|---|---|
-| #4  | 8 |  
-| #5  | 8 |
-| #6  | 8 | 
-| #7  | 8 | 
-| #8  | 2 |   
-| #38  | 8 |    
+|---|---|---|
+| #4  |Affichage de la liste des animaux| 8 |  
+| #5  |Affichage de la liste des gens qui se sont proposés| 8 |
+| #6  |Filtre des annonces| 8 | 
+| #7  |Création de compte| 8 | 
+| #8  |Page d'accueil| 2 |   
+| #38  |Création du profil d'un animal| 8 |    
 | |**Total** : 47 |
      
 
@@ -56,21 +56,21 @@ Suite aux commentaires du client, la priorité des US a été revue ce qui expli
 responsable : Marina Quadu
 
 #### Les points positifs  
-* chacun est là pour aider
+* chacun est là pour aider en fonction de ses capacités et chacun s'investit
 * présence de tout le monde aux réunions
-* tout a été préparé avant de commencer à coder
+* tout a été préparé avant de commencer à coder. Une grosse analyse a été réfléchie au niveau des technologies à utiliser : Framework React, Librairie Express, Sequelize. On réfléchit déjà aux plateformes de déploiement que nous allons utiliser (Netlify, Cloudfare CDN, AWS...)
 
 #### Les points négatifs:
-* tout le monde doit être à l'heure aux réunions
-* il faudrait déterminer une heure de fin pour les réunions
-* s'en tenir à ce qu'on a dit pour les réunions pour être plus productifs  
-* plus de communication sur discord  
+* Tout le monde doit être à l'heure aux réunions. Tout le monde est là certes mais ça manque de ponctualité. 
+* il faudrait déterminer une heure de fin pour les réunions pour mieux structurer ce qu'on a à dire. 
+* s'en tenir à ce qu'on a dit pour les réunions pour être plus productifs. Il ne sert à rien de commencer de nouvelles US sous prétexte qu'on a eu l'idée et qu'on a envie de les faire. On les rédige et on les placera dans le backlog la prochaine fois s'il y a lieu.
+* plus de communication sur discord. En effet, quand on poste  
 * respecter les conventions décidées du début et les rédiger convenablement pour qu'il n'y ait plus d'équivoques
 
 #### Solutions proposées : 
 * Création d'un salon réunion avec : 
   * heures des réunions
-  * sujet
+  * sujet de la réunion
   * checklist des points à aborder
  
 
@@ -84,14 +84,14 @@ Présents : Tommy Riquet, Marina Quadu, Quentin Roeland, Raphaël Marto, Kevin K
 
 US Ajoutés : 
 |  Numéro de l'US | Complexité  |
-|---|---|
-| #12| 8 |  
-| #30| 3 |
-| #37| 8 | 
-| #42| 8 | 
-| #54| 8 |   
-| #52| TT | 
-| #15| 8 |
+|---|---|---|
+| #12|Modification d'une annonce| 8 |  
+| #30|Modification du profil des animaux| 3 |
+| #37|Barre de navigation| 8 | 
+| #42|Affichage du détail d'une annonce| 8 | 
+| #54|Affichage des annonces d'un utilisateur| 8 |   
+| #52|Gestion de l'upload des images| TT | 
+| #15|Page d'affichage du profil| 8 |
 |**Total** :| 43|
 
 Nous avons rajouté 5 US au sprint backlog et 2 sont en attente d'être complétées avant d'être rajoutées. Certaines US doivent encore être révisées pour mieux coller aux besoins du client.  
