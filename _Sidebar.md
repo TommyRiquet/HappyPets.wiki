@@ -14,7 +14,7 @@
 12. [Devops](https://github.com/TommyRiquet/ProjetIntegration/wiki/Devops)<br>
 13. [RGPD](https://github.com/TommyRiquet/ProjetIntegration/wiki/GDPR)<br>
 14. [Déontologie et RSE](https://github.com/TommyRiquet/ProjetIntegration/wiki/D%C3%A9ontologie-et-RSE)<br>
-15. [A mettre en avant](https://github.com/TommyRiquet/ProjetIntegration/wiki/A)<br>
+15. [A mettre en avant](https://github.com/TommyRiquet/ProjetIntegration/wiki/Àmettreenavant)<br>
 16. [Manuel d'installation](https://github.com/TommyRiquet/ProjetIntegration/wiki/Manuel )<br>
 17. [Ressources](https://github.com/TommyRiquet/ProjetIntegration/wiki/Ressources)<br>
 18. [Résumés personnels](https://github.com/TommyRiquet/ProjetIntegration/wiki/Résumés)<br>
