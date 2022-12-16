@@ -10,12 +10,12 @@ Présents : Tommy Riquet, Marina Quadu, Quentin Roeland, Raphaël Marto
 US Ajoutées : 
 |  Numéro de l'US | Complexité  |
 |---|---|---|
-| #4  |Affichage de la liste des animaux| 8 |  
-| #5  |Affichage de la liste des gens qui se sont proposés| 8 |
-| #6  |Filtre des annonces| 8 | 
-| #7  |Création de compte| 8 | 
-| #8  |Page d'accueil| 2 |   
-| #38  |Création du profil d'un animal| 8 |    
+| #4  | Affichage de la liste des animaux | 8 |  
+| #5  | Affichage de la liste des gens qui se sont proposés | 8 |
+| #6  | Filtre des annonces | 8 | 
+| #7  | Création de compte | 8 | 
+| #8  | Page d'accueil | 2 |   
+| #38  | Création du profil d'un animal | 8 |    
 | |**Total** : 47 |
      
 
@@ -56,7 +56,7 @@ Suite aux commentaires du client, la priorité des US a été revue ce qui expli
 responsable : Marina Quadu
 
 #### Les points positifs  
-* chacun est là pour aider en fonction de ses capacités et chacun s'investit
+* chacun est là pour aider en fonction de ses capacités et chacun s'investit dans ses US respectives
 * présence de tout le monde aux réunions
 * tout a été préparé avant de commencer à coder. Une grosse analyse a été réfléchie au niveau des technologies à utiliser : Framework React, Librairie Express, Sequelize. On réfléchit déjà aux plateformes de déploiement que nous allons utiliser (Netlify, Cloudfare CDN, AWS...)
 
@@ -85,13 +85,13 @@ Présents : Tommy Riquet, Marina Quadu, Quentin Roeland, Raphaël Marto, Kevin K
 US Ajoutés : 
 |  Numéro de l'US | Complexité  |
 |---|---|---|
-| #12|Modification d'une annonce| 8 |  
-| #30|Modification du profil des animaux| 3 |
-| #37|Barre de navigation| 8 | 
-| #42|Affichage du détail d'une annonce| 8 | 
-| #54|Affichage des annonces d'un utilisateur| 8 |   
-| #52|Gestion de l'upload des images| TT | 
-| #15|Page d'affichage du profil| 8 |
+| #12| Modification d'une annonce | 8 |  
+| #30| Modification du profil des animaux | 3 |
+| #37| Barre de navigation | 8 | 
+| #42| Affichage du détail d'une annonce | 8 | 
+| #54| Affichage des annonces d'un utilisateur | 8 |   
+| #52| Gestion de l'upload des images | TT | 
+| #15| Page d'affichage du profil | 8 |
 |**Total** :| 43|
 
 Nous avons rajouté 5 US au sprint backlog et 2 sont en attente d'être complétées avant d'être rajoutées. Certaines US doivent encore être révisées pour mieux coller aux besoins du client.  
