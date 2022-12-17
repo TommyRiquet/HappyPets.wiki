@@ -49,7 +49,7 @@ Affichage de la liste des gens qui se sont proposés
 ### Pull Request de la US
 [Cliquez-ici](https://github.com/TommyRiquet/ProjetIntegration/pull/48) 
 ### Lien vers la vidéo de la US
-[Cliquez-ici]( ) 
+[Cliquez-ici](https://ephec.sharepoint.com/:v:/s/2022t30423tlmmesl-Groupe2-Pet-sitting/EerCGDSROW1Eh-dO3g6DqjoBwYqUCeo6GaZY3UaIEtzRDw?e=UaszrM ) 
 
 ## Kevin Keurvels
 ### Titre de la US
