@@ -181,8 +181,33 @@ US Ajoutés :
 | #131 | Système d'avatar et couleurs d'arrière-plan | 8 |
 | | **Total** :| 36 |
 
+### Sprint Review
+Responsable : Raphael Marto
 
-## Sprint 4 - 17/11-1/12
+Présentation de l'avancement du projet à Mme Vroman les nouvelles fonctionnalités sont: l'ajout des pictos, Modification de la photo de profil et la private police.
+Nous avons eu un sprint plus calme donc moins productif car nous avons mis la plupart de nos efforts pour avancer sur notre projet de traitement de signal.
+Pour le prochain sprint nous allons continuer d'ajouter quelques fonctionnalités tout en nous concentrant sur le côté sécurité et accessibilité du projet.
+
+
+### Sprint Retrospective
+responsable : Raphael Marto
+
+#### Les points positifs  
+* La façon de faire reviews se sont améliorées: le reviewer vérifie mieux que les tests passent bien, que le code est propre (console log, point virgule, indentation,...) et fonctionnel et qu'aucune erreur n'apparait dans la console du frontend ou du backend.
+
+
+#### Les points négatifs:
+* Peu de personnes s'occupent des reviews: Tommy et Kevin sont ceux qui font le plus de reviews (40% chacun). Nathan et Raphael font 10% des reviews chacun. Marina et Quentin ont fait peu de review pendant le sprint 4. Il faudrait que tout le monde se mettent sur les reviews avec un pourcentage égal.
+* Pas assez de tests présent: le code coverage est très bas donc faudrait que chacun teste directement sa US. Code covergae idéal visé: 80% grand minimum.
+* Trop de pull request de dernière minute avant la présentation: La partie sur la privacy policy est passé juste avant la présentation et a fait planter tout le site.
+* Personne ne lit les résumés des reviews.
+
+#### Solutions proposées : 
+* Pull request approuvé minimum 1 jour avant la présentation
+* Ajout de plus de tests dans la US de chacun (CC idéal: 80%)
+* Lire les résumés ensemble et/ou écrire les reviews avec les autres.
+* S'assurer, par le développeur, que le code est propre (voir le linter)
+ 
 ### Sprint planning meeting 
 Responsable : Nathan Sancke  
 Date : 01/12   
@@ -203,29 +228,3 @@ US Ajoutés :
 | #77| Ajout d'un footer | 2 |
 | #139| Créer une proposition | 8 |
 | | **Total** :| 66 |
-
-### Sprint Review
-Responsable : Raphael Marto
-
-Présentation de l'avancement du projet à Mme Vroman les nouvelles fonctionnalités sont: l'ajout des pictos, Modification de la photo de profil et la private police.
-Nous avons eu un sprint plus calme donc moins productif car nous avons mis la plupart de nos efforts pour avancer sur notre projet de traitement de signal.
-Pour le prochain sprint nous allons continuer d'ajouter quelques fonctionnalités tout en nous concentrant sur le côté sécurité et accessibilité du projet.
-
-### Sprint Retrospective
-responsable : Raphael Marto
-
-#### Les points positifs  
-* La façon de faire reviews se sont améliorées: le reviewer vérifie mieux que les tests passent bien, que le code est propre (console log, point virgule, indentation,...) et fonctionnel et qu'aucune erreur n'apparait dans la console du frontend ou du backend.
-
-
-#### Les points négatifs:
-* Peu de personnes s'occupent des reviews: Tommy et Kevin sont ceux qui font le plus de reviews (40% chacun). Nathan et Raphael font 10% des reviews chacun. Marina et Quentin ont fait peu de review pendant le sprint 4. Il faudrait que tout le monde se mettent sur les reviews avec un pourcentage égal.
-* Pas assez de tests présent: le code coverage est très bas donc faudrait que chacun teste directement sa US. Code covergae idéal visé: 80% grand minimum.
-* Trop de pull request de dernière minute avant la présentation: La partie sur la privacy policy est passé juste avant la présentation et a fait planter tout le site.
-* Personne ne lit les résumés des reviews.
-
-#### Solutions proposées : 
-* Pull request approuvé minimum 1 jour avant la présentation
-* Ajout de plus de tests dans la US de chacun (CC idéal: 80%)
-* Lire les résumés ensemble et/ou écrire les reviews avec les autres.
-* S'assurer, par le développeur, que le code est propre (voir le linter)
