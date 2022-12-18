@@ -16,7 +16,7 @@ US Ajoutées :
 | #7  | Création de compte | 8 | 
 | #8  | Page d'accueil | 2 |   
 | #38  | Création du profil d'un animal | 8 |    
-| |**Total** : 42 |
+| | | **Total** : 42 |
      
 
 Nous avons ajouté 6 User Stories dans le Sprint Backlog quitte à en rajouter par après. Comme il s'agit du premier sprint ,nous ne visons pas trop haut car il faut mettre en place tous les environnements et réfléchir aux différentes technologies que nous allons utiliser.
@@ -93,7 +93,7 @@ US Ajoutés :
 | #54| Affichage des annonces d'un utilisateur | 8 |   
 | #52| Gestion de l'upload des images | TT | 
 | #15| Page d'affichage du profil | 8 |
-|**Total** :| 43|
+| | **Total** :| 43|
 
 Nous avons rajouté 5 US au sprint backlog et 2 sont en attente d'être complétées avant d'être rajoutées. Certaines US doivent encore être révisées pour mieux coller aux besoins du client.  
 Nous allons probablement en rajouter car le sprint suivant s'étale sur 3 semaines.  
@@ -138,7 +138,7 @@ US Ajoutés :
 | #88| Fix de l'affichage de la page Annonce | 8 |   
 | #30| Modification du profil des animaux | 8 | 
 | #63| | Identifier si l'animal est stérile ou non| 2 |
-|**Total** :| 42|
+| | **Total** :| 42|
 
 ### Sprint Review
 Responsable : Roeland Quentin
@@ -179,7 +179,7 @@ US Ajoutés :
 | #77 | Ajout d'un footer | 3 |
 | #139 | Créer une proposition | 8 |
 | #131 | Système d'avatar et couleurs d'arrière-plan | 8 |
-| **Total** :| | 36 |
+| | **Total** :| 36 |
 
 ### Sprint Review
 Responsable : Raphael Marto
@@ -227,4 +227,4 @@ US Ajoutés :
 | #138| Filtre Page Proposition | 8 |
 | #77| Ajout d'un footer | 2 |
 | #139| Créer une proposition | 8 |
-| **Total** :| 66 |
+| | **Total** :| 66 |
