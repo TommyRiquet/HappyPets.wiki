@@ -182,7 +182,7 @@ US Ajoutés :
 | | **Total** :| 36 |
 
 
-## Sprint 5 - 1/12-15/12
+## Sprint 4 - 17/11-1/12
 ### Sprint planning meeting 
 Responsable : Nathan Sancke  
 Date : 01/12   
