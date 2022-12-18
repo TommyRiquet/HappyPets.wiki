@@ -16,7 +16,7 @@ US Ajoutées :
 | #7  | Création de compte | 8 | 
 | #8  | Page d'accueil | 2 |   
 | #38  | Création du profil d'un animal | 8 |    
-| | | **Total** : 42 |
+| | **Total** : | 42 |
      
 
 Nous avons ajouté 6 User Stories dans le Sprint Backlog quitte à en rajouter par après. Comme il s'agit du premier sprint ,nous ne visons pas trop haut car il faut mettre en place tous les environnements et réfléchir aux différentes technologies que nous allons utiliser.
@@ -137,7 +137,7 @@ US Ajoutés :
 | #52| Gestion de l'upload des images | TT | 
 | #88| Fix de l'affichage de la page Annonce | 8 |   
 | #30| Modification du profil des animaux | 8 | 
-| #63| | Identifier si l'animal est stérile ou non| 2 |
+| #63| Identifier si l'animal est stérile ou non | 2 |
 | | **Total** :| 42|
 
 ### Sprint Review
