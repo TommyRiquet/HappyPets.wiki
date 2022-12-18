@@ -32,6 +32,7 @@ Dès lors, dans un souci de réduire l'impact environnemental de notre site, nou
 - Afin de ne pas sauvegarder inutilement une photo de profil pour chaque utilisateur, nous avons choisi avec le client de partir sur un système de 6 avatars prédéfinis. Un pictogramme prédéfini des différents types d'animaux est également à disposition pour la page Annonces.    
 De cette manière, le nombre de photos stockées diminue drastiquement.  
 - Toujours dans la même optique de ne pas sauvegarder plus de photos que nécessaire, il a été convenu avec le client que l'utilisateur ne pourra mettre au maximum que 3 photos par animal enregistré. Nous avons estimé que 3 photos permettraient à une personne de bien pouvoir visualiser l'animal en question. 
+- Dans le futur, une compression sera faite sur les images afin que ces dernières prennent moins de place.
 
 ## Économie circulaire
 En accord avec les 2 ODD repris ci-dessus et conformément au bon usage de l'échelle de Lansink, nous participons, de manière indirecte certes mais bien réelle, à l'économie circulaire.  
