@@ -8,7 +8,7 @@ Heures : 11h
 Lieu : OpenLab  
 Présents : Tommy Riquet, Marina Quadu, Quentin Roeland, Raphaël Marto   
 US Ajoutées : 
-|  Numéro de l'US | Complexité  |
+|  Numéro de l'US | Intitulé | Complexité  |
 |---|---|---|
 | #4  | Affichage de la liste des animaux | 8 |  
 | #5  | Affichage de la liste des gens qui se sont proposés | 8 |
@@ -64,14 +64,16 @@ responsable : Marina Quadu
 * Tout le monde doit être à l'heure aux réunions. Tout le monde est là certes mais ça manque de ponctualité. 
 * il faudrait déterminer une heure de fin pour les réunions pour mieux structurer ce qu'on a à dire. 
 * s'en tenir à ce qu'on a dit pour les réunions pour être plus productifs. Il ne sert à rien de commencer de nouvelles US sous prétexte qu'on a eu l'idée et qu'on a envie de les faire. On les rédige et on les placera dans le backlog la prochaine fois s'il y a lieu.
-* plus de communication sur discord. En effet, quand on poste  
+* plus de communication sur discord. En effet, quand on poste une PR, juste un mot pour dire qu'on s'en occupe. Pareil pour la prise de connaissance d'une réunion, dire qu'on est au courant permet qu'on ne se pose pas la question à l'heure et au jour prévu.   
 * respecter les conventions décidées du début et les rédiger convenablement pour qu'il n'y ait plus d'équivoques
+camelcase js kebabcase css
 
 #### Solutions proposées : 
 * Création d'un salon réunion avec : 
   * heures des réunions
   * sujet de la réunion
   * checklist des points à aborder
+* Mise en place des [templates](https://github.com/TommyRiquet/ProjetIntegration/tree/main/.github/ISSUE_TEMPLATE) US Story, Rapport de bug et Tâche Technique pour aider au respect des conventions
  
 
 ## Sprint 2 - 06/10-20/10
@@ -83,7 +85,7 @@ Lieu : OpenLab
 Présents : Tommy Riquet, Marina Quadu, Quentin Roeland, Raphaël Marto, Kevin Keurvels, Nathan Sancke
 
 US Ajoutés : 
-|  Numéro de l'US | Complexité  |
+|  Numéro de l'US | Intitulé | Complexité  |
 |---|---|---|
 | #12| Modification d'une annonce | 8 |  
 | #30| Modification du profil des animaux | 3 |
@@ -129,15 +131,14 @@ Lieu : Distanciel
 Présents : Tommy Riquet, Marina Quadu, Quentin Roeland, Raphaël Marto, Nathan Sancke
 
 US Ajoutés : 
-|  Numéro de l'US | Complexité  |
-|---|---|
-| #6| 8 |  
-| #30| 8 |
-| #12| 8 | 
-| #52| TT | 
-| #88| 8 |   
-| #30| 8 | 
-| #63| 2 |
+|  Numéro de l'US | Intitulé | Complexité  |
+|---|---| --- |
+| #6| Filtre des annonces | 8 |  
+| #12| Modification d'une annonce | 8 | 
+| #52| Gestion de l'upload des images | TT | 
+| #88| Fix de l'affichage de la page Annonce | 8 |   
+| #30| Modification du profil des animaux | 8 | 
+| #63| | Identifier si l'animal est stérile ou non| 2 |
 | #23| 8 |
 |**Total** :| 50|
 
@@ -172,7 +173,7 @@ Lieu : Ephec
 Présents : Tommy Riquet, Marina Quadu, Quentin Roeland, Raphaël Marto, Kevin Keurvels
 
 US Ajoutés :    
-| Numéro de l'US | Nom | Complexité |
+| Numéro de l'US | Intitulé | Complexité |
 |---|---|---|
 | #11 | Bouton de déconnexion | 1 |
 | #134 | Page Admin | 8 |
@@ -217,15 +218,15 @@ Lieu : Ephec
 Présents : Tommy Riquet, Marina Quadu, Kevin Keurvels, Raphaël Marto, Nathan Sancke
 
 US Ajoutés :    
-| Numéro de l'US | Complexité |
-|---|---|
-| #30 | 8 |
+| Numéro de l'US | Intitulé | Complexité |
+|---|---|---|
+| #30 | Modification du profil des animaux | 8 |
 | #126 | 8 |
 | #145 | 8 |
 | #149| 3 |
 | #11| 1 |
 | #136| 20 |
-| #138| 8 |
-| #77| 2 |
-| #139| 8 |
+| #138| Filtre Page Proposition | 8 |
+| #77| Ajout d'un footer | 2 |
+| #139| Créer une proposition | 8 |
 | **Total** :| 66 |
