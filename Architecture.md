@@ -100,7 +100,8 @@ Nous avons plusieurs tables:
 
 Voici le schéma de notre base de données: 
  
-![image](https://user-images.githubusercontent.com/93135833/201041037-7c889e7c-a4ca-49d0-837c-c747573fac86.png)
+![Qtpets](https://user-images.githubusercontent.com/62069633/208316780-48b8d3a7-cf60-4346-8339-6e570957db92.png)
+
 
 ### Présenter votre API (s'il y en a), avec lien vers la documentation 
 
