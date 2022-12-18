@@ -16,7 +16,7 @@ US Ajoutées :
 | #7  | Création de compte | 8 | 
 | #8  | Page d'accueil | 2 |   
 | #38  | Création du profil d'un animal | 8 |    
-| |**Total** : 47 |
+| |**Total** : 42 |
      
 
 Nous avons ajouté 6 User Stories dans le Sprint Backlog quitte à en rajouter par après. Comme il s'agit du premier sprint ,nous ne visons pas trop haut car il faut mettre en place tous les environnements et réfléchir aux différentes technologies que nous allons utiliser.
@@ -65,15 +65,14 @@ responsable : Marina Quadu
 * il faudrait déterminer une heure de fin pour les réunions pour mieux structurer ce qu'on a à dire. 
 * s'en tenir à ce qu'on a dit pour les réunions pour être plus productifs. Il ne sert à rien de commencer de nouvelles US sous prétexte qu'on a eu l'idée et qu'on a envie de les faire. On les rédige et on les placera dans le backlog la prochaine fois s'il y a lieu.
 * plus de communication sur discord. En effet, quand on poste une PR, juste un mot pour dire qu'on s'en occupe. Pareil pour la prise de connaissance d'une réunion, dire qu'on est au courant permet qu'on ne se pose pas la question à l'heure et au jour prévu.   
-* respecter les conventions décidées du début et les rédiger convenablement pour qu'il n'y ait plus d'équivoques
-camelcase js kebabcase css
+* respecter les conventions de nommage décidées au début à savoir camelCase pour le JS, kebabcase pour le CSS et les rédiger convenablement pour qu'il n'y ait plus d'équivoques ainsi que le modèle pour la rédaction des US
 
 #### Solutions proposées : 
 * Création d'un salon réunion avec : 
   * heures des réunions
   * sujet de la réunion
   * checklist des points à aborder
-* Mise en place des [templates](https://github.com/TommyRiquet/ProjetIntegration/tree/main/.github/ISSUE_TEMPLATE) US Story, Rapport de bug et Tâche Technique pour aider au respect des conventions
+* Mise en place des [templates](https://github.com/TommyRiquet/ProjetIntegration/tree/main/.github/ISSUE_TEMPLATE) US Story, Rapport de bug et Tâche Technique pour l'uniformisation
  
 
 ## Sprint 2 - 06/10-20/10
@@ -132,15 +131,14 @@ Présents : Tommy Riquet, Marina Quadu, Quentin Roeland, Raphaël Marto, Nathan 
 
 US Ajoutés : 
 |  Numéro de l'US | Intitulé | Complexité  |
-|---|---| --- |
+|---|---|---|
 | #6| Filtre des annonces | 8 |  
 | #12| Modification d'une annonce | 8 | 
 | #52| Gestion de l'upload des images | TT | 
 | #88| Fix de l'affichage de la page Annonce | 8 |   
 | #30| Modification du profil des animaux | 8 | 
 | #63| | Identifier si l'animal est stérile ou non| 2 |
-| #23| 8 |
-|**Total** :| 50|
+|**Total** :| 42|
 
 ### Sprint Review
 Responsable : Roeland Quentin
@@ -221,11 +219,11 @@ US Ajoutés :
 | Numéro de l'US | Intitulé | Complexité |
 |---|---|---|
 | #30 | Modification du profil des animaux | 8 |
-| #126 | 8 |
-| #145 | 8 |
-| #149| 3 |
-| #11| 1 |
-| #136| 20 |
+| #126 | Nouvelle annonce n'apparaît pas dans les annonces totales | 8 |
+| #145 | Nouvelle annonce qui ne fonctionne pas | 8 |
+| #149| Ajout de l'icône du profil dans la navbar | 3 |
+| #11| Bouton de déconnexion | 1 |
+| #136| Calendrier de réservation | 20 |
 | #138| Filtre Page Proposition | 8 |
 | #77| Ajout d'un footer | 2 |
 | #139| Créer une proposition | 8 |
