@@ -36,9 +36,13 @@ De cette manière, le nombre de photos stockées diminue drastiquement.
 
 ## Économie circulaire
 En accord avec les 2 ODD repris ci-dessus et conformément au bon usage de l'échelle de Lansink, nous participons, de manière indirecte certes mais bien réelle, à l'économie circulaire.  
-En effet, en réduisant les abandons de circonstances tels que décrit dans la page [Accueil](https://github.com/TommyRiquet/ProjetIntegration/wiki) de notre wiki, nous réduisons également l'engorgement au niveau des refuges.  
-Les refuges tels que Sans Collier, subsistant uniquement grâce aux dons, pourront utiliser l'argent à d'autres fins telles que l'éducation et la formation. En effet, chez Sans Collier, des séances d'informations à l'intention de groupes d'enfants (écoles, mouvements de jeunesse, centres...) et des modules pédagogiques à l'intention des futurs professionnels de la santé animale sont organisés gratuitement tout au long de l'année afin de sensibiliser au bien-être animal, à sa place dans la société et au rôle des refuges. En ciblant les plus jeunes et les étudiants, ces activités contribuent ainsi au changement des mentalités.  
+En effet, en réduisant les abandons de circonstances tels que décrit dans la page [Accueil](https://github.com/TommyRiquet/ProjetIntegration/wiki) de notre wiki, nous réduisons également l'engorgement au niveau des refuges. 
+ 
+Les refuges tels que Sans Collier, subsistant uniquement grâce aux dons, pourront utiliser l'argent à d'autres fins telles que l'éducation et la formation. Chez Sans Collier, des séances d'informations à l'intention de groupes d'enfants (écoles, mouvements de jeunesse, centres...) et des modules pédagogiques à l'intention des futurs professionnels de la santé animale sont organisés gratuitement tout au long de l'année afin de sensibiliser au bien-être animal, à sa place dans la société et au rôle des refuges. En ciblant les plus jeunes et les étudiants, ces activités contribuent ainsi au changement des mentalités.  
 Nous touchons donc, dans une moindre mesure, à l'ODD n°4 qui promeut une éducation de qualité égale pour tous même si nous ne parlons pas ici de scolarisation mais le changement des mentalités est un gage d'évolution et de progrès dans une société.
+
+Notre plateforme n'est pas à vocation pécunière. Certaines personnes pourraient considérer cela comme de la charité et refuser d'utiliser nos services par fierté. Pour éviter ce cas de figure, nous allons donc implémenter un système de dons qui donnera à tous la liberté de choisir. 
+Les dons récoltés seront reversés à différentes associations oeuvrant pour le bien-être animal alimentant ainsi le circuit décrit plus haut.
 
 ## Les aides aux différentes personnes 
 Nous avons également été sensibilisés aux différentes difficultés rencontrées par les personnes avec handicap.  
