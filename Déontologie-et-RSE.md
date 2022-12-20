@@ -23,7 +23,7 @@ Outre le fait d'influer sur notre stress, posséder un animal engendre plusieurs
 - ...  
 
 Bref, autant de bonnes raisons de promouvoir la possession responsable d'un animal et la capacité de pouvoir continuer à faire valoir ce droit pour le bien-être mental des personnes malmenées par la vie.  
-De plus, la mise en relation des personnes en difficulté et celles disposées à apporter leur aide est elle aussi un facteur de bien-être mental de par la rencontre et le rapprochement de ces personnes   et ce, toutes tranches d'âge confondues.    
+De plus, la mise en relation des personnes en difficulté et celles disposées à apporter leur aide est elle aussi un facteur de bien-être mental de par la rencontre et le rapprochement de ces personnes et ce, toutes tranches d'âge confondues.    
 
 ### Objectif n° 13 : prendre d'urgence des mesures pour lutter contre les changements climatiques et leurs répercussions
 La croissance du web constitue un véritable enjeu environnemental.  
@@ -36,8 +36,9 @@ De cette manière, le nombre de photos stockées diminue drastiquement.
 
 ## Économie circulaire
 En accord avec les 2 ODD repris ci-dessus et conformément au bon usage de l'échelle de Lansink, nous participons, de manière indirecte certes mais bien réelle, à l'économie circulaire.  
-En effet, en réduisant les abandons de circonstances tels que décrit dans la page [Accueil](https://github.com/TommyRiquet/ProjetIntegration/wiki) de notre wiki, nous réduisons également l'engorgement au niveau des refuges. Les refuges, subsistant principalement grâce aux dons, pourront utiliser l'argent à d'autres fins telles que l'éducation et la formation, contribuant ainsi au changement des mentalités.  
-Nous touchons ainsi, dans une moindre mesure, à l'ODD n°4 qui promeut une éducation de qualité égale pour tous même si nous ne parlons pas ici de scolarisation mais le changement des mentalités est un gage d'évolution et de progrès dans une société.
+En effet, en réduisant les abandons de circonstances tels que décrit dans la page [Accueil](https://github.com/TommyRiquet/ProjetIntegration/wiki) de notre wiki, nous réduisons également l'engorgement au niveau des refuges.  
+Les refuges tels que Sans Collier, subsistant uniquement grâce aux dons, pourront utiliser l'argent à d'autres fins telles que l'éducation et la formation. En effet, chez Sans Collier, des séances d'informations à l'intention de groupes d'enfants (écoles, mouvements de jeunesse, centres...) et des modules pédagogiques à l'intention des futurs professionnels de la santé animale sont organisés gratuitement tout au long de l'année afin de sensibiliser au bien-être animal, à sa place dans la société et au rôle des refuges. En ciblant les plus jeunes et les étudiants, ces activités contribuent ainsi au changement des mentalités.  
+Nous touchons donc, dans une moindre mesure, à l'ODD n°4 qui promeut une éducation de qualité égale pour tous même si nous ne parlons pas ici de scolarisation mais le changement des mentalités est un gage d'évolution et de progrès dans une société.
 
 ## Les aides aux différentes personnes 
 Nous avons également été sensibilisés aux différentes difficultés rencontrées par les personnes avec handicap.  
@@ -79,13 +80,13 @@ Nous sommes conscients qu'il y a toujours des améliorations à apporter que ce 
 
  
 ### Sources : 
-https://www.un.org/sustainabledevelopment/fr/
-https://www.psychologue.net/articles/les-animaux-un-soutien-de-tous-les-jours
-https://www.lively.brussels/index.php/2020/06/09/lechelle-de-lansink-pour-les-nuls/
-19-08-2011, https://www.linkedin.com/pulse/du-bon-usage-de-l%C3%A9chelle-lansink-fr%C3%A9d%C3%A9ric-jaouen/?originalSubdomain=fr
-https://www.coeuretavc.ca/maladies-du-coeur/risque-et-prevention/affections-qui-sont-des-facteurs-de-risque/hypertension-arterielle#:~:text=La%20pression%20art%C3%A9rielle%20est%20la,art%C3%A9rielle%20repose%20sur%20deux%20mesures.
-https://www.passeportsante.net/fr/Actualites/Dossiers/DossierComplexe.aspx?doc=maladies-liees-stress
-https://www.belgiqueenbonnesante.be/fr/etat-de-sante/sante-mentale/anxiete-et-depression
-https://www.joellehuaux.be/le-stress-et-le-burnout-en-chiffres-en-europe/
-https://www.fournisseur-energie.com/internet-plus-gros-pollueur-de-planete/#:~:text=En%20mati%C3%A8re%20d'%C3%A9missions%20de,r%C3%A9seau%20et%20les%20data%20centers.
-https://fr.wikipedia.org/wiki/%C3%89conomie_circulaire
+Nations Unies. (n.d). *Objectifs de développement durable*. Consulté le 13-12-2022 de, https://www.un.org/sustainabledevelopment/fr/
+Psychologue.net. (15-05-2015). *Les bienfaits des animaux sur notre santé mentale*. Consulté le 13-12-2022 de, https://www.psychologue.net/articles/les-animaux-un-soutien-de-tous-les-jours
+Sybille, S. (09-06-2020). *L'échelle de Lansink pour les nuls*. Lively. Consulté le 13-12-2022 de, https://www.lively.brussels/index.php/2020/06/09/lechelle-de-lansink-pour-les-nuls/
+Jaouen, F. (19-08-2021). *Du bon usage de l'échelle de Lansink*. Consulté le 13-12-2022 de, https://www.linkedin.com/pulse/du-bon-usage-de-l%C3%A9chelle-lansink-fr%C3%A9d%C3%A9ric-jaouen/?originalSubdomain=fr
+Consulté le 13-12-2022 de, https://www.coeuretavc.ca/maladies-du-coeur/risque-et-prevention/affections-qui-sont-des-facteurs-de-risque/hypertension-arterielle#:~:text=La%20pression%20art%C3%A9rielle%20est%20la,art%C3%A9rielle%20repose%20sur%20deux%20mesures.
+Consulté le 13-12-2022 de, https://www.passeportsante.net/fr/Actualites/Dossiers/DossierComplexe.aspx?doc=maladies-liees-stress
+Consulté le 13-12-2022 de, https://www.belgiqueenbonnesante.be/fr/etat-de-sante/sante-mentale/anxiete-et-depression
+Consulté le 13-12-2022 de, https://www.joellehuaux.be/le-stress-et-le-burnout-en-chiffres-en-europe/
+Consulté le 13-12-2022 de, https://www.fournisseur-energie.com/internet-plus-gros-pollueur-de-planete/#:~:text=En%20mati%C3%A8re%20d'%C3%A9missions%20de,r%C3%A9seau%20et%20les%20data%20centers.
+Consulté le 13-12-2022 de, https://fr.wikipedia.org/wiki/%C3%89conomie_circulaire
