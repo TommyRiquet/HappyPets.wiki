@@ -80,13 +80,13 @@ Nous sommes conscients qu'il y a toujours des améliorations à apporter que ce 
 
  
 ### Sources : 
-Nations Unies. (n.d). *Objectifs de développement durable*. un.org. Consulté le 13-12-2022 de, https://www.un.org/sustainabledevelopment/fr/
-Psychologue.net. (15-05-2015). *Les bienfaits des animaux sur notre santé mentale*. Consulté le 13-12-2022 de, https://www.psychologue.net/articles/les-animaux-un-soutien-de-tous-les-jours
-Sybille, S. (09-06-2020). *L'échelle de Lansink pour les nuls*. lively.brussels. Consulté le 13-12-2022 de, https://www.lively.brussels/index.php/2020/06/09/lechelle-de-lansink-pour-les-nuls/
-Jaouen, F. (19-08-2021). *Du bon usage de l'échelle de Lansink*. linkedin.com. Consulté le 13-12-2022 de, https://www.linkedin.com/pulse/du-bon-usage-de-l%C3%A9chelle-lansink-fr%C3%A9d%C3%A9ric-jaouen/?originalSubdomain=fr
-Coeur+AVC. (n.d.). *Tension artérielle*. coeuretavc.ca. Consulté le 13-12-2022 de, https://www.coeuretavc.ca/maladies-du-coeur/risque-et-prevention/affections-qui-sont-des-facteurs-de-risque/hypertension-arterielle#:~:text=La%20pression%20art%C3%A9rielle%20est%20la,art%C3%A9rielle%20repose%20sur%20deux%20mesures
-Passeport Santé. (n.d.). *6 maladies liées au stress*. Consulté le 13-12-2022 de, https://www.passeportsante.net/fr/Actualites/Dossiers/DossierComplexe.aspx?doc=maladies-liees-stress
-Vers une Belgique en bonne santé. (21-09-2022). *Anxiété et dépression*. belgiquenebonnesanté.be. Consulté le 13-12-2022 de, https://www.belgiqueenbonnesante.be/fr/etat-de-sante/sante-mentale/anxiete-et-depression
-Huaux, J. (n.d.). *Le stress et le burnout en chiffres en Europe*. JoelleHuaut.be. Consulté le 13-12-2022 de, https://www.joellehuaux.be/le-stress-et-le-burnout-en-chiffres-en-europe/
-Papernest. (21-10-2022). *Internet : le plus gros pollueur de la planète ?*. fournisseur-energie.com. Consulté le 13-12-2022 de, https://www.fournisseur-energie.com/internet-plus-gros-pollueur-de-planete/#:~:text=En%20mati%C3%A8re%20d'%C3%A9missions%20de,r%C3%A9seau%20et%20les%20data%20centers
-Wikipédia. (n.d.). *Économie circulaire*. Consulté le 13-12-2022 de, https://fr.wikipedia.org/wiki/%C3%89conomie_circulaire
+- Nations Unies. (n.d). *Objectifs de développement durable*. un.org. Consulté le 13-12-2022 de, https://www.un.org/sustainabledevelopment/fr/
+- Psychologue.net. (15-05-2015). *Les bienfaits des animaux sur notre santé mentale*. Consulté le 13-12-2022 de, https://www.psychologue.net/articles/les-animaux-un-soutien-de-tous-les-jours
+- Sybille, S. (09-06-2020). *L'échelle de Lansink pour les nuls*. lively.brussels. Consulté le 13-12-2022 de, https://www.lively.brussels/index.php/2020/06/09/lechelle-de-lansink-pour-les-nuls/
+- Jaouen, F. (19-08-2021). *Du bon usage de l'échelle de Lansink*. linkedin.com. Consulté le 13-12-2022 de, https://www.linkedin.com/pulse/du-bon-usage-de-l%C3%A9chelle-lansink-fr%C3%A9d%C3%A9ric-jaouen/?originalSubdomain=fr
+- Coeur+AVC. (n.d.). *Tension artérielle*. coeuretavc.ca. Consulté le 13-12-2022 de, https://www.coeuretavc.ca/maladies-du-coeur/risque-et-prevention/affections-qui-sont-des-facteurs-de-risque/hypertension-arterielle#:~:text=La%20pression%20art%C3%A9rielle%20est%20la,art%C3%A9rielle%20repose%20sur%20deux%20mesures
+- Passeport Santé. (n.d.). *6 maladies liées au stress*. Consulté le 13-12-2022 de, https://www.passeportsante.net/fr/Actualites/Dossiers/DossierComplexe.aspx?doc=maladies-liees-stress
+- Vers une Belgique en bonne santé. (21-09-2022). *Anxiété et dépression*. belgiquenebonnesanté.be. Consulté le 13-12-2022 de, https://www.belgiqueenbonnesante.be/fr/etat-de-sante/sante-mentale/anxiete-et-depression
+- Huaux, J. (n.d.). *Le stress et le burnout en chiffres en Europe*. JoelleHuaut.be. Consulté le 13-12-2022 de, https://www.joellehuaux.be/le-stress-et-le-burnout-en-chiffres-en-europe/
+- Papernest. (21-10-2022). *Internet : le plus gros pollueur de la planète ?*. fournisseur-energie.com. Consulté le 13-12-2022 de, https://www.fournisseur-energie.com/internet-plus-gros-pollueur-de-planete/#:~:text=En%20mati%C3%A8re%20d'%C3%A9missions%20de,r%C3%A9seau%20et%20les%20data%20centers
+- Wikipédia. (n.d.). *Économie circulaire*. Consulté le 13-12-2022 de, https://fr.wikipedia.org/wiki/%C3%89conomie_circulaire
