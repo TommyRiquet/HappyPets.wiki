@@ -62,4 +62,12 @@ Page d'affichage de profil
 [Cliquez-ici](https://ephec.sharepoint.com/:v:/s/2022t30423tlmmesl-Groupe2-Pet-sitting/Efj8bIDG0TtIugQxg3hFeC8BDypCmtXlQFodfzQ_Cw7dhA?e=8NfU9f) 
 
 
-
+## Nathan Sancke
+### Titre de la US
+En tant qu'utilisateur connecté, je souhaite avoir un formulaire afin de répertorier mon animal sur le site.
+### Lien vers l'issue de la US
+[Cliquez-ici](https://github.com/TommyRiquet/ProjetIntegration/issues/38) 
+### Pull Request de la US
+[Cliquez-ici](https://github.com/TommyRiquet/ProjetIntegration/pull/50) 
+### Lien vers la vidéo de la US
+[Cliquez-ici](https://ephec.sharepoint.com/:v:/r/sites/2022t30423tlmmesl-Groupe2-Pet-sitting/Documents%20partages/Groupe%202%20-%20HappyPet/[Nathan_Sancke_US.mp4](https://ephec.sharepoint.com/:v:/r/sites/2022t30423tlmmesl-Groupe2-Pet-sitting/Documents%20partages/Groupe%202%20-%20HappyPet/Nathan_Sancke_US.mp4?csf=1&web=1&e=1F60cV)?csf=1&web=1&e=1F60cV) 
