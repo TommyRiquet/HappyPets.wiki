@@ -50,13 +50,13 @@ Les sites, quels qu'ils soient, représentent plusieurs challenges pour certaine
 Dès lors, nous avons essayé de faciliter l'accès et la navigation au sein de notre site.
 
 ### Pour les personnes présentant un handicap moteur
-L'utilisateur avec un handicap moteur peut s'orienter sur le site grâce à la touche **ALT** et à  la touche **ENTER**.   
+L'utilisateur avec un handicap moteur peut s'orienter sur le site grâce à la touche **TAB** et à  la touche **ENTER**.   
 
-Pour les listes déroulantes, il peut, en arrivant dessus grâce à la touche **ALT**, sélectionner son option grâce aux **touches de directions** et à la touche **ENTER**.  
+Pour les listes déroulantes, il peut, en arrivant dessus grâce à la touche **TAB**, sélectionner son option grâce aux **touches de directions** et à la touche **ENTER**.  
 ![image](https://user-images.githubusercontent.com/93135833/206240638-ab89ea3f-3a94-4bd8-a500-a02f91ca601a.png)  
-Pour appliquer le filtre dans ce cas-ci, il peut appuyer sur la touche **ALT** jusqu'à atteindre le bouton de confirmation du filtre et puis il peut cliquer sur **ENTER** pour appliquer le filtre.  
+Pour appliquer le filtre dans ce cas-ci, il peut appuyer sur la touche **TAB** jusqu'à atteindre le bouton de confirmation du filtre et puis il peut cliquer sur **ENTER** pour appliquer le filtre.  
 
-Pour les boutons switchs, il peut, en arrivant dessus grâce à la touche **ALT**, appuyer sur **ESPACE** pour activer ou désactiver le switch.  
+Pour les boutons switchs, il peut, en arrivant dessus grâce à la touche **TAB**, appuyer sur **ESPACE** pour activer ou désactiver le switch.  
 ![image](https://user-images.githubusercontent.com/93135833/206240210-eeeb4fe5-9fca-447a-baad-03c70e4b1f79.png)  
 
 ### Pour les personnes malvoyantes
