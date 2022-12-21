@@ -4,7 +4,17 @@ _À compléter..._
 ## Marina Quadu
 _À compléter..._
 ## Raphael Marto
-_À compléter..._
+Ma conclusion pour ce projet est qu'il nous oblige à nous investir et 
+nous organiser par nous-mêmes.<br> C'est à ce moment-là qu'on réalise que mettre en pratique
+les choses vues en cours peuvent être utiles comme par exemple la communication 
+on en parle souvent au cour de gestion de projet mais avant d'avoir été confronter
+à une vraie situation difficile de voir comment on devrait l'appliquer ou pourquoi
+cela pourrait être difficile à appliquer.<br> Bref ce projet me fait réaliser l'importance
+de la communication mais aussi de l'organisation, de la répartition du travail et 
+d'avoir des personnes impliquées à vos côtés.<br> Pour ma part j'ai réalisé que j'ai encore
+beaucoup de lacune mais maintenant que je les ai réalisés je peux travailler dessus pour 
+les fixer.<br> En conclusion, ce projet est très important pour appliquer et se remettre en question
+par rapport à ce que l'on a vu.<br>
 ## Nathan Sancke
 Le processus de développement de ce site web a été une expérience très enrichissante pour moi. J'ai appris de nouvelles compétences en programmation et j'ai pu utilisé mes anciennes connaissances pour accélérer les débuts du site et j'ai également pu approfondir ces dernières. Je suis particulièrement fière de ma progression dans l'utilisation de git et GitHub.  
 Cependant, je reconnais que je dois encore m'améliorer dans l'utilisation de certains outils de gestion, comme Clockify et GitHub Projects afin de devenir un membre encore plus efficace dans l'équipe.  
