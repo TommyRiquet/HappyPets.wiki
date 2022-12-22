@@ -1,6 +1,11 @@
 # Résumés personnels 
 ## Tommy Riquet
-_À compléter..._
+
+J'ai appris pas mal de choses dans le DevOps mais en dehors de ça, je n'ai pas beaucoup appris.  
+Je me sens prêt à pouvoir rentrer dans le monde personnel et j'ai pris confiance en mes compêtences en tant que développeur mais aussi en tant que membre d'un groupe.
+J'ai pu voir ce que ça faisais de travailler en groupe et j'en ai déduis pas mal de choses sur lesquelles je pourrais travailler pour m'améliorer( Gestion des commits, gestion du temps...).  
+Pour conclure, je dirais que ce projet était un bon bilan pour savoir ou j'en suis à l'heure actuelle.  
+
 ## Marina Quadu
 Je trouve  très frustrant de ne pas avoir eu le temps de réaliser ce que nous avions planifié au départ. Malgré que le site soit déjà fonctionnel, il y a encore beaucoup de choses à améliorer.   
 Bien évidemment, j'ai fait des progrès dans plusieurs domaines, notamment Git et GitHub mais la programmation reste mon point faible et le restera tant que je ne prendrai aucun plaisir à coder. J'en profite d'ailleurs pour remercier mes collègues de projet et tout particulièrement Tommy pour sa patience et ses explications.   
