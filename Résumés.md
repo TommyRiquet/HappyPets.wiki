@@ -4,8 +4,7 @@ _À compléter..._
 ## Marina Quadu
 Je trouve  très frustrant de ne pas avoir eu le temps de réaliser ce que nous avions planifié au départ. Malgré que le site soit déjà fonctionnel, il y a encore beaucoup de choses à améliorer.   
 Bien évidemment, j'ai fait des progrès dans plusieurs domaines, notamment Git et GitHub mais la programmation reste mon point faible et le restera tant que je ne prendrai aucun plaisir à coder. J'en profite d'ailleurs pour remercier mes collègues de projet et tout particulièrement Tommy pour sa patience et ses explications.   
-La méthodologie Agile est un cadre de gestion de projet intéressant et le fait de l'avoir testé ici dans le cadre scolaire montre que certains ont intégré les concepts et d'autres moins.  
-C'était assez compliqué de gérer les 2 aspects sans provoquer d'incidents diplomatiques et je pense qu'on y est arrivé mais ça n'a été tenable que parce que ça ne durait que trois mois. C'est là que l'on réalise que nous ne sommes pas dans un cadre professionnel. 
+La méthodologie Agile est un cadre de gestion de projet intéressant et le fait de l'avoir testé ici dans le cadre scolaire montre que certains ont intégré les concepts et d'autres moins. C'était assez compliqué de gérer les 2 aspects sans provoquer d'incidents diplomatiques et je pense qu'on y est arrivé mais ça n'a été tenable que parce que ça ne durait que trois mois. C'est là que l'on réalise que nous ne sommes pas dans un cadre professionnel.   
 Quoiqu'il en soit, le client a été impressionné par tout ce qui a été réalisé et est très content du résultat. C'est une satisfaction que nous ne laisserons pas en suspens et après en avoir parlé avec Madame Gilet, nous présenterons peut-être notre projet en e-business pour le développement d'un business model afin que le site soit viable malgré sa gratuité.
 ## Raphael Marto
 Ma conclusion pour ce projet est qu'il nous oblige à nous investir et 
